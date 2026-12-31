@@ -1,6 +1,6 @@
 # Idea collection
 
-**13,358 ideas** collected on 2026-12-31. Nothing here is rated yet.
+**13,504 ideas** collected on 2026-12-31. Nothing here is rated yet.
 
 | Source | Ideas | File |
 |---|---|---|
@@ -22,6 +22,7 @@
 | More languages | 205 | [more-languages.md](more-languages.md) |
 | Around the world | 187 | [around-the-world.md](around-the-world.md) |
 | Invented by ChatGPT, Cursor and Claude | 147 | [invented-ideas.md](invented-ideas.md) |
+| Today's newspapers, 31 December 2026 | 146 | [news-2026-12-31.md](news-2026-12-31.md) |
 | X and LinkedIn | 131 | [x-and-linkedin.md](x-and-linkedin.md) |
 | Y Combinator's own wish list | 107 | [y-combinator-wish-list.md](y-combinator-wish-list.md) |
 | Requests nobody answered | 74 | [unanswered-requests.md](unanswered-requests.md) |
