@@ -22,7 +22,7 @@
 | DefectSignal | Vehicle defects before recalls | 8.6 | Dropped: many exist, weak signal | 8 |
 | PulseLedger | Proves where money went and catches fraud, odd timing and silent stops | 8.6 and 8.1 (Claude 8.0) | **Building** (SettlementProof + BusinessPulse) | 9 |
 | DisasterDivide | Splits disaster costs between insurance, grants and loans | 8.6 | Parked: not checked yet | 13 |
-| RecoveryWave (ColdStart) | Safe, load-aware restart of thousands of systems after an outage | 8.6 (Cursor 7) | Next candidate: found separately by ChatGPT and Cursor, needs a competitor check | 10, 14 |
+| RecoveryWave (ColdStart) | Safe, load-aware restart of thousands of systems after an outage | 8.6 (Cursor 6, Claude 7.2) | Next candidate: must beat simple slow restarts | 10, 14, 15 |
 | ShiftBrief | Two staff schedules in, a personal change message per employee out | 8.5 | **First version public**: https://github.com/veeraiahMadamanchi7777/shiftbrief | 3 |
 | GridReality | Which power projects will really be built | 8.5 | Parked: not checked yet | 8 |
 | StateTwin | Stops at the first hidden difference between two versions | 8.5 | Parked: not checked yet | 11 |
@@ -30,7 +30,7 @@
 | Hydrograph | Street-level flood simulation | 8.4 | Parked: SFINCS is a strong base | 8 |
 | ScrapAlchemy | Good steel from uncertain scrap | 8.4 | Parked: not checked yet | 12 |
 | BlameNumber + NondetJournal | Exact replay of the past to explain why a figure moved | 8.4 | Parked: Causa and agent replay tools overlap | 14 |
-| BatchProof | Proves planned network maintenance cannot cut off a region | 8.3 | Parked: not checked yet | 10 |
+| BatchProof | Proves planned network maintenance cannot cut off a region | 8.3 (Cursor 8, Claude 7.3) | Next candidate: full panel check still needed | 10, 15 |
 | RecoverableCascade | Follows an insurer's failure through the chain | 8.3 | Parked: real contracts are private | 13 |
 | MethaneProof | Do repaired gas leaks stay fixed | 8.2 | Parked: not checked yet | 8 |
 | Vaccine | Spreads a tested, expiring protection to sibling services | 8.2 | Parked: a wrong rule could cause an outage | 11 |
@@ -47,6 +47,9 @@
 | FleetThaw | Can thousands of machines recover from a bad update | 8.0 | Parked: not checked yet | 10 |
 | FitRescue | Fits imperfect building modules with the least rework | 8.0 | Parked: not checked yet | 12 |
 | InvariantGate | Business rules that stop bad writes | 8.0 | Parked: not checked yet | 14 |
+| SharedFate | Backups that secretly share a duct, power feed or supplier | 8.0 (Cursor), Claude 6.8 | Parked: research since 2005, real records are private | 15 |
+| CrankReplan | Replans a power restart when generators fail | 8.0 (Cursor), Claude 6.5 | Parked: needs a grid specialist | 15 |
+| RestoreSelectivity | Protection settings work at every restart step | 8.0 (Cursor), Claude 6.0 | Parked: needs a grid specialist | 15 |
 | AirShed | Neighbourhood air pollution | 7.9 | Parked: EPA AirFuse overlaps | 8 |
 | RootCell | True causes of defects and the fewest trials to confirm | 7.9 | Parked: active research, causRCA data is open | 12 |
 | PensionLineage | Lost pensions traced through company mergers | 7.9 | Next candidate: public filings exist | 13 |
@@ -87,6 +90,8 @@
 | FridgeTale | Explains vaccine fridge temperature problems | 7.0 | Parked: ColdGuard overlaps | 6 |
 | FormVoice | Shows what a screen reader says for each PDF form field | 7.0 | Parked: outloud overlaps | 7 |
 | LimitCompose | One credit limit across a bank's systems | 7.0 (Cursor) | Parked: not checked yet | 9 |
+| PipeEcho | Leaks from few pressure sensors | 7.0 (Cursor), Claude 6.0 | Parked: much existing research | 15 |
+| IslandHold | Splits a failing grid into parts that survive | 7.0 (Cursor), Claude 5.5 | Parked: needs a grid specialist | 15 |
 | InventoryReality | True shelf stock from conflicting signals | 6.9 | Parked: not checked yet | 9 |
 | CrewReset | Airline recovery | 6.9 | Parked | 10 |
 | RestitutionFlow | Court-ordered money reaches victims | 6.9 | Parked | 13 |
@@ -106,10 +111,12 @@
 | CapacityExchange | Cloud capacity allocation | 6.1 | Parked: strong vendors | 9 |
 | LossList | Old home photos become a dated inventory for an insurance claim | 6.0 | Parked: too much for a day | 4 |
 | WaterLog | Records when water really arrives | 6.0 | Parked: similar tool exists | 5 |
+| RideThrough | Keeps large data centres from all leaving the grid at once | 6.0 | Parked: no validated public models | 15 |
 | SheetScar | Finds silent damage in one spreadsheet | 5.5 | Dropped: free tools cover most of it | 3 |
 | TravelGap | Villages too far from emergency care | 5.5 | Dropped: exists | 6 |
 | BillMatch | Compares a hospital bill with the insurer's statement | 5.0 | Dropped: exists | 4 |
 | DueCheck | One engine for promised versus received | 5.0 | Dropped: too broad | 5 |
+| QueueClear | Grid connection studies that survive withdrawals | 5.0 | Parked | 15 |
 | AlertLookup | Checks medicine batches against alerts | 4.5 | Dropped: exists | 6 |
 | Failure Ledger | Tracks failed tests until they pass again | 4.0 | Dropped: cut from 7.5 after challenge | 2 |
 | AppealPack | Organises a health insurance appeal | 4.0 | Dropped: exists, wrong deadlines are harmful | 4 |
