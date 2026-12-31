@@ -59,6 +59,7 @@
 | ClaimsBridge | Healthcare claims keep moving when a clearinghouse fails | 7.8 | Parked: no public live data | 10 |
 | RiverSplit | Re-plans barge freight when rivers run low | 7.8 | Parked: not checked yet | 12 |
 | CleanTest | Removes interference between product experiments | 7.8 | Parked: active research at large firms | 14 |
+| KeyStorm | Replaces thousands of leaked keys fast without an outage, even with unknown users | 7.8 (Claude), Cursor 7 | **Queued third**: ChatGPT should challenge it first | 16 |
 | CareReach | Real specialist access | 7.7 | Parked: no public waiting times | 8 |
 | TowerProof | Events where stacked insurance leaves nobody paying | 7.7 | Parked: turning contracts into logic is most of the work | 13 |
 | HospitalFlow | Smallest change that prevents blocked admissions | 7.6 | Parked: crowded | 10 |
@@ -92,11 +93,14 @@
 | LimitCompose | One credit limit across a bank's systems | 7.0 (Cursor) | Parked: not checked yet | 9 |
 | PipeEcho | Leaks from few pressure sensors | 7.0 (Cursor), Claude 6.0 | Parked: much existing research | 15 |
 | IslandHold | Splits a failing grid into parts that survive | 7.0 (Cursor), Claude 5.5 | Parked: needs a grid specialist | 15 |
+| EvictProof | Everything an intruder could still hold, and the smallest action set that removes it | 7.0 | Parked: needs a clear limit on what intruders can do | 16 |
+| CertCliff | Proves certificate renewal survives an issuer failure | 7.0 (Cursor), Claude 6.8 | Parked: not checked yet | 16 |
 | InventoryReality | True shelf stock from conflicting signals | 6.9 | Parked: not checked yet | 9 |
 | CrewReset | Airline recovery | 6.9 | Parked | 10 |
 | RestitutionFlow | Court-ordered money reaches victims | 6.9 | Parked | 13 |
 | HeatShift | Foundries sell power flexibility | 6.8 | Parked | 12 |
 | ForkMerge | Joins database copies that drifted apart | 6.8 | Parked: may join CompanyUndo | 14 |
+| ArtifactPurge | Finds and rebuilds everything made from one tainted part | 6.8 | Parked: not checked yet | 16 |
 | WardStock | Medicine sharing between hospitals | 6.7 | Parked | 10 |
 | ProcessTwin | Simulates operations from event logs | 6.6 | Parked: strong vendors | 9 |
 | SheetScar + SortGuard | Damage scan and wrong-row check in one tool | 6.5 | Parked: start with SortGuard alone | 3 |
@@ -112,6 +116,8 @@
 | LossList | Old home photos become a dated inventory for an insurance claim | 6.0 | Parked: too much for a day | 4 |
 | WaterLog | Records when water really arrives | 6.0 | Parked: similar tool exists | 5 |
 | RideThrough | Keeps large data centres from all leaving the grid at once | 6.0 | Parked: no validated public models | 15 |
+| QuantumCutover | Quantum-safe encryption without broken connections | 6.0 | Parked: PQC Planner overlaps | 16 |
+| PatchWave | Best order for urgent security fixes | 6.0 (Cursor), Claude 5.5 | Parked: crowded | 16 |
 | SheetScar | Finds silent damage in one spreadsheet | 5.5 | Dropped: free tools cover most of it | 3 |
 | TravelGap | Villages too far from emergency care | 5.5 | Dropped: exists | 6 |
 | BillMatch | Compares a hospital bill with the insurer's statement | 5.0 | Dropped: exists | 4 |
@@ -125,6 +131,7 @@
 | MCP fault proxy | Injects faults to test AI agents | 4.0 | Dropped: exists | 1 |
 | ServiceMinutes | Therapy minutes promised versus delivered | 4.0 | Dropped: exists | 5 |
 | ReliefList | Finds families helped twice or missed | 4.0 | Dropped: exists, errors are harmful | 6 |
+| BlindSpot | Break-in paths that leave no evidence | 4.0 | Dropped: could help an attacker | 16 |
 | MedChange | Compares medicines before and after hospital | 3.0 | Dropped: exists, errors are dangerous | 4 |
 | Read Budget | Estimates review time for a pull request | 3.0 | Dropped: exists | 3 |
 | Prose-to-guard | Turns "never do X" into real blocks | 3.0 | Dropped: exists | 2 |
