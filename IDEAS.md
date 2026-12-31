@@ -352,3 +352,4 @@
 | NeverExpires | A broken date never counts as expired | not rated yet | From Cursor, not tested | 33 |
 | PageSkip | A paged list skips items when something is deleted | not rated yet | Not tested | 33 |
 | ZeroRan | A test command says "passed" although not one test ran, and the AI agent believes it | not rated yet | Lead idea of round 45 (Y Combinator theme): Claude Code believed it in 3 of 3 runs, Cursor in 2 of 3; waiting for the judge | 45 |
+| FullDisk | The disk is full, the file is cut off, and the program still reports success | not rated yet | Lead idea of round 46: sqlite3 backup, Node.js output and Apple's C compiler all reported success on a full disk; close to ExitZero (round 29); waiting for the judge | 40, 46 |
