@@ -158,6 +158,7 @@
 | CoupledTheatreDay | Refills a cancelled operation so staff, equipment and beds still fit | 7.6 (Cursor 7) | Parked: products exist | 26 |
 | ProtocolSwitch | Changes a trial's rules safely across hundreds of sites | 7.6 | Parked: not checked yet | 27 |
 | TwiceCheck | A retry makes the same action happen twice | 7.6 (Cursor 7) | Parked: tools and a proposed fix exist | 29 |
+| HiddenPages | An AI tool passes on only the first page of data and does not say that more exists | 7.6 (judge) | Queued fourteenth (judge: QUEUE). Wrong number in 3 of 3 runs; also seen at Oracle, GitHub, Atlassian and Jamf. Start with a simple outside check; stop if an AI agent finds the same faults by reading the code | 44 |
 | mcp-leakcheck | Checks whether AI apps leave server processes running after closing | 7.5 | **First version public**: https://github.com/veeraiahMadamanchi7777/mcp-leakcheck | 1 |
 | PayProof | Weeks of hours and pay stubs become an evidence pack for unpaid wages | 7.5 | Parked: needs a clearer difference | 4 |
 | TenderWatch | Flags risky patterns in public contracts | 7.5 | Parked: strong candidate if made simple | 6 |
@@ -279,6 +280,7 @@
 | TwinAccounts | One name that looks the same opens two accounts | 5.8 (judge) | Judge: check more. Serious, but the fixes are known | 54 |
 | SlowTwice | A slow tool passes the time limit, the agent asks again, and the work is done twice | 5.8 (judge) | Judge: check more. Seen in 1 of 3 runs with a short time limit | 37 |
 | StillCalling | A program still contacts the internet although its offline setting is on | 5.8 (judge) | Judge: check more. Confirmed for npm; needs the same fault in five well-known programs | 43 |
+| FilterTypo | A misspelled filter is ignored, and all records come back as if the filter had worked | 5.8 (judge) | Judge: check more. Confirmed on GitHub's own API; format checkers can catch it | 44 |
 | ReturnLoop | Where each returned item should go | 5.6 | Parked: crowded | 18 |
 | SheetScar | Finds silent damage in one spreadsheet | 5.5 | Dropped: free tools cover most of it | 3 |
 | TravelGap | Villages too far from emergency care | 5.5 | Dropped: exists | 6 |
@@ -349,5 +351,4 @@
 | TwoSorts | A database and a page sort the same names differently | not rated yet | Reproduced; waiting for the judge | 33 |
 | NeverExpires | A broken date never counts as expired | not rated yet | From Cursor, not tested | 33 |
 | PageSkip | A paged list skips items when something is deleted | not rated yet | Not tested | 33 |
-| HiddenPages | An AI tool passes on only the first page of data and does not say that more exists | not rated yet | Lead idea of round 44 (Y Combinator theme): Claude Code answered 30 instead of 412 in 3 of 3 runs; no direct rival found so far; waiting for the judge | 44 |
 | ZeroRan | A test command says "passed" although not one test ran, and the AI agent believes it | not rated yet | Lead idea of round 45 (Y Combinator theme): Claude Code believed it in 3 of 3 runs, Cursor in 2 of 3; waiting for the judge | 45 |
