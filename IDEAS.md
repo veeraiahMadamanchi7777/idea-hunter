@@ -2,15 +2,28 @@
 
 | Idea | One line | Score | Status | Round |
 |---|---|---|---|---|
-| ShiftBrief | Two staff schedules in, a personal change message per employee out | 8.5 | **Building** | 3 |
-| SortGuard | Detects that one spreadsheet column was sorted on its own | 8.0 | **Building** | 3 |
+| AccessWorks | Which elevator repairs restore the most step-free journeys | 9.2 (Claude 8.0) | **Building** | 8 |
+| CareTruth | Nursing home staffing, inspections, fines and ownership joined | 9.0 | Next candidate | 8 |
+| WaterSentinel | Which water systems to test next | 8.9 | Parked: not checked yet | 8 |
+| CityMemory | What a city promised, paid and finished | 8.8 | Parked: Council Data Project overlaps | 8 |
+| TrialLedger | Registered versus published trial outcomes | 8.7 | Parked: RegCheck and others overlap | 8 |
+| DefectSignal | Vehicle defects before recalls | 8.6 | Dropped: many exist, weak signal | 8 |
+| ShiftBrief | Two staff schedules in, a personal change message per employee out | 8.5 | **First version public**: https://github.com/veeraiahMadamanchi7777/shiftbrief | 3 |
+| GridReality | Which power projects will really be built | 8.5 | Parked: not checked yet | 8 |
+| Hydrograph | Street-level flood simulation | 8.4 | Parked: SFINCS is a strong base | 8 |
+| MethaneProof | Do repaired gas leaks stay fixed | 8.2 | Parked: not checked yet | 8 |
+| SortGuard | Detects that one spreadsheet column was sorted on its own | 8.0 | **First version public**: https://github.com/veeraiahMadamanchi7777/sortguard | 3 |
 | RationLog | Food ration promised versus food actually received | 8.0 | **Building** | 5 |
 | CrashCorridor | Ranks road stretches by deaths and serious injuries | 8.0 | **Building** | 6 |
 | SpellingPile | Groups variant spellings in minority-language texts | 8.0 (Claude 6.0) | Parked: demand unproven, OpenRefine and others overlap | 7 |
-| mcp-leakcheck | Checks whether AI apps leave server processes running after closing | 7.5 | **Building** | 1 |
+| ShortageRadar | Fragile medicine supply | 8.0 | Parked: several exist | 8 |
+| AirShed | Neighbourhood air pollution | 7.9 | Parked: EPA AirFuse overlaps | 8 |
+| CareReach | Real specialist access | 7.7 | Parked: no public waiting times | 8 |
+| mcp-leakcheck | Checks whether AI apps leave server processes running after closing | 7.5 | **First version public**: https://github.com/veeraiahMadamanchi7777/mcp-leakcheck | 1 |
 | PayProof | Weeks of hours and pay stubs become an evidence pack for unpaid wages | 7.5 | Parked: needs a clearer difference | 4 |
 | TenderWatch | Flags risky patterns in public contracts | 7.5 | Parked: strong candidate if made simple | 6 |
 | FalseStart | How often planting on a date was followed by a dry spell | 7.5 | Parked: existing software calculates it | 7 |
+| ReproEngine | Reruns published science | 7.5 | Parked: not checked yet | 8 |
 | LastWeek | Finds last week's dates and links left in this week's newsletter | 7.0 | Parked: repeated links cause false alarms | 3 |
 | RenewalGuard | Keeps benefits paperwork, deadlines and proof of sending together | 7.0 | Parked: cut from 8.5, closer competitor found | 5 |
 | FridgeTale | Explains vaccine fridge temperature problems | 7.0 | Parked: ColdGuard overlaps | 6 |
