@@ -1,6 +1,6 @@
 # Idea collection
 
-**13,616 ideas** collected on 2026-12-31. Nothing here is rated yet.
+**13,944 ideas** collected on 2026-12-31. Nothing here is rated yet.
 
 | Source | Ideas | File |
 |---|---|---|
@@ -10,6 +10,7 @@
 | Hacker News | 576 | [hacker-news.md](hacker-news.md) |
 | Product Hunt and social media | 524 | [product-hunt-and-social.md](product-hunt-and-social.md) |
 | Research, prizes and big challenges | 410 | [research-and-challenges.md](research-and-challenges.md) |
+| Newspapers, 1 to 30 December 2026 | 328 | [news-2026-12-archive.md](news-2026-12-archive.md) |
 | Company blogs | 306 | [company-blogs.md](company-blogs.md) |
 | Other languages | 302 | [other-languages.md](other-languages.md) |
 | GitHub projects | 297 | [github.md](github.md) |
