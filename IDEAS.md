@@ -341,3 +341,5 @@
 | NeverExpires | A broken date never counts as expired | not rated yet | From Cursor, not tested | 33 |
 | PageSkip | A paged list skips items when something is deleted | not rated yet | Not tested | 33 |
 | WrongTwin | An AI agent works in its own copy of a project, but the tests quietly check the main copy, so broken code passes | not rated yet | Lead idea of round 38: reproduced with a real Claude Code agent; a rival covers Python only; waiting for the judge | 38 |
+| ShortExport | A CSV export breaks halfway, and the user gets a short file with no error | not rated yet | Lead idea of round 39: reproduced in 9 of 12 server setups; few public reports found; waiting for the judge | 39 |
+| CutStream | An app saves half of an AI answer as if it were complete | not rated yet | Second idea of round 39: real reports, but Claude Code and opencode are safe and a free test tool exists; waiting for the judge | 39 |
