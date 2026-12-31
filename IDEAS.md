@@ -40,6 +40,7 @@
 | HoldProof + SiloKernel | Smallest safe hold after one contamination, when grain or milk has mixed | 8.6 (Cursor 8) | Next candidate: extends GenealogyCut to mixed goods | 23 |
 | InFlight | Moves half-finished work between two companies' systems | 8.6 (Claude 7.4) | Next candidate: must beat letting old cases finish | 24 |
 | RescueChain | Chains of small voluntary moves free seats for stranded travellers | 8.6 (Claude 7.8) | **Queued fourth** | 25 |
+| HomeChain + ChainGuard | One empty public home starts a safe chain of moves | 8.6 (Claude 6.8) | Parked: small gain, close research exists. ChainGuard joins RescueChain | 26 |
 | ShiftBrief | Two staff schedules in, a personal change message per employee out | 8.5 | **First version public**: https://github.com/veeraiahMadamanchi7777/shiftbrief | 3 |
 | GridReality | Which power projects will really be built | 8.5 | Parked: not checked yet | 8 |
 | StateTwin | Stops at the first hidden difference between two versions | 8.5 | Parked: not checked yet | 11 |
@@ -59,6 +60,7 @@
 | RecoverableCascade | Follows an insurer's failure through the chain | 8.3 | Parked: real contracts are private | 13 |
 | StandIn + RaceLedger | Payments keep going while a bank's main system is down, with a limit on losses | 8.3 (Claude 6.8) | Parked: Monzo and FYNDNA already do much of it | 20 |
 | TimeIsland | Keeps working when the time source cannot be trusted | 8.3 | Parked: not checked yet | 22 |
+| RideChain | One cancelled wheelchair journey is used to rescue several others | 8.3 | Parked: close research and products exist | 26 |
 | MethaneProof | Do repaired gas leaks stay fixed | 8.2 | Parked: not checked yet | 8 |
 | Vaccine | Spreads a tested, expiring protection to sibling services | 8.2 | Parked: a wrong rule could cause an outage | 11 |
 | WaveBrake | Clears a robot traffic jam by slowing one robot | 8.2 | Parked: MIT and Symbotic overlap | 11 |
@@ -91,6 +93,7 @@
 | SecondFactory | Turns one factory's extra ingredients into another's product | 8.0 | Parked: not checked yet | 23 |
 | ClauseWave + CovenantMesh | Contract and debt clauses that set each other off | 8.0 (Cursor 7) | Parked: real contracts are often unclear | 24 |
 | QuoteWeave | Answers many overlapping price searches with one calculation | 8.0 | Parked: products exist | 25 |
+| DockChain | One free unloading slot improves appointments at several warehouses | 8.0 | Parked: not checked yet | 26 |
 | AirShed | Neighbourhood air pollution | 7.9 | Parked: EPA AirFuse overlaps | 8 |
 | RootCell | True causes of defects and the fewest trials to confirm | 7.9 | Parked: active research, causRCA data is open | 12 |
 | PensionLineage | Lost pensions traced through company mergers | 7.9 | Next candidate: public filings exist | 13 |
@@ -109,6 +112,7 @@
 | KeyStorm | Replaces thousands of leaked keys fast without an outage, even with unknown users | 7.8 (Claude 7.2) | Next candidate: logs alone cannot prove a key is unused | 16, 18 |
 | SurgeSplit | Shares many injured people between hospitals | 7.8 (Cursor 5) | Parked: true capacity is unknown in the first hour | 21 |
 | OneLedger | Joins two sets of books with nothing doubled or lost | 7.8 (Cursor 6) | Parked: close to DayClose | 24 |
+| PostSwap | Nurses, teachers or officers swap workplaces in large loops | 7.8 (Claude 7.2) | Next candidate | 26 |
 | CareReach | Real specialist access | 7.7 | Parked: no public waiting times | 8 |
 | TowerProof | Events where stacked insurance leaves nobody paying | 7.7 | Parked: turning contracts into logic is most of the work | 13 |
 | DigStage | Digs deep next to buildings without damaging them | 7.7 | Parked: needs a ground engineer | 19 |
@@ -123,6 +127,7 @@
 | CoreSwap | Replaces a bank's old core system while it runs | 7.6 (Cursor 5) | Parked: too large, close to MigrationProver | 20 |
 | ClaimWave | Gets ready for many crop insurance claims at once | 7.6 | Parked: close to ClaimSurge | 23 |
 | QueueShield | Moves customers only as fast as the service team can cope | 7.6 | Parked: not checked yet | 24 |
+| CoupledTheatreDay | Refills a cancelled operation so staff, equipment and beds still fit | 7.6 (Cursor 7) | Parked: products exist | 26 |
 | mcp-leakcheck | Checks whether AI apps leave server processes running after closing | 7.5 | **First version public**: https://github.com/veeraiahMadamanchi7777/mcp-leakcheck | 1 |
 | PayProof | Weeks of hours and pay stubs become an evidence pack for unpaid wages | 7.5 | Parked: needs a clearer difference | 4 |
 | TenderWatch | Flags risky patterns in public contracts | 7.5 | Parked: strong candidate if made simple | 6 |
@@ -139,6 +144,7 @@
 | PurposeJoin | Carries the legal purpose of data through every step | 7.4 | Parked: not checked yet | 14 |
 | ShelfCommit | Shelf, till and online prices change together | 7.4 | Parked: not checked yet | 18 |
 | RippleBuild | Cheapest place to stop a late design change | 7.4 | Parked: existing tools cover much of it | 19 |
+| GridChain | Projects waiting for electricity swap temporary connection dates | 7.4 | Parked: not checked yet | 26 |
 | ClaimCompiler | Payer policies as executable checks | 7.3 | Parked: not checked yet | 9 |
 | SupplyShock | Hidden shared suppliers | 7.3 | Parked: crowded | 10 |
 | HoursProof | Every lawful way to split one storm into insured events | 7.3 | Parked: a simple method did as well in ChatGPT's test | 13 |
@@ -152,6 +158,7 @@
 | PortSwap | Swaps port appointments between truck fleets | 7.2 | Parked: not checked yet | 18 |
 | CallWeave | Merges emergency calls without hiding a second emergency | 7.2 (Cursor 6) | Parked: a wrong merge can kill | 21 |
 | StableRoute | Steers calculations away from unstable number formats | 7.2 | Parked | 22 |
+| TrustStepChain + BedChain | One free bed releases a chain of beds | 7.2 (Cursor 8) | Parked: hard to know who is ready to move | 26 |
 | AgentControl | Control plane for company AI agents | 7.1 | Parked: crowded | 9 |
 | GridBalance | Batteries, vehicles and factories as one reserve | 7.1 | Parked: crowded | 10 |
 | FamilyAllocation | Competing tax claims for the same child | 7.1 | Parked: could harm families if wrong | 13 |
@@ -173,6 +180,7 @@
 | CoverCut | Which foreign accounts to fund before each cut-off | 7.0 | Parked: vendors exist | 20 |
 | AllergenOrder | Orders products so no allergen carries over | 7.0 (Cursor 6) | Parked: plants already use cleaning rules | 23 |
 | TowerRetire | Joins two phone networks and closes spare towers | 7.0 | Parked: planning products exist | 24 |
+| EngineChain | One spare aircraft engine serves several airlines in turn | 7.0 | Parked: not checked yet | 26 |
 | InventoryReality | True shelf stock from conflicting signals | 6.9 | Parked: not checked yet | 9 |
 | CrewReset | Airline recovery | 6.9 | Parked | 10 |
 | RestitutionFlow | Court-ordered money reaches victims | 6.9 | Parked | 13 |
@@ -183,6 +191,7 @@
 | ArtifactPurge | Finds and rebuilds everything made from one tainted part | 6.8 | Parked: not checked yet | 16 |
 | CableMend | Repair order for broken undersea cables | 6.8 | Parked: a simple method was nearly perfect in ChatGPT's test | 19 |
 | DebtKnot | Cancels circular debts without showing invoices | 6.8 | Parked: recent papers and a working design exist | 20 |
+| LoadChain | Rival hauliers swap trips without revealing customers | 6.8 (Cursor 3) | Parked: crowded | 26 |
 | BatchProof | Proves planned network maintenance cannot cut off a region | 6.7 (was 8.3) | Parked: a simple method came within 0.1% of perfect in ChatGPT's test | 10, 15, 18 |
 | WardStock | Medicine sharing between hospitals | 6.7 | Parked | 10 |
 | ProcessTwin | Simulates operations from event logs | 6.6 | Parked: strong vendors | 9 |
@@ -198,6 +207,7 @@
 | TariffUnwind | Recomputes everything after a duty is struck down | 6.5 | Parked: refunds are already far along | 18 |
 | BlindPlan | Joint planning before approval without seeing secrets | 6.5 (Cursor 2) | Dropped: hiding secrets does not make it legal | 24 |
 | RunBrake | Tells a real run on a bank from a rumour | 6.4 | Parked: a wrong alarm is harmful | 20 |
+| SeatChain | Same idea as RescueChain | 6.4 | Merged into RescueChain | 26 |
 | AccessGraph | Who can really do what across systems | 6.3 | Parked: strong vendors | 9 |
 | FieldTwin | Storm repair crews | 6.3 | Parked: already exists | 10 |
 | BoxBarter | Competitors swap empty containers | 6.3 | Parked | 12 |
