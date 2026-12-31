@@ -184,7 +184,6 @@
 | MeldAccess | Joins two companies' access rights safely | 7.3 (Cursor 4) | Parked: close to AccessGraph | 24 |
 | AnswerRace | Pays the first supplier that gives a good answer | 7.3 | Parked | 25 |
 | ThinTrial | Removes needless measurements from a trial | 7.3 | Parked: not checked yet | 27 |
-| FreshCheck | Proves a test run used your latest edit, not an old saved copy | 7.3 (Claude) | Tech candidate: reproduced in Python, but one setting fixes it; other tools not tested | 30 |
 | GhostMap | Recovers a system map from timing alone | 7.2 | Parked: several research systems exist | 11 |
 | PartSwap | Substitutes for a part that disappears | 7.2 | Parked: crowded | 12 |
 | PortSwap | Swaps port appointments between truck fleets | 7.2 | Parked: not checked yet | 18 |
@@ -215,13 +214,13 @@
 | TowerRetire | Joins two phone networks and closes spare towers | 7.0 | Parked: planning products exist | 24 |
 | EngineChain | One spare aircraft engine serves several airlines in turn | 7.0 | Parked: not checked yet | 26 |
 | CueAlign + SimulcastDebt | Matches music to recut films, and finds events paid for twice | 7.0 and 6.0 (Cursor) | Parked: not checked yet | 28 |
-| HookLeak | A test inside a git commit hook damages the real repository | 7.0 (Claude) | Tech candidate: reproduced in a worktree, but one line fixes it | 30 |
 | InventoryReality | True shelf stock from conflicting signals | 6.9 | Parked: not checked yet | 9 |
 | CrewReset | Airline recovery | 6.9 | Parked | 10 |
 | RestitutionFlow | Court-ordered money reaches victims | 6.9 | Parked | 13 |
 | PhantomDemand | True demand behind duplicate orders | 6.9 | Parked: one company rarely sees enough | 18 |
 | WhoAgreed | Settles what two companies' agents really agreed | 6.9 (Cursor 5) | Parked: payment rules already cover much of it | 25 |
 | LotForward | Finds everything that used a failed batch | 6.9 | Parked: laboratory software does much of it | 27 |
+| HookLeak | A test inside a git commit hook damages the real repository | 6.8 (judge) | Judge: check more. Real damage in many projects, but one line fixes it and a small rival, hookenv, exists. Next: try 20 public projects | 30 |
 | HeatShift | Foundries sell power flexibility | 6.8 | Parked | 12 |
 | ForkMerge | Joins database copies that drifted apart | 6.8 | Parked: may join CompanyUndo | 14 |
 | ArtifactPurge | Finds and rebuilds everything made from one tainted part | 6.8 | Parked: not checked yet | 16 |
@@ -242,7 +241,7 @@
 | PartyClosure | Blocked owners hidden behind other companies | 6.5 (Claude) | Parked: not checked yet | 18 |
 | TariffUnwind | Recomputes everything after a duty is struck down | 6.5 | Parked: refunds are already far along | 18 |
 | BlindPlan | Joint planning before approval without seeing secrets | 6.5 (Cursor 2) | Dropped: hiding secrets does not make it legal | 24 |
-| CancelGhost | You press stop, but the AI agent's command keeps running | 6.5 (Claude, was 8.2) | Parked: in a real terminal only one narrow case is left, cleanup tools exist | 29, 30 |
+| LockDrop | Reading its own SQLite file can switch off the lock, and a saved change disappears | 6.5 (judge) | Judge: check more. Real silent loss, but rare at a normal pace. Next: find three real apps that load SQLite twice | 50 |
 | RunBrake | Tells a real run on a bank from a rumour | 6.4 | Parked: a wrong alarm is harmful | 20 |
 | SeatChain | Same idea as RescueChain | 6.4 | Merged into RescueChain | 26 |
 | AccessGraph | Who can really do what across systems | 6.3 | Parked: strong vendors | 9 |
@@ -262,11 +261,18 @@
 | SheetScar | Finds silent damage in one spreadsheet | 5.5 | Dropped: free tools cover most of it | 3 |
 | TravelGap | Villages too far from emergency care | 5.5 | Dropped: exists | 6 |
 | CellSlot | Schedules one-patient cell therapies | 5.5 | Parked | 17 |
+| FreshCheck | Proves a test run used your latest edit, not an old saved copy | 5.0 (judge) | Judge: drop unless other tools fail too; one setting fixes Python | 30 |
 | BillMatch | Compares a hospital bill with the insurer's statement | 5.0 | Dropped: exists | 4 |
 | DueCheck | One engine for promised versus received | 5.0 | Dropped: too broad | 5 |
 | QueueClear | Grid connection studies that survive withdrawals | 5.0 | Parked | 15 |
 | SignalSplit | Separates real side effects from reporting changes | 5.0 | Parked: established methods exist | 17 |
+| HalfBuilt | A build stopped by force is later accepted as finished | 5.0 (judge) | Dropped: not seen with a real C compiler | 40 |
+| EditRace | A file saved while it is being compiled is never rebuilt | 5.0 (judge) | Dropped: known since 2015, ninja avoids it | 40 |
+| CascadeTrap | A database upgrade of one table deletes rows in others | 5.0 (judge) | Dropped: `sqlite-doctor` already finds it | 50 |
+| BackupRace | A backup made during writing misses saved rows | 5.0 (judge) | Dropped: official backup methods work | 50 |
+| CancelGhost | You press stop, but the AI agent's command keeps running | 4.5 (judge, was 8.7) | Dropped: one narrow case left in one app, cleanup tools exist | 29, 30 |
 | AlertLookup | Checks medicine batches against alerts | 4.5 | Dropped: exists | 6 |
+| VolumeLock | Tests whether a disk or share really honours database locks | 4.5 (judge) | Dropped: hard to prove on one Mac | 50 |
 | DrawbackMatch | Matches exports to imports to recover duty | 4.3 | Dropped: sold already | 18 |
 | Failure Ledger | Tracks failed tests until they pass again | 4.0 | Dropped: cut from 7.5 after challenge | 2 |
 | AppealPack | Organises a health insurance appeal | 4.0 | Dropped: exists, wrong deadlines are harmful | 4 |
@@ -286,6 +292,7 @@
 | ClaimSurge | Plans repairs after a disaster | 3.0 (Cursor) | Dropped: ordinary scheduling | 13 |
 | ChatVault | Offline search of chat exports | 2.5 | Dropped: exists | 3 |
 | RecallMatch | Checks an item list against recalls | 2.5 | Dropped: exists | 4 |
+| HalfInstall | A killed package install is later accepted as complete | 2.5 (judge) | Dropped: did not fail in 15 of 15 tries | 40 |
 | Skill lockfile | Pins agent skills and shows changes | 2.0 | Dropped: exists | 2 |
 | Claim receipts | Checks "tests pass" against the transcript | 2.0 | Dropped: exists | 2 |
 | GateCard | Offline card of who may collect a child | 2.0 | Dropped: unsafe if out of date | 5 |
@@ -294,16 +301,16 @@
 | Quote and number checker | Checks a report against its sources | n/a | Dropped before judging: sourcetrace exists | 3 |
 | AI tool inventory | Lists what AI tools installed on a computer | n/a | Dropped before judging: exists | 3 |
 | WrongId | An AI agent sends a slightly wrong ID number to a tool, with no error | not rated yet | Lead idea of round 31: reproduced in two apps; waiting for the judge | 31 |
-| LockDrop | Reading its own SQLite file can switch off the lock, and a saved change disappears | not rated yet | Lead idea of round 50: reproduced; waiting for the judge | 50 |
-| HalfBuilt | A build stopped by force is later accepted as finished | not rated yet | Reproduced in make, not in ninja; simple fixes exist | 40 |
-| EditRace | A file saved while it is being compiled is never rebuilt | not rated yet | Reproduced in make, not in ninja; known since 2015 | 40 |
-| HalfInstall | A killed package install is later accepted as complete | not rated yet | Did not fail in 15 of 15 tries | 40 |
-| CascadeTrap | A database upgrade of one table deletes rows in others | not rated yet | Reproduced; `sqlite-doctor` already finds it | 50 |
-| BackupRace | A backup made during writing misses saved rows | not rated yet | Reproduced; official backup methods work | 50 |
-| VolumeLock | Tests whether a disk or share really honours database locks | not rated yet | Not tested | 50 |
 | CutManual | The end of a long tool description never reaches the agent | not rated yet | Reported by others, not tested | 31 |
 | TwoFaces | A tool answers in two forms that disagree, and the agent sees one | not rated yet | Partly seen | 31 |
 | LateServer | A slow MCP server is skipped and its tools are missing | not rated yet | Reported by others, not tested | 31 |
 | FullErrorPipe | An MCP server freezes because nobody reads its error output | not rated yet | From Cursor, not tested; close to PipeFill | 31 |
 | CrossedReplies | Two tool calls at once get each other's answers | not rated yet | From Cursor, not tested | 31 |
 | ForgottenSession | A lost MCP session quietly starts empty | not rated yet | From Cursor, not tested | 31 |
+| FileClash | Two packages own the same file, and removing one breaks the other | not rated yet | Lead idea of round 32: found in 2 of 17 real setups; uv is a strong rival; waiting for the judge | 41, 32 |
+| LooksInstalled | Packages listed as installed but with missing or changed files | not rated yet | Reproduced with made-up packages; no real case found in 17 setups; waiting for the judge | 41, 32 |
+| BinClash | Two npm packages bring the same command, and the installer decides which one runs | not rated yet | Reproduced with made-up packages; waiting for the judge | 41, 32 |
+| LastWords | A page says it saves, but the last words typed are lost on closing | not rated yet | Lead idea of round 51: reproduced; waiting for the judge | 51 |
+| CommaTen | A number box turns 1,5 into 15 | not rated yet | Reproduced; waiting for the judge | 51 |
+| PasteCut | A password box quietly cuts a long pasted password | not rated yet | Reproduced; waiting for the judge | 51 |
+| UpgradeHang | A site's new version waits forever because an old tab is open | not rated yet | Reproduced; waiting for the judge | 51 |
