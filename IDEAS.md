@@ -256,6 +256,7 @@
 | AccessGraph | Who can really do what across systems | 6.3 | Parked: strong vendors | 9 |
 | FieldTwin | Storm repair crews | 6.3 | Parked: already exists | 10 |
 | BoxBarter | Competitors swap empty containers | 6.3 | Parked | 12 |
+| ShortExport | A CSV export breaks halfway, and the user gets a short file with no error | 6.3 (judge) | Judge: check more. Confirmed with a real cut database connection; needs one well-known app that does it | 39 |
 | FreshRelay | Moves ageing food between shops | 6.2 | Parked: crowded | 18 |
 | LastWords | A page says it saves, but the last words typed are lost on closing | 6.2 (judge) | Judge: check more. Next: test five open-source editors with long text | 51 |
 | MovedBookings | Saved appointments show the wrong hour after a government changes its clock rules | 6.2 (judge) | Judge: check more. Needs two public reports of real bookings damaged and one real booking app | 53 |
@@ -284,6 +285,7 @@
 | DidItHappen | One tester for: I stopped, or the line dropped, but did it still happen? | 5.5 (judge) | Judge: check more. Joins three small ideas; not tested as one | 59 |
 | WrongTenant | A shared database connection still acts as the last customer | 5.5 (judge) | Judge: check more. Not tested yet | 57 |
 | OneSecondLimit | A time limit is ignored because the command left a helper running | 5.5 (judge) | Judge: drop. Stopping the whole group fixes it | 35 |
+| HalfOrder | An AI's instruction arrives half finished, gets repaired, and is carried out anyway | 5.5 (judge) | Judge: drop alone (round 39). Round 42 adds much stronger evidence: open reports for LangChain, LlamaIndex, Spring AI, Agno and Kiro; waiting for a new rating | 39, 42 |
 | FreshCheck | Proves a test run used your latest edit, not an old saved copy | 5.0 (judge) | Judge: drop unless other tools fail too; one setting fixes Python | 30 |
 | BillMatch | Compares a hospital bill with the insurer's statement | 5.0 | Dropped: exists | 4 |
 | DueCheck | One engine for promised versus received | 5.0 | Dropped: too broad | 5 |
@@ -300,6 +302,7 @@
 | DeadPin | A misspelled version pin does nothing, and nobody is told | 5.0 (judge) | Judge: drop for npm. cve-lite already has a rule for it | 32 |
 | StashCross | One agent takes another agent's put-away work, because worktrees share it | 5.0 (judge) | Judge: drop alone; make it a test case of RaceTree | 34 |
 | TableTwist | A table saved by one program loses rows when another opens it, with no error | 5.0 (judge) | Judge: drop. One PHP setting fixes the serious part | 58 |
+| CutStream | An app saves half of an AI answer as if it were complete | 5.0 (judge) | Dropped: the free tool llmock already does it | 39 |
 | CancelGhost | You press stop, but the AI agent's command keeps running | 4.5 (judge, was 8.7) | Dropped: one narrow case left in one app, cleanup tools exist | 29, 30 |
 | AlertLookup | Checks medicine batches against alerts | 4.5 | Dropped: exists | 6 |
 | VolumeLock | Tests whether a disk or share really honours database locks | 4.5 (judge) | Dropped: hard to prove on one Mac | 50 |
@@ -342,5 +345,4 @@
 | TwoSorts | A database and a page sort the same names differently | not rated yet | Reproduced; waiting for the judge | 33 |
 | NeverExpires | A broken date never counts as expired | not rated yet | From Cursor, not tested | 33 |
 | PageSkip | A paged list skips items when something is deleted | not rated yet | Not tested | 33 |
-| ShortExport | A CSV export breaks halfway, and the user gets a short file with no error | not rated yet | Lead idea of round 39: reproduced in 9 of 12 server setups; few public reports found; waiting for the judge | 39 |
-| CutStream | An app saves half of an AI answer as if it were complete | not rated yet | Second idea of round 39: real reports, but Claude Code and opencode are safe and a free test tool exists; waiting for the judge | 39 |
+| ByteDrift | An AI agent changes one word and damages accents or line endings elsewhere in the file | not rated yet | Second idea of round 42: Cursor and opencode were safe, Claude Code now refuses; mostly solved; waiting for the judge | 42 |
