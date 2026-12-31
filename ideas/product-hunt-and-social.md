@@ -1,6 +1,6 @@
 # Ideas from Product Hunt and X
 
-Collected on 31 December 2026. 400 ideas: 326 from Product Hunt and 74 from public posts on X. No ratings.
+Collected on 31 December 2026. 524 ideas: 438 from Product Hunt and 86 from public posts on X. No ratings.
 
 - Descriptions are in our own words, based on each launch's short summary or the post. The products were not tried.
 - Product Hunt links come from its public feeds, mostly 2025 and 2026. They are not a popularity ranking. The site blocks automatic checks, so the links were not opened one by one.
@@ -414,6 +414,158 @@ Collected on 31 December 2026. 400 ideas: 326 from Product Hunt and 74 from publ
 | moop | Social network with words only | https://www.producthunt.com/products/moop/launches/moop |
 | Knocker | Opens building doors with your voice | https://www.producthunt.com/products/knocker-3/launches/knocker-4 |
 
+### Languages and translation
+
+| Idea | What it does | Link |
+|---|---|---|
+| Sayo | Translates calls and videos as people speak | https://www.producthunt.com/products/sayo/launches/sayo |
+| CROON | Dubs whatever is playing on your phone, live | https://www.producthunt.com/products/croon/launches/croon |
+| LingoMic | Speak your language in a meeting and others hear theirs | https://www.producthunt.com/products/lingomic/launches/lingomic |
+| PixLate | Translates a document but keeps its pictures and layout | https://www.producthunt.com/products/pixlate/launches/pixlate |
+| Tori | Listening practice made from your own Japanese sentences | https://www.producthunt.com/products/tori-japanese-listening-srs/launches/tori-3 |
+| Dictoterix | Teaches a language by playing different sounds to each ear | https://www.producthunt.com/products/dictoterix/launches/dictoterix |
+| Reeno | An AI phones you at random to practise speaking | https://www.producthunt.com/products/reeno/launches/reeno |
+| YABAI | One piece of real Japanese slang at a time | https://www.producthunt.com/products/yabai/launches/yabai |
+| Keysake | Pick up English while typing Chinese | https://www.producthunt.com/products/keysake-ai/launches/keysake |
+| WaseiGo | Japanese words that only look like English | https://www.producthunt.com/products/waseigo/launches/waseigo |
+| WIT | Warns when a phrase means something else in another English | https://www.producthunt.com/products/wit-will-it-travel/launches/wit-2 |
+| Termy | Learn a language from games, films and websites | https://www.producthunt.com/products/termy-language-learning/launches/termy-dada3c66-5e0a-4d7c-91f8-1ddef3db7977 |
+| Speakworld | Explore worlds and talk to locals to learn a language | https://www.producthunt.com/products/speakworld/launches/speakworld |
+| Mainichi | Learn Japanese by travelling through its regions | https://www.producthunt.com/products/mainichi-2/launches/mainichi-2 |
+| StickerWords | Turns things around you into word stickers | https://www.producthunt.com/products/stickerwords/launches/stickerwords |
+| FlaiChat | Group chat where everyone reads their own language | https://www.producthunt.com/products/flaichat/launches/flaichat-2 |
+| Echoes | Call anyone in any language with a voice like yours | https://www.producthunt.com/products/echoes-4/launches/echoes-6 |
+| AuraSpeak | Two people talk across languages by scanning a code | https://www.producthunt.com/products/auraspeak/launches/auraspeak |
+
+### Friends, love and gatherings
+
+| Idea | What it does | Link |
+|---|---|---|
+| Wingman | Reminds you to text your partner | https://www.producthunt.com/products/wingman-8/launches/wingman-8 |
+| CozyTwo | Couples living apart build a home together | https://www.producthunt.com/products/cozytwo/launches/cozytwo |
+| Candle (YC F24) | One small shared moment each day for a couple | https://www.producthunt.com/products/candle-4/launches/candle-yc-f24 |
+| Twogether | Shared list of date ideas | https://www.producthunt.com/products/twogether/launches/twogether |
+| No Contact Tracker | Helps you stay out of contact after a break-up | https://www.producthunt.com/products/no-contact-tracker-let-them-go/launches/no-contact-tracker |
+| Browser.dating | Matches people by what they browse | https://www.producthunt.com/products/browser-dating/launches/browser-dating |
+| Shredder | Finds people to ski and snowboard with | https://www.producthunt.com/products/shredder/launches/shredder |
+| You Match Them | Your friends pick your date for you | https://www.producthunt.com/products/you-match-them/launches/you-match-them |
+| Lettre.app | Handwritten letters and pen friends on a tablet | https://www.producthunt.com/products/lettre-app/launches/lettre-app-2 |
+| Dila | Make friends through music playlists | https://www.producthunt.com/products/dila/launches/dila |
+| Badgey | Your phone becomes a name badge that faces the room | https://www.producthunt.com/products/badgey/launches/badgey |
+| flat.social | Playful 3D rooms where remote teams meet | https://www.producthunt.com/products/flat-social/launches/flat-social-3 |
+| PartyVote | Guests vote for the next song at a party | https://www.producthunt.com/products/partyvote/launches/partyvote |
+| Guestlense | Guests scan a code to share wedding photos | https://www.producthunt.com/products/guestlense/launches/guestlense |
+| Lets Finally Meet! | Helps busy friends finally meet up | https://www.producthunt.com/products/lets-finally-meet/launches/lets-finally-meet |
+| Party! Disposable Camera | A disposable camera for the whole party | https://www.producthunt.com/products/hipstamatic-2/launches/party-disposable-camera |
+| Hurrayy! | Finds small celebrations you did not know about | https://www.producthunt.com/products/hurrayy/launches/hurrayy |
+| voxu.fm | Guests leave voice messages at a wedding | https://www.producthunt.com/products/voxu-fm/launches/voxu-fm |
+| FestiPlannr | Friends plan a festival together | https://www.producthunt.com/products/festiplannr/launches/festiplannr |
+| WhoWasAt | Remembers who you met at each event | https://www.producthunt.com/products/whowasat/launches/whowasat |
+| PickleMatch | First dates on a pickleball court | https://www.producthunt.com/products/picklematch/launches/picklematch |
+| bonds chat | A shared AI pet that dies if friends stop talking | https://www.producthunt.com/products/bonds-2/launches/bonds-chat |
+| Muse Network by Meta | Your assistant makes plans with your friends' assistants | https://www.producthunt.com/products/muse-by-meta |
+
+### Headsets and 3D worlds
+
+| Idea | What it does | Link |
+|---|---|---|
+| StereoLift Live | Puts your computer desktop around you in 3D | https://www.producthunt.com/products/stereolift-live/launches/stereolift-live |
+| Sketchar for Meta Quest | Trace a drawing onto real paper through a headset | https://www.producthunt.com/products/sketchar-for-meta-quest/launches/sketchar-for-meta-quest |
+| Slice of Music | Cut blocks to the beat, open source | https://www.producthunt.com/products/slice-of-music/launches/slice-of-music |
+| Water Me Hard | Plants with a bad attitude, in mixed reality | https://www.producthunt.com/products/water-me-hard/launches/water-me-hard |
+| Mahou | Magical art exhibitions in a headset | https://www.producthunt.com/products/mahou-immersive-art-exhibits-avp/launches/mahou |
+| Trombonest | Play the trombone in virtual reality | https://www.producthunt.com/products/trombonest/launches/trombonest |
+| Lungy | Breathing exercises with calming 3D shapes | https://www.producthunt.com/products/lungy-spaces-for-apple-vision-pro/launches/lungy-3 |
+| Sunlight for Apple Vision Pro/VisionOS | A moving 3D view of the time to sunrise | https://www.producthunt.com/products/sunlight-for-apple-vision-pro-visionos/launches/sunlight-for-apple-vision-pro-visionos |
+| BLINNK and the Vacuum of Space | Space adventure designed for autistic players | https://www.producthunt.com/products/blinnk-and-the-vacuum-of-space/launches/blinnk-and-the-vacuum-of-space |
+| Sense Relief | Watch app meant to ease motion sickness | https://www.producthunt.com/products/sense-relief/launches/sense-relief |
+| Memory Gardens | Turns memories into a story for later generations | https://www.producthunt.com/products/memory-gardens/launches/memory-gardens |
+| worldsplat | Turns 3D sketches into whole worlds | https://www.producthunt.com/products/worldsplat/launches/worldsplat |
+| Frameboy by World Labs | Explore generated worlds as you walk through them | https://www.producthunt.com/products/marble-by-world-labs/launches/frameboy-by-world-labs |
+
+### Writing and thinking
+
+| Idea | What it does | Link |
+|---|---|---|
+| Boop Diary | A diary that draws your day for you | https://www.producthunt.com/products/boop-diary |
+| Mime | Mouth words silently and they are typed | https://www.producthunt.com/products/mime/launches/mime |
+| Inkrail | A cosy typewriter for deep work | https://www.producthunt.com/products/inkrail/launches/inkrail |
+| Memorias | Interviews you and turns your stories into a book | https://www.producthunt.com/products/memorias-3/launches/memorias-3 |
+| The Writer's Quarter | Novel planning software with no AI in it | https://www.producthunt.com/products/the-writer-s-quarter/launches/the-writer-s-quarter |
+| Lume | Shake the mouse to open a note | https://www.producthunt.com/products/lume-floating-notes-for-windows/launches/lume-15b3ea44-5636-458d-93a7-aaad6aa5eaf3 |
+| Ryu Journal | A journal for busy minds that need to let go | https://www.producthunt.com/products/ryu-journal/launches/ryu-journal |
+| Tower of HN | Walk through a tower and hear online comments aloud | https://www.producthunt.com/products/tower-of-hn |
+| Murmur | Private notes made by speaking | https://www.producthunt.com/products/murmur-15/launches/murmur-8a4d3505-bb21-4894-9ae3-db2e1f477d4f |
+| Hourly Journal | Write a line each hour to understand your day | https://www.producthunt.com/products/hourly-journal/launches/hourly-journal |
+| Kumochi | Voice journal that answers with art | https://www.producthunt.com/products/emochi-2/launches/kumochi |
+
+### News and media
+
+| Idea | What it does | Link |
+|---|---|---|
+| Fack’d | Checks facts while a video plays | https://www.producthunt.com/products/fack-d/launches/fack-d |
+| Newsology | Follow a story and see how each side tells it | https://www.producthunt.com/products/newsology/launches/newsology |
+| Nutgrafe | Any article in one short paragraph | https://www.producthunt.com/products/nutgrafe/launches/nutgrafe-2 |
+| Springfield Oracle | Checks every prediction a cartoon is said to have made | https://www.producthunt.com/products/springfield-oracle/launches/springfield-oracle |
+| Analog Reader | Prints your newsletters as a newspaper | https://www.producthunt.com/products/analog-reader/launches/analog-reader |
+| DeepGuard | Tells you whether a video is fake | https://www.producthunt.com/products/deepguard/launches/deepguard |
+| Gov Action List | Tracks what the government is doing | https://www.producthunt.com/products/gov-action-list/launches/gov-action-list |
+| CutCat | Skips scenes you marked while you watch a film | https://www.producthunt.com/products/cutcat/launches/cutcat |
+| Offreel | Video and photo apps without the short clips | https://www.producthunt.com/products/offreel/launches/offreel |
+| How It Spread | Shows how something went viral, step by step | https://www.producthunt.com/products/how-it-spread/launches/how-it-spread |
+| DissNation | Archive of insult songs and what they really mean | https://www.producthunt.com/products/dissnation/launches/dissnation |
+
+### Money
+
+| Idea | What it does | Link |
+|---|---|---|
+| CashOut | Blocks betting apps and shows what you saved | https://www.producthunt.com/products/cashout-quit-sportsbooks/launches/cashout-2 |
+| FinKitty | A pet that cheers when you handle money well | https://www.producthunt.com/products/finkitty/launches/finkitty |
+| Bread Budgeting 2.0 | A friendly budget app | https://www.producthunt.com/products/bread-budgeting/launches/bread-budgeting-2-0 |
+| Check Supply | Post a paper cheque from your computer | https://www.producthunt.com/products/check-supply/launches/check-supply |
+| MoneyVision | Shows savings goals on the home screen | https://www.producthunt.com/products/moneyvision/launches/moneyvision |
+| PayMeBack.lol | Simple record of who owes whom | https://www.producthunt.com/products/paymeback-lol/launches/paymeback-lol |
+| Kudos 3.0 | Finds money you are owed and gets it back | https://www.producthunt.com/products/kudos-smart-wallet/launches/kudos-3-0 |
+| SpendLog | Shows each thing you bought, not only the total | https://www.producthunt.com/products/spendlog/launches/spendlog |
+
+### Clever computer helpers
+
+| Idea | What it does | Link |
+|---|---|---|
+| Rimlet | Slide along the trackpad edge to control the computer | https://www.producthunt.com/products/rimlet |
+| Comilla | Type by moving your lips | https://www.producthunt.com/products/comilla |
+| Tesla Dive | Control your computer from your car | https://www.producthunt.com/products/tesla-dive |
+| Trash Day | Weekly rubbish collection for old files | https://www.producthunt.com/products/trash-day-3/launches/trash-day-3 |
+| Shop Honestly | Shows honest opinions while you shop | https://www.producthunt.com/products/honestly |
+| Cookie Away | Rejects cookie pop-ups for you | https://www.producthunt.com/products/cookie-away/launches/cookie-away |
+| TakTakBeam | Sends files between phones using light | https://www.producthunt.com/products/taktakbeam/launches/taktakbeam |
+| Monophone | Makes a smartphone behave like a simple phone | https://www.producthunt.com/products/noodle-seed |
+| Circul | Tells you when each kind of rubbish is collected in Japan | https://www.producthunt.com/products/circul |
+| Findy | Finds a file from what you vaguely remember | https://www.producthunt.com/products/findy-3/launches/findy-e37f9278-39f8-43dd-b8fa-63a20263cd7b |
+| Winq | Control your computer with a look and a wink | https://www.producthunt.com/products/winq/launches/winq |
+| Pass Designer | Design wallet cards and see the real result | https://www.producthunt.com/products/apple/launches/pass-designer |
+| FeelMyMac | Feel different textures through the trackpad | https://www.producthunt.com/products/feelmymac/launches/feelmymac |
+| Mac Duo | The screen turns to frosted glass as you close it | https://www.producthunt.com/products/mac-duo/launches/mac-duo |
+| MemoryPet 2.0 | A browser pet that shows how hard the computer works | https://www.producthunt.com/products/memorypet/launches/memorypet-2-0 |
+| Retro Y2K Theme | Makes any website look like the nineties | https://www.producthunt.com/products/retro-y2k-theme-90s-web-aesthetic/launches/retro-y2k-theme |
+| HoverScribble | Draw on top of any app | https://www.producthunt.com/products/hoverscribble/launches/hoverscribble |
+| Ichi Go | Turns a request into a 3D house and permit drawings | https://www.producthunt.com/products/ichi-go |
+| SolidCraft | 3D design for you and an AI together | https://www.producthunt.com/products/solidcraft |
+| ZigZag | Modern tools for machine embroidery | https://www.producthunt.com/products/zigzag-28f0d01e-cc3f-4e24-86c9-e98fb61b37df |
+
+### More sport and outdoors
+
+| Idea | What it does | Link |
+|---|---|---|
+| My Race Tracker | Records your races without the showing off | https://www.producthunt.com/products/my-race-tracker/launches/my-race-tracker |
+| Tourny | Runs sports tournaments | https://www.producthunt.com/products/tourny/launches/tourny |
+| Groupetto | Finds and organises group bike rides | https://www.producthunt.com/products/groupetto/launches/groupetto |
+| DiverPlus | Log and share scuba dives | https://www.producthunt.com/products/diverplus/launches/diverplus |
+| Runo | Music with a beat that keeps your running pace | https://www.producthunt.com/products/runo-the-metronome-for-runners/launches/runo |
+| Snowly | Plan ski trips with friends and remember each run | https://www.producthunt.com/products/snowly-2/launches/snowly-2 |
+| Detourmap | Map of places worth a detour | https://www.producthunt.com/products/detourmap/launches/detourmap |
+| Maptera | Map of places chosen by people you trust | https://www.producthunt.com/products/maptera/launches/maptera-2 |
+
 ## X
 
 ### Ideas people asked for on X
@@ -514,3 +666,20 @@ Collected on 31 December 2026. 400 ideas: 326 from Product Hunt and 74 from publ
 | 3D map of AI work | Shows months of coding sessions as terrain | https://x.com/i/status/2036479827193090399 |
 | Browser photo editor | A layered image editor without a subscription | https://x.com/i/status/2100946395972976843 |
 | Holographic cards | Collectable cards with real depth and 3D parts | https://x.com/i/status/2104565735288938804 |
+
+### Machines and experiments
+
+| Idea | What it does | Link |
+|---|---|---|
+| Moving metal wall | 160 tiles tilt to follow the person watching | https://x.com/i/status/2137389200316268967 |
+| Sound camera | Shows where a sound comes from, using 64 microphones | https://x.com/i/status/2134313033677586459 |
+| Computer part from transistors | A working calculator chip built by hand in a student room | https://x.com/i/status/2016843774119596200 |
+| Fly brain flies a drone | A simulated insect brain steers a small drone | https://x.com/i/status/2099635431566377010 |
+| Bird feeder camera for mum | A $30 camera that names the birds that visit | https://x.com/i/status/2005399980022898939 |
+| Back pain body model | A wearable shows which muscles cause the pain | https://x.com/i/status/2097089544357327268 |
+| Snowboard with your body | A camera game you play by leaning | https://x.com/i/status/2135110195638628677 |
+| Endless motorcycle ride | A calm ride that never finishes, in the browser | https://x.com/i/status/2125995984400654658 |
+| Time travel map | Turns a real map view into another period of history | https://x.com/i/status/1999643389386506289 |
+| Art for old-style digit displays | An AI makes animations for simple segment screens | https://x.com/i/status/2022795109310537859 |
+| Shared hardware workshop | Design, track and order hardware together in a browser | https://x.com/i/status/2102597124760449345 |
+| One app for a whole company | Wish: chat, helpers and shared knowledge in one place | https://x.com/i/status/2132909807875117212 |
