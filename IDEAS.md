@@ -3,18 +3,20 @@
 | Idea | One line | Score | Status | Round |
 |---|---|---|---|---|
 | RecallZero | Every possible history of missing shipment records | 9.5 | Parked: only 3.5% better than a simple rule in ChatGPT's test | 11 |
+| DecayingProof + FallenStudy | Reopens a decision only when a doubtful study could really change it | 9.3 (Claude 7.1) | Parked: a simple formula did as well, close tool exists | 27 |
 | AccessWorks | Which elevator repairs restore the most step-free journeys | 9.2 (Claude 8.0) | **Built, not public yet**: strong New York result, but resting on a few elevators; not checked at real stations | 8 |
 | RecoveryGraph | Consistent recovery across systems | 9.2 (Cursor 6) | Carried into CompanyUndo | 9, 10 |
 | CompanyUndo | Removes one bad cause and its effects across a company, keeps the good work | 9.2 (Claude 8.2) | **Built, not public yet**: nothing wrongly called repaired, but 2 of 5 targets missed, simulated data only | 11 |
 | ClockLie | When clocks were wrong, which trades and decisions still stand | 9.2 (Claude 7.2) | Next candidate: small gain in ChatGPT's test, no clear cost found | 22 |
-| WrongedBefore | Finds and corrects past wrong decisions, even with missing records | 9.1 (Claude 7.9) | **Queued first**: waiting for a free build slot | 13 |
-| PromoProof | Proves no short run of orders and returns can break a shop's own price rules | 9.1 (Claude 7.6) | **Queued eighth** | 18 |
-| TooMuchOrganic | Proves a supply chain sold more than could exist, and picks the next record to request | 9.1 (Claude 7.9) | **Queued second** | 23 |
+| WrongedBefore | Finds and corrects past wrong decisions, even with missing records | 9.1 (Claude 7.9) | **Queued second**: waiting for a free build slot | 13 |
+| PromoProof | Proves no short run of orders and returns can break a shop's own price rules | 9.1 (Claude 7.6) | **Queued ninth** | 18 |
+| TooMuchOrganic | Proves a supply chain sold more than could exist, and picks the next record to request | 9.1 (Claude 7.9) | **Queued third** | 23 |
 | CareTruth | Nursing home staffing, inspections, fines and ownership joined | 9.0 | Next candidate | 8 |
 | IslandMode | Disconnected branches keep selling without overselling | 9.0 | Next candidate | 11 |
 | ReverseCompile | Data changes that carry their own compact undo | 9.0 | Parked: may join CompanyUndo | 11 |
 | DelayProof | Range of delay each side of a late project caused, with missing records | 9.0 (Claude 7.0) | Next candidate: small gain in ChatGPT's test; WrongedBefore tests a similar method first | 19 |
-| TaintBack + LyingCore | Finds processor cores that compute wrongly, then repairs only the records they damaged | 9.0 (Claude 7.6) | **Queued ninth** | 22 |
+| TaintBack + LyingCore | Finds processor cores that compute wrongly, then repairs only the records they damaged | 9.0 (Claude 7.6) | **Queued tenth** | 22 |
+| CalibrationDebt | A machine drifted for months: who was given a wrong result, and the fewest repeats needed | 9.0 (Claude 8.0) | **Queued first** | 27 |
 | WaterSentinel | Which water systems to test next | 8.9 | Parked: not checked yet | 8 |
 | GenealogyCut | How far a bad batch spread, what to test next, what to hold | 8.9 | Parked: only 2.6% better than a simple planner in ChatGPT's test, and unsafe with misleading tests | 12 |
 | LastRoad | When to order each area out of a fire or flood so nobody is trapped | 8.9 (Claude 6.3) | Parked: no better than a simple method in ChatGPT's test | 21 |
@@ -27,9 +29,10 @@
 | EpochGuard | Old automation can never delete what newer systems still need | 8.8 | Next candidate: not checked yet | 22 |
 | IngredientFirewall | Food makers that secretly depend on the same ingredient supplier | 8.8 | Parked: close to SupplyShock and SharedFate | 23 |
 | CleanSplit + LastTenant | Cheapest safe order for pulling two companies apart | 8.8 (Claude 6.5) | Parked: almost no gain over a simple rule in ChatGPT's test | 24 |
+| SameSource | Many laboratories fail because of one shared bad batch | 8.8 (Cursor 7) | Next candidate: batches are often not written down | 27 |
 | TrialLedger | Registered versus published trial outcomes | 8.7 | Parked: RegCheck and others overlap | 8 |
 | ChangeGuard | Predicts what a production change will break | 8.7 | Next candidate: learn overload behaviour from real traces | 9, 10 |
-| ChangeWitness | Proves a factory control program edit is safe, or plays the exact sequence that jams or collides | 8.7 (Claude 7.7) | **Queued fifth**: waiting for a free build slot | 12 |
+| ChangeWitness | Proves a factory control program edit is safe, or plays the exact sequence that jams or collides | 8.7 (Claude 7.7) | **Queued sixth**: waiting for a free build slot | 12 |
 | OriginProof | Where a product legally comes from when supplier facts are missing | 8.7 (Claude 7.5) | Next candidate: after WrongedBefore tests the same method | 18 |
 | DefectSignal | Vehicle defects before recalls | 8.6 | Dropped: many exist, weak signal | 8 |
 | PulseLedger | Proves where money went and catches fraud, odd timing and silent stops | 8.6 and 8.1 (Claude 8.0) | **Built, not public yet**: caught 173 of 200 planted incidents against 83, but most alerts are false alarms and the matching goal was narrowly missed; made-up data only | 9 |
@@ -39,8 +42,9 @@
 | RingBuild | Finishes flood barriers before the water arrives | 8.6 | Next candidate: not checked yet | 21 |
 | HoldProof + SiloKernel | Smallest safe hold after one contamination, when grain or milk has mixed | 8.6 (Cursor 8) | Next candidate: extends GenealogyCut to mixed goods | 23 |
 | InFlight | Moves half-finished work between two companies' systems | 8.6 (Claude 7.4) | Next candidate: must beat letting old cases finish | 24 |
-| RescueChain | Chains of small voluntary moves free seats for stranded travellers | 8.6 (Claude 7.8) | **Queued fourth** | 25 |
+| RescueChain | Chains of small voluntary moves free seats for stranded travellers | 8.6 (Claude 7.8) | **Queued fifth** | 25 |
 | HomeChain + ChainGuard | One empty public home starts a safe chain of moves | 8.6 (Claude 6.8) | Parked: small gain, close research exists. ChainGuard joins RescueChain | 26 |
+| CohortVault | Stores precious samples so one freezer failure does not ruin research | 8.6 | Parked: not checked yet | 27 |
 | ShiftBrief | Two staff schedules in, a personal change message per employee out | 8.5 | **First version public**: https://github.com/veeraiahMadamanchi7777/shiftbrief | 3 |
 | GridReality | Which power projects will really be built | 8.5 | Parked: not checked yet | 8 |
 | StateTwin | Stops at the first hidden difference between two versions | 8.5 | Parked: not checked yet | 11 |
@@ -50,13 +54,14 @@
 | Hydrograph | Street-level flood simulation | 8.4 | Parked: SFINCS is a strong base | 8 |
 | ScrapAlchemy | Good steel from uncertain scrap | 8.4 | Parked: not checked yet | 12 |
 | BlameNumber + NondetJournal | Exact replay of the past to explain why a figure moved | 8.4 | Parked: Causa and agent replay tools overlap | 14 |
-| TrialClash | Finds a possible patient whom one clinical trial system allows and another forbids | 8.4 (Claude 7.8) | **Queued sixth** | 17, 18 |
-| OrbitPact | Satellites from many owners dodge each other without causing the next danger | 8.4 (Claude 7.8) | **Queued seventh** | 19 |
+| TrialClash | Finds a possible patient whom one clinical trial system allows and another forbids | 8.4 (Claude 7.8) | **Queued seventh** | 17, 18 |
+| OrbitPact | Satellites from many owners dodge each other without causing the next danger | 8.4 (Claude 7.8) | **Queued eighth** | 19 |
 | DvpKnot + BridgeLots | Unblocks stuck trades and limits the harm of one failed transfer | 8.4 (Claude 6.0) | Parked: no real gain over a simple search in ChatGPT's test | 20 |
 | LifelineRestore + PowerBridge | Repair crews and generators keep critical sites alive | 8.4 | Parked: close to RecoveryWave and FieldTwin | 21 |
 | ColdIsland | Keeps the most food cold during a long power shortage | 8.4 | Parked: not checked yet | 23 |
 | RuleMeld | Joins two sets of customer rules without breaking a promise | 8.4 (Cursor 6) | Next candidate: not checked yet | 24 |
 | LongLeash + CapChain | Agents that hire other agents never spend more than allowed | 8.4 (Claude 6.8) | Parked: a 2026 paper already proves the main part | 25 |
+| HiddenOverlap | Finds "separate" studies that share patients | 8.4 (Cursor 6) | Parked: often cannot prove anything | 27 |
 | RecoverableCascade | Follows an insurer's failure through the chain | 8.3 | Parked: real contracts are private | 13 |
 | StandIn + RaceLedger | Payments keep going while a bank's main system is down, with a limit on losses | 8.3 (Claude 6.8) | Parked: Monzo and FYNDNA already do much of it | 20 |
 | TimeIsland | Keeps working when the time source cannot be trusted | 8.3 | Parked: not checked yet | 22 |
@@ -72,10 +77,11 @@
 | LabConsensus | Tells a real food test result from a laboratory that is off | 8.2 | Parked: close to LabDrift | 23 |
 | RemedyTwin | Can the part a regulator orders sold really survive alone | 8.2 | Next candidate: not checked yet | 24 |
 | GhostHold | Who may hold seats or stock, for how long, at what deposit | 8.2 (Cursor 5) | Next candidate: not checked yet | 25 |
+| WorthRepeating | Chooses the studies most worth repeating | 8.2 (Cursor 5) | Parked: the value of each decision is unknown | 27 |
 | TransitionalProof | People a new law leaves with no rule, or two | 8.1 | Parked: Catala and OpenFisca overlap | 13 |
 | DarkStart + QuietGate | Restarts an airport after losing all power | 8.1 | Parked: not checked yet | 19 |
 | FinalityGap | Which payments really happened after an outage destroys the confirmations | 8.1 (Claude 7.3) | Next candidate: may join PulseLedger | 20 |
-| WrongClose | Proves turning a valve or breaker is safe even when the network map is wrong | 8.1 (Claude 7.9) | **Queued third** | 21 |
+| WrongClose | Proves turning a valve or breaker is safe even when the network map is wrong | 8.1 (Claude 7.9) | **Queued fourth** | 21 |
 | DoubtBudget + CheckPlacement | Repeats only the calculations that matter most | 8.1 (Cursor 6 to 7) | Parked: needs a trusted failure model | 22 |
 | SortGuard | Detects that one spreadsheet column was sorted on its own | 8.0 | **First version public**: https://github.com/veeraiahMadamanchi7777/sortguard | 3 |
 | RationLog | Food ration promised versus food actually received | 8.0 | **Built, not public yet** | 5 |
@@ -94,6 +100,7 @@
 | ClauseWave + CovenantMesh | Contract and debt clauses that set each other off | 8.0 (Cursor 7) | Parked: real contracts are often unclear | 24 |
 | QuoteWeave | Answers many overlapping price searches with one calculation | 8.0 | Parked: products exist | 25 |
 | DockChain | One free unloading slot improves appointments at several warehouses | 8.0 | Parked: not checked yet | 26 |
+| BeamRescue | Replans a telescope or research ship after lost hours | 8.0 (Cursor 6) | Parked: schedulers exist | 27 |
 | AirShed | Neighbourhood air pollution | 7.9 | Parked: EPA AirFuse overlaps | 8 |
 | RootCell | True causes of defects and the fewest trials to confirm | 7.9 | Parked: active research, causRCA data is open | 12 |
 | PensionLineage | Lost pensions traced through company mergers | 7.9 | Next candidate: public filings exist | 13 |
@@ -104,6 +111,7 @@
 | SiliconFingerprint | Turns failures in use into better factory tests | 7.9 | Parked: needs real chips | 22 |
 | StandstillCut + HerdGhost | Stops an animal disease with the fewest movement bans | 7.9 (Cursor 8) | Next candidate: real movement records are private | 23 |
 | SameMind + WindowClear | Calms sudden rushes caused by agents that all think alike | 7.9 (Cursor 6) | Next candidate: the problem is shown in research | 25 |
+| SurrogateBridge | How much more proof an early drug result needs | 7.9 | Parked: not checked yet | 27 |
 | MigrationProver | Legacy migration with checked behaviour | 7.8 | Parked: very large for a small team | 9 |
 | SealedLedger | Proves a rule about private books | 7.8 | Parked: hard to prove the input is complete | 11 |
 | ClaimsBridge | Healthcare claims keep moving when a clearinghouse fails | 7.8 | Parked: no public live data | 10 |
@@ -128,6 +136,7 @@
 | ClaimWave | Gets ready for many crop insurance claims at once | 7.6 | Parked: close to ClaimSurge | 23 |
 | QueueShield | Moves customers only as fast as the service team can cope | 7.6 | Parked: not checked yet | 24 |
 | CoupledTheatreDay | Refills a cancelled operation so staff, equipment and beds still fit | 7.6 (Cursor 7) | Parked: products exist | 26 |
+| ProtocolSwitch | Changes a trial's rules safely across hundreds of sites | 7.6 | Parked: not checked yet | 27 |
 | mcp-leakcheck | Checks whether AI apps leave server processes running after closing | 7.5 | **First version public**: https://github.com/veeraiahMadamanchi7777/mcp-leakcheck | 1 |
 | PayProof | Weeks of hours and pay stubs become an evidence pack for unpaid wages | 7.5 | Parked: needs a clearer difference | 4 |
 | TenderWatch | Flags risky patterns in public contracts | 7.5 | Parked: strong candidate if made simple | 6 |
@@ -153,6 +162,7 @@
 | RipeWave | Harvests thousands of fields at the right time | 7.3 (Cursor 5) | Parked: products exist | 23 |
 | MeldAccess | Joins two companies' access rights safely | 7.3 (Cursor 4) | Parked: close to AccessGraph | 24 |
 | AnswerRace | Pays the first supplier that gives a good answer | 7.3 | Parked | 25 |
+| ThinTrial | Removes needless measurements from a trial | 7.3 | Parked: not checked yet | 27 |
 | GhostMap | Recovers a system map from timing alone | 7.2 | Parked: several research systems exist | 11 |
 | PartSwap | Substitutes for a part that disappears | 7.2 | Parked: crowded | 12 |
 | PortSwap | Swaps port appointments between truck fleets | 7.2 | Parked: not checked yet | 18 |
@@ -186,6 +196,7 @@
 | RestitutionFlow | Court-ordered money reaches victims | 6.9 | Parked | 13 |
 | PhantomDemand | True demand behind duplicate orders | 6.9 | Parked: one company rarely sees enough | 18 |
 | WhoAgreed | Settles what two companies' agents really agreed | 6.9 (Cursor 5) | Parked: payment rules already cover much of it | 25 |
+| LotForward | Finds everything that used a failed batch | 6.9 | Parked: laboratory software does much of it | 27 |
 | HeatShift | Foundries sell power flexibility | 6.8 | Parked | 12 |
 | ForkMerge | Joins database copies that drifted apart | 6.8 | Parked: may join CompanyUndo | 14 |
 | ArtifactPurge | Finds and rebuilds everything made from one tainted part | 6.8 | Parked: not checked yet | 16 |
