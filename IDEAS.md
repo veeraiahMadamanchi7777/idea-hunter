@@ -314,3 +314,4 @@
 | CommaTen | A number box turns 1,5 into 15 | not rated yet | Reproduced; waiting for the judge | 51 |
 | PasteCut | A password box quietly cuts a long pasted password | not rated yet | Reproduced; waiting for the judge | 51 |
 | UpgradeHang | A site's new version waits forever because an old tab is open | not rated yet | Reproduced; waiting for the judge | 51 |
+| DeadPin | A misspelled version pin does nothing, and nobody is told | not rated yet | Reproduced in npm and pip with made-up packages; rivals not checked; waiting for the judge | 32 |
