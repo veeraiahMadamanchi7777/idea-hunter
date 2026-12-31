@@ -1,6 +1,6 @@
 # Idea collection
 
-**13,118 ideas** collected on 2026-12-31. Nothing here is rated yet.
+**13,323 ideas** collected on 2026-12-31. Nothing here is rated yet.
 
 | Source | Ideas | File |
 |---|---|---|
@@ -19,6 +19,7 @@
 | Governments and universities | 240 | [government-and-universities.md](government-and-universities.md) |
 | Investors and accelerators | 237 | [investors-and-accelerators.md](investors-and-accelerators.md) |
 | Blogs and newsletters | 228 | [blogs-and-newsletters.md](blogs-and-newsletters.md) |
+| More languages | 205 | [more-languages.md](more-languages.md) |
 | Around the world | 187 | [around-the-world.md](around-the-world.md) |
 | Invented by ChatGPT, Cursor and Claude | 147 | [invented-ideas.md](invented-ideas.md) |
 | X and LinkedIn | 131 | [x-and-linkedin.md](x-and-linkedin.md) |
