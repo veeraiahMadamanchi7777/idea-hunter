@@ -185,7 +185,7 @@
 | MeldAccess | Joins two companies' access rights safely | 7.3 (Cursor 4) | Parked: close to AccessGraph | 24 |
 | AnswerRace | Pays the first supplier that gives a good answer | 7.3 | Parked | 25 |
 | ThinTrial | Removes needless measurements from a trial | 7.3 | Parked: not checked yet | 27 |
-| MissedRow | A program asking "what is new?" permanently misses some records | 7.3 (judge) | Judge: check more, one step from the queue. Next: test three open-source sync programs with normal settings; queue if one loses a record | 55 |
+| MissedRow | A program asking "what is new?" permanently misses some records | 7.3 (judge) | Judge: check more, one step from the queue. Round 36: the real queries of Kafka Connect JDBC, Airbyte, dlt and Meltano all missed 12 of 336 rows in our copy; the programs themselves were not run | 55, 36 |
 | GhostMap | Recovers a system map from timing alone | 7.2 | Parked: several research systems exist | 11 |
 | PartSwap | Substitutes for a part that disappears | 7.2 | Parked: crowded | 12 |
 | PortSwap | Swaps port appointments between truck fleets | 7.2 | Parked: not checked yet | 18 |
@@ -337,3 +337,4 @@
 | PageSkip | A paged list skips items when something is deleted | not rated yet | Not tested | 33 |
 | MovingScript | Editing a script while it runs makes it repeat steps or run stray words, and still report success | not rated yet | Lead idea of round 35: reproduced with a real Cursor edit; waiting for the judge | 35 |
 | OneSecondLimit | A time limit is ignored because the command left a helper running | not rated yet | Reproduced in Python, Ruby and the shell; rivals not checked; waiting for the judge | 35 |
+| LostMicros | A list split into pages silently leaves out records, because JavaScript cuts the time short | not rated yet | Lead idea of round 36: reproduced, many recent reports; waiting for the judge | 36 |
