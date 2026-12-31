@@ -239,6 +239,7 @@
 | BatchProof | Proves planned network maintenance cannot cut off a region | 6.7 (was 8.3) | Parked: a simple method came within 0.1% of perfect in ChatGPT's test | 10, 15, 18 |
 | WardStock | Medicine sharing between hospitals | 6.7 | Parked | 10 |
 | MovingScript | Editing a script while it runs makes it repeat steps or run stray words, and still report success | 6.7 (judge) | Judge: check more. Striking and confirmed, but two short cures worked every time | 35 |
+| OldCopyWins | An AI agent saves an old copy of a page and silently wipes out a colleague's newer edit | 6.7 (judge) | Judge: check more. Reproduced, but a plain rule or a small-edit tool also saves the newer change; needs three known servers that break their own promise. Could be a check inside mcp-leakcheck | 47 |
 | ProcessTwin | Simulates operations from event logs | 6.6 | Parked: strong vendors | 9 |
 | PartitionDispatch | Call centres share areas when their network splits | 6.6 (Cursor 7) | Parked: a full guarantee is impossible | 21 |
 | ReturnExchange | Matches returned goods to waiting orders | 6.6 | Parked: close to ReturnLoop | 25 |
@@ -353,4 +354,4 @@
 | TwoSorts | A database and a page sort the same names differently | not rated yet | Reproduced; waiting for the judge | 33 |
 | NeverExpires | A broken date never counts as expired | not rated yet | From Cursor, not tested | 33 |
 | PageSkip | A paged list skips items when something is deleted | not rated yet | Not tested | 33 |
-| OldCopyWins | An AI agent saves an old copy of a page and silently wipes out a colleague's newer edit | not rated yet | Lead idea of round 47: the newer edit was lost in 4 of 4 runs, and kept in 3 of 3 when the tool checked the version; related to StaleRead (round 29); waiting for the judge | 47 |
+| HiddenError | A tool hides an error as an empty list, so the AI agent says "nothing found" | not rated yet | Lead idea of round 48: "no overdue invoices" in 5 of 5 runs although the login had expired or the service failed; pattern read in five public servers; waiting for the judge | 48 |
