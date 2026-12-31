@@ -26,6 +26,7 @@
 | FireFlow | Shares water and pumps in a wildfire without emptying the next district | 8.8 | Next candidate: not checked yet | 21 |
 | EpochGuard | Old automation can never delete what newer systems still need | 8.8 | Next candidate: not checked yet | 22 |
 | IngredientFirewall | Food makers that secretly depend on the same ingredient supplier | 8.8 | Parked: close to SupplyShock and SharedFate | 23 |
+| CleanSplit + LastTenant | Cheapest safe order for pulling two companies apart | 8.8 (Claude 6.5) | Parked: almost no gain over a simple rule in ChatGPT's test | 24 |
 | TrialLedger | Registered versus published trial outcomes | 8.7 | Parked: RegCheck and others overlap | 8 |
 | ChangeGuard | Predicts what a production change will break | 8.7 | Next candidate: learn overload behaviour from real traces | 9, 10 |
 | ChangeWitness | Proves a factory control program edit is safe, or plays the exact sequence that jams or collides | 8.7 (Claude 7.7) | **Queued fourth**: waiting for a free build slot | 12 |
@@ -37,6 +38,7 @@
 | SealLast | Cheapest way to open and re-check an aircraft after undocumented work | 8.6 | Next candidate: not checked yet | 19 |
 | RingBuild | Finishes flood barriers before the water arrives | 8.6 | Next candidate: not checked yet | 21 |
 | HoldProof + SiloKernel | Smallest safe hold after one contamination, when grain or milk has mixed | 8.6 (Cursor 8) | Next candidate: extends GenealogyCut to mixed goods | 23 |
+| InFlight | Moves half-finished work between two companies' systems | 8.6 (Claude 7.4) | Next candidate: must beat letting old cases finish | 24 |
 | ShiftBrief | Two staff schedules in, a personal change message per employee out | 8.5 | **First version public**: https://github.com/veeraiahMadamanchi7777/shiftbrief | 3 |
 | GridReality | Which power projects will really be built | 8.5 | Parked: not checked yet | 8 |
 | StateTwin | Stops at the first hidden difference between two versions | 8.5 | Parked: not checked yet | 11 |
@@ -51,6 +53,7 @@
 | DvpKnot + BridgeLots | Unblocks stuck trades and limits the harm of one failed transfer | 8.4 (Claude 6.0) | Parked: no real gain over a simple search in ChatGPT's test | 20 |
 | LifelineRestore + PowerBridge | Repair crews and generators keep critical sites alive | 8.4 | Parked: close to RecoveryWave and FieldTwin | 21 |
 | ColdIsland | Keeps the most food cold during a long power shortage | 8.4 | Parked: not checked yet | 23 |
+| RuleMeld | Joins two sets of customer rules without breaking a promise | 8.4 (Cursor 6) | Next candidate: not checked yet | 24 |
 | RecoverableCascade | Follows an insurer's failure through the chain | 8.3 | Parked: real contracts are private | 13 |
 | StandIn + RaceLedger | Payments keep going while a bank's main system is down, with a limit on losses | 8.3 (Claude 6.8) | Parked: Monzo and FYNDNA already do much of it | 20 |
 | TimeIsland | Keeps working when the time source cannot be trusted | 8.3 | Parked: not checked yet | 22 |
@@ -63,6 +66,7 @@
 | WaterBank + LockTide | Plans ships through canals during drought and blockages | 8.2 | Parked: not checked yet | 19 |
 | AlertOrder | Warnings stay consistent when messages arrive late, twice or out of order | 8.2 | Parked: not checked yet | 21 |
 | LabConsensus | Tells a real food test result from a laboratory that is off | 8.2 | Parked: close to LabDrift | 23 |
+| RemedyTwin | Can the part a regulator orders sold really survive alone | 8.2 | Next candidate: not checked yet | 24 |
 | TransitionalProof | People a new law leaves with no rule, or two | 8.1 | Parked: Catala and OpenFisca overlap | 13 |
 | DarkStart + QuietGate | Restarts an airport after losing all power | 8.1 | Parked: not checked yet | 19 |
 | FinalityGap | Which payments really happened after an outage destroys the confirmations | 8.1 (Claude 7.3) | Next candidate: may join PulseLedger | 20 |
@@ -82,6 +86,7 @@
 | RestoreSelectivity | Protection settings work at every restart step | 8.0 (Cursor), Claude 6.0 | Parked: needs a grid specialist | 15 |
 | IslandStock | Shops keep selling while systems are cut off | 8.0 | Merged into IslandMode | 18 |
 | SecondFactory | Turns one factory's extra ingredients into another's product | 8.0 | Parked: not checked yet | 23 |
+| ClauseWave + CovenantMesh | Contract and debt clauses that set each other off | 8.0 (Cursor 7) | Parked: real contracts are often unclear | 24 |
 | AirShed | Neighbourhood air pollution | 7.9 | Parked: EPA AirFuse overlaps | 8 |
 | RootCell | True causes of defects and the fewest trials to confirm | 7.9 | Parked: active research, causRCA data is open | 12 |
 | PensionLineage | Lost pensions traced through company mergers | 7.9 | Next candidate: public filings exist | 13 |
@@ -98,6 +103,7 @@
 | CleanTest | Removes interference between product experiments | 7.8 | Parked: active research at large firms | 14 |
 | KeyStorm | Replaces thousands of leaked keys fast without an outage, even with unknown users | 7.8 (Claude 7.2) | Next candidate: logs alone cannot prove a key is unused | 16, 18 |
 | SurgeSplit | Shares many injured people between hospitals | 7.8 (Cursor 5) | Parked: true capacity is unknown in the first hour | 21 |
+| OneLedger | Joins two sets of books with nothing doubled or lost | 7.8 (Cursor 6) | Parked: close to DayClose | 24 |
 | CareReach | Real specialist access | 7.7 | Parked: no public waiting times | 8 |
 | TowerProof | Events where stacked insurance leaves nobody paying | 7.7 | Parked: turning contracts into logic is most of the work | 13 |
 | DigStage | Digs deep next to buildings without damaging them | 7.7 | Parked: needs a ground engineer | 19 |
@@ -110,6 +116,7 @@
 | OrbitRetire | Retires satellites together to limit debris | 7.6 | Parked: may join OrbitPact | 19 |
 | CoreSwap | Replaces a bank's old core system while it runs | 7.6 (Cursor 5) | Parked: too large, close to MigrationProver | 20 |
 | ClaimWave | Gets ready for many crop insurance claims at once | 7.6 | Parked: close to ClaimSurge | 23 |
+| QueueShield | Moves customers only as fast as the service team can cope | 7.6 | Parked: not checked yet | 24 |
 | mcp-leakcheck | Checks whether AI apps leave server processes running after closing | 7.5 | **First version public**: https://github.com/veeraiahMadamanchi7777/mcp-leakcheck | 1 |
 | PayProof | Weeks of hours and pay stubs become an evidence pack for unpaid wages | 7.5 | Parked: needs a clearer difference | 4 |
 | TenderWatch | Flags risky patterns in public contracts | 7.5 | Parked: strong candidate if made simple | 6 |
@@ -131,6 +138,7 @@
 | BlastBudget | Limits how much one configuration change can break | 7.3 | Parked: may join ChangeGuard | 14 |
 | TaxFlow | Who is owed tax refunds on dividends along a chain of owners | 7.3 | Parked: not checked yet | 20 |
 | RipeWave | Harvests thousands of fields at the right time | 7.3 (Cursor 5) | Parked: products exist | 23 |
+| MeldAccess | Joins two companies' access rights safely | 7.3 (Cursor 4) | Parked: close to AccessGraph | 24 |
 | GhostMap | Recovers a system map from timing alone | 7.2 | Parked: several research systems exist | 11 |
 | PartSwap | Substitutes for a part that disappears | 7.2 | Parked: crowded | 12 |
 | PortSwap | Swaps port appointments between truck fleets | 7.2 | Parked: not checked yet | 18 |
@@ -155,6 +163,7 @@
 | LabDrift | Finds the laboratory machine that quietly shifted | 7.0 (Cursor), Claude 6.0 | Parked: recent studies already do this | 17 |
 | CoverCut | Which foreign accounts to fund before each cut-off | 7.0 | Parked: vendors exist | 20 |
 | AllergenOrder | Orders products so no allergen carries over | 7.0 (Cursor 6) | Parked: plants already use cleaning rules | 23 |
+| TowerRetire | Joins two phone networks and closes spare towers | 7.0 | Parked: planning products exist | 24 |
 | InventoryReality | True shelf stock from conflicting signals | 6.9 | Parked: not checked yet | 9 |
 | CrewReset | Airline recovery | 6.9 | Parked | 10 |
 | RestitutionFlow | Court-ordered money reaches victims | 6.9 | Parked | 13 |
@@ -176,6 +185,7 @@
 | HiddenAccum | One outage that hits thousands of insured companies | 6.5 | Parked: vendors exist, links are hard to verify | 13 |
 | PartyClosure | Blocked owners hidden behind other companies | 6.5 (Claude) | Parked: not checked yet | 18 |
 | TariffUnwind | Recomputes everything after a duty is struck down | 6.5 | Parked: refunds are already far along | 18 |
+| BlindPlan | Joint planning before approval without seeing secrets | 6.5 (Cursor 2) | Dropped: hiding secrets does not make it legal | 24 |
 | RunBrake | Tells a real run on a bank from a rumour | 6.4 | Parked: a wrong alarm is harmful | 20 |
 | AccessGraph | Who can really do what across systems | 6.3 | Parked: strong vendors | 9 |
 | FieldTwin | Storm repair crews | 6.3 | Parked: already exists | 10 |
