@@ -41,7 +41,6 @@
 | ChangeGuard | Predicts what a production change will break | 8.7 | Next candidate: learn overload behaviour from real traces | 9, 10 |
 | ChangeWitness | Proves a factory control program edit is safe, or plays the exact sequence that jams or collides | 8.7 (Claude 7.7) | **Queued sixth**: waiting for a free build slot | 12 |
 | OriginProof | Where a product legally comes from when supplier facts are missing | 8.7 (Claude 7.5) | Next candidate: after WrongedBefore tests the same method | 18 |
-| CancelGhost | You press stop, but the AI agent's command keeps running | 8.7 (Claude 8.2) | **Leading tech candidate**: reproduced here, rivals not checked yet | 29 |
 | DefectSignal | Vehicle defects before recalls | 8.6 | Dropped: many exist, weak signal | 8 |
 | PulseLedger | Proves where money went and catches fraud, odd timing and silent stops | 8.6 and 8.1 (Claude 8.0) | **First version public**: https://github.com/veeraiahMadamanchi7777/pulseledger: caught 173 of 200 planted incidents against 83, but most alerts are false alarms and the matching goal was narrowly missed; made-up data only | 9 |
 | DisasterDivide | Splits disaster costs between insurance, grants and loans | 8.6 | Parked: not checked yet | 13 |
@@ -185,6 +184,7 @@
 | MeldAccess | Joins two companies' access rights safely | 7.3 (Cursor 4) | Parked: close to AccessGraph | 24 |
 | AnswerRace | Pays the first supplier that gives a good answer | 7.3 | Parked | 25 |
 | ThinTrial | Removes needless measurements from a trial | 7.3 | Parked: not checked yet | 27 |
+| FreshCheck | Proves a test run used your latest edit, not an old saved copy | 7.3 (Claude) | Tech candidate: reproduced in Python, but one setting fixes it; other tools not tested | 30 |
 | GhostMap | Recovers a system map from timing alone | 7.2 | Parked: several research systems exist | 11 |
 | PartSwap | Substitutes for a part that disappears | 7.2 | Parked: crowded | 12 |
 | PortSwap | Swaps port appointments between truck fleets | 7.2 | Parked: not checked yet | 18 |
@@ -215,6 +215,7 @@
 | TowerRetire | Joins two phone networks and closes spare towers | 7.0 | Parked: planning products exist | 24 |
 | EngineChain | One spare aircraft engine serves several airlines in turn | 7.0 | Parked: not checked yet | 26 |
 | CueAlign + SimulcastDebt | Matches music to recut films, and finds events paid for twice | 7.0 and 6.0 (Cursor) | Parked: not checked yet | 28 |
+| HookLeak | A test inside a git commit hook damages the real repository | 7.0 (Claude) | Tech candidate: reproduced in a worktree, but one line fixes it | 30 |
 | InventoryReality | True shelf stock from conflicting signals | 6.9 | Parked: not checked yet | 9 |
 | CrewReset | Airline recovery | 6.9 | Parked | 10 |
 | RestitutionFlow | Court-ordered money reaches victims | 6.9 | Parked | 13 |
@@ -241,6 +242,7 @@
 | PartyClosure | Blocked owners hidden behind other companies | 6.5 (Claude) | Parked: not checked yet | 18 |
 | TariffUnwind | Recomputes everything after a duty is struck down | 6.5 | Parked: refunds are already far along | 18 |
 | BlindPlan | Joint planning before approval without seeing secrets | 6.5 (Cursor 2) | Dropped: hiding secrets does not make it legal | 24 |
+| CancelGhost | You press stop, but the AI agent's command keeps running | 6.5 (Claude, was 8.2) | Parked: in a real terminal only one narrow case is left, cleanup tools exist | 29, 30 |
 | RunBrake | Tells a real run on a bank from a rumour | 6.4 | Parked: a wrong alarm is harmful | 20 |
 | SeatChain | Same idea as RescueChain | 6.4 | Merged into RescueChain | 26 |
 | AccessGraph | Who can really do what across systems | 6.3 | Parked: strong vendors | 9 |
