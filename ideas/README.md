@@ -1,10 +1,12 @@
 # Idea collection
 
-**10,645 ideas** collected on 2026-12-31. Nothing here is rated yet.
+**12,697 ideas** collected on 2026-12-31. Nothing here is rated yet.
 
 | Source | Ideas | File |
 |---|---|---|
 | Y Combinator companies | 6,430 | [y-combinator-companies/](y-combinator-companies/) |
+| Chinese independent developers | 1,378 | [chinese-indie-makers.md](chinese-indie-makers.md) |
+| French public services | 674 | [french-public-services.md](french-public-services.md) |
 | Hacker News | 576 | [hacker-news.md](hacker-news.md) |
 | Product Hunt and social media | 524 | [product-hunt-and-social.md](product-hunt-and-social.md) |
 | Research, prizes and big challenges | 410 | [research-and-challenges.md](research-and-challenges.md) |
@@ -24,7 +26,7 @@
 | Safer products from recalls (our ideas) | 21 | [safer-products.md](safer-products.md) |
 
 - Most entries are real companies, products or projects that already exist. Use them for inspiration, not to copy.
-- Some repeat: 41 names appear in more than one list.
+- Some repeat: 56 names appear in more than one list.
 - `y-combinator-new-startups.md` describes 895 of the Y Combinator companies in plain words. They are already counted above.
 - Ideas from our earlier brainstorming rounds are in [IDEAS.md](../IDEAS.md).
 - This is a large sample, not every idea on the internet. Some sites block automated reading.
