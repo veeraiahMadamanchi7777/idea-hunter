@@ -7,16 +7,18 @@
 | RecoveryGraph | Consistent recovery across systems | 9.2 (Cursor 6) | Carried into CompanyUndo | 9, 10 |
 | CompanyUndo | Removes one bad cause and its effects across a company, keeps the good work | 9.2 (Claude 8.2) | **Built, not public yet**: nothing wrongly called repaired, but 2 of 5 targets missed, simulated data only | 11 |
 | WrongedBefore | Finds and corrects past wrong decisions, even with missing records | 9.1 (Claude 7.9) | **Queued first**: waiting for a free build slot | 13 |
-| PromoProof | Proves no short run of orders and returns can break a shop's own price rules | 9.1 (Claude 7.6) | **Queued fourth** | 18 |
+| PromoProof | Proves no short run of orders and returns can break a shop's own price rules | 9.1 (Claude 7.6) | **Queued fifth** | 18 |
 | CareTruth | Nursing home staffing, inspections, fines and ownership joined | 9.0 | Next candidate | 8 |
 | IslandMode | Disconnected branches keep selling without overselling | 9.0 | Next candidate | 11 |
 | ReverseCompile | Data changes that carry their own compact undo | 9.0 | Parked: may join CompanyUndo | 11 |
+| DelayProof | Range of delay each side of a late project caused, with missing records | 9.0 (Claude 7.0) | Next candidate: small gain in ChatGPT's test; WrongedBefore tests a similar method first | 19 |
 | WaterSentinel | Which water systems to test next | 8.9 | Parked: not checked yet | 8 |
 | GenealogyCut | How far a bad batch spread, what to test next, what to hold | 8.9 | Parked: only 2.6% better than a simple planner in ChatGPT's test, and unsafe with misleading tests | 12 |
 | CityMemory | What a city promised, paid and finished | 8.8 | Parked: Council Data Project overlaps | 8 |
 | Precursor | Spots a coming collapse from slow recovery after small bumps | 8.8 | Next candidate, with TinyTremor | 11 |
 | BridgeChoir | Bridge damage from passing trucks and buried fibre | 8.8 | Parked: needs real sensor data | 11 |
 | AgentBounds | Smallest permission change that stops AI agents reaching a forbidden result | 8.8 (Claude 6.0) | Dropped: SUNDER already does the core | 14 |
+| TempCert | Proves a bridge or tower is safe at every building step | 8.8 (Claude 7.3) | Parked: needs a structural engineer | 19 |
 | TrialLedger | Registered versus published trial outcomes | 8.7 | Parked: RegCheck and others overlap | 8 |
 | ChangeGuard | Predicts what a production change will break | 8.7 | Next candidate: learn overload behaviour from real traces | 9, 10 |
 | ChangeWitness | Proves a factory control program edit is safe, or plays the exact sequence that jams or collides | 8.7 (Claude 7.7) | **Queued second**: waiting for a free build slot | 12 |
@@ -25,6 +27,7 @@
 | PulseLedger | Proves where money went and catches fraud, odd timing and silent stops | 8.6 and 8.1 (Claude 8.0) | **Built, not public yet**: caught 173 of 200 planted incidents against 83, but most alerts are false alarms and the matching goal was narrowly missed; made-up data only | 9 |
 | DisasterDivide | Splits disaster costs between insurance, grants and loans | 8.6 | Parked: not checked yet | 13 |
 | RecoveryWave (ColdStart) | Safe, load-aware restart of thousands of systems after an outage | 8.6 (Cursor 6, Claude 7.2) | Next candidate: must beat simple slow restarts | 10, 14, 15 |
+| SealLast | Cheapest way to open and re-check an aircraft after undocumented work | 8.6 | Next candidate: not checked yet | 19 |
 | ShiftBrief | Two staff schedules in, a personal change message per employee out | 8.5 | **First version public**: https://github.com/veeraiahMadamanchi7777/shiftbrief | 3 |
 | GridReality | Which power projects will really be built | 8.5 | Parked: not checked yet | 8 |
 | StateTwin | Stops at the first hidden difference between two versions | 8.5 | Parked: not checked yet | 11 |
@@ -33,6 +36,7 @@
 | ScrapAlchemy | Good steel from uncertain scrap | 8.4 | Parked: not checked yet | 12 |
 | BlameNumber + NondetJournal | Exact replay of the past to explain why a figure moved | 8.4 | Parked: Causa and agent replay tools overlap | 14 |
 | TrialClash | Finds a possible patient whom one clinical trial system allows and another forbids | 8.4 (Claude 7.8) | **Queued third** | 17, 18 |
+| OrbitPact | Satellites from many owners dodge each other without causing the next danger | 8.4 (Claude 7.8) | **Queued fourth** | 19 |
 | RecoverableCascade | Follows an insurer's failure through the chain | 8.3 | Parked: real contracts are private | 13 |
 | MethaneProof | Do repaired gas leaks stay fixed | 8.2 | Parked: not checked yet | 8 |
 | Vaccine | Spreads a tested, expiring protection to sibling services | 8.2 | Parked: a wrong rule could cause an outage | 11 |
@@ -40,7 +44,9 @@
 | BlockAuthority | Re-times trains after a disruption, with proof | 8.2 | Next candidate: open benchmark DISPLIB exists, strong solvers too | 12 |
 | ForgetProof | Deletes one person's data across a whole company | 8.2 | Parked: vendors exist, model deletion cannot be proven yet | 14 |
 | SampleFleet | Which marketplace products to buy and safety-test next | 8.2 | Next candidate: not checked yet | 18 |
+| WaterBank + LockTide | Plans ships through canals during drought and blockages | 8.2 | Parked: not checked yet | 19 |
 | TransitionalProof | People a new law leaves with no rule, or two | 8.1 | Parked: Catala and OpenFisca overlap | 13 |
+| DarkStart + QuietGate | Restarts an airport after losing all power | 8.1 | Parked: not checked yet | 19 |
 | SortGuard | Detects that one spreadsheet column was sorted on its own | 8.0 | **First version public**: https://github.com/veeraiahMadamanchi7777/sortguard | 3 |
 | RationLog | Food ration promised versus food actually received | 8.0 | **Built, not public yet** | 5 |
 | CrashCorridor | Ranks road stretches by deaths and serious injuries | 8.0 | **Built, not public yet** | 6 |
@@ -58,6 +64,7 @@
 | RootCell | True causes of defects and the fewest trials to confirm | 7.9 | Parked: active research, causRCA data is open | 12 |
 | PensionLineage | Lost pensions traced through company mergers | 7.9 | Next candidate: public filings exist | 13 |
 | CheckpointExchange | Shares saving capacity between AI training jobs | 7.9 | Parked: few buyers | 14 |
+| HarborShield | Protects bridges and ports from ship strikes | 7.9 | Parked: not checked yet | 19 |
 | MigrationProver | Legacy migration with checked behaviour | 7.8 | Parked: very large for a small team | 9 |
 | SealedLedger | Proves a rule about private books | 7.8 | Parked: hard to prove the input is complete | 11 |
 | ClaimsBridge | Healthcare claims keep moving when a clearinghouse fails | 7.8 | Parked: no public live data | 10 |
@@ -66,10 +73,12 @@
 | KeyStorm | Replaces thousands of leaked keys fast without an outage, even with unknown users | 7.8 (Claude 7.2) | Next candidate: logs alone cannot prove a key is unused | 16, 18 |
 | CareReach | Real specialist access | 7.7 | Parked: no public waiting times | 8 |
 | TowerProof | Events where stacked insurance leaves nobody paying | 7.7 | Parked: turning contracts into logic is most of the work | 13 |
+| DigStage | Digs deep next to buildings without damaging them | 7.7 | Parked: needs a ground engineer | 19 |
 | HospitalFlow | Smallest change that prevents blocked admissions | 7.6 | Parked: crowded | 10 |
 | PortWeave | Re-plans a port when companies share limited facts | 7.6 | Parked: hard to get adopted | 12 |
 | TwoVersions | Old and new database designs live at once | 7.6 | Parked: pgroll and InVerDa overlap | 14 |
 | LotATP | Promises stock without ever making a false origin claim | 7.6 | Parked: may join OriginProof | 18 |
+| OrbitRetire | Retires satellites together to limit debris | 7.6 | Parked: may join OrbitPact | 19 |
 | mcp-leakcheck | Checks whether AI apps leave server processes running after closing | 7.5 | **First version public**: https://github.com/veeraiahMadamanchi7777/mcp-leakcheck | 1 |
 | PayProof | Weeks of hours and pay stubs become an evidence pack for unpaid wages | 7.5 | Parked: needs a clearer difference | 4 |
 | TenderWatch | Flags risky patterns in public contracts | 7.5 | Parked: strong candidate if made simple | 6 |
@@ -82,6 +91,7 @@
 | GravityShift | Moves computing closer to data | 7.5 | Parked: not checked yet | 14 |
 | PurposeJoin | Carries the legal purpose of data through every step | 7.4 | Parked: not checked yet | 14 |
 | ShelfCommit | Shelf, till and online prices change together | 7.4 | Parked: not checked yet | 18 |
+| RippleBuild | Cheapest place to stop a late design change | 7.4 | Parked: existing tools cover much of it | 19 |
 | ClaimCompiler | Payer policies as executable checks | 7.3 | Parked: not checked yet | 9 |
 | SupplyShock | Hidden shared suppliers | 7.3 | Parked: crowded | 10 |
 | HoursProof | Every lawful way to split one storm into insured events | 7.3 | Parked: a simple method did as well in ChatGPT's test | 13 |
@@ -93,6 +103,7 @@
 | GridBalance | Batteries, vehicles and factories as one reserve | 7.1 | Parked: crowded | 10 |
 | FamilyAllocation | Competing tax claims for the same child | 7.1 | Parked: could harm families if wrong | 13 |
 | SameWork | Shares repeated data jobs | 7.1 | Parked: Microsoft and others already do it | 14 |
+| SkyWitness | Which reported positions are false when navigation is disturbed | 7.1 | Parked: public maps and detectors exist | 19 |
 | LastWeek | Finds last week's dates and links left in this week's newsletter | 7.0 | Parked: repeated links cause false alarms | 3 |
 | RenewalGuard | Keeps benefits paperwork, deadlines and proof of sending together | 7.0 | Parked: cut from 8.5, closer competitor found | 5 |
 | FridgeTale | Explains vaccine fridge temperature problems | 7.0 | Parked: ColdGuard overlaps | 6 |
@@ -112,6 +123,7 @@
 | HeatShift | Foundries sell power flexibility | 6.8 | Parked | 12 |
 | ForkMerge | Joins database copies that drifted apart | 6.8 | Parked: may join CompanyUndo | 14 |
 | ArtifactPurge | Finds and rebuilds everything made from one tainted part | 6.8 | Parked: not checked yet | 16 |
+| CableMend | Repair order for broken undersea cables | 6.8 | Parked: a simple method was nearly perfect in ChatGPT's test | 19 |
 | BatchProof | Proves planned network maintenance cannot cut off a region | 6.7 (was 8.3) | Parked: a simple method came within 0.1% of perfect in ChatGPT's test | 10, 15, 18 |
 | WardStock | Medicine sharing between hospitals | 6.7 | Parked | 10 |
 | ProcessTwin | Simulates operations from event logs | 6.6 | Parked: strong vendors | 9 |
