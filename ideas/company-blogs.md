@@ -1,6 +1,6 @@
 # Ideas from company blogs and startup news
 
-Collected 2026-12-31. 290 ideas from 213 posts, mostly from the last three months. We read the opening text or the feed summary of each post, not every word, and wrote each idea in our own words. Many of these already exist as a product or research project. Ideas taken from startup lists share one link. 27 links block automated checks, so those ideas come from the site's own public feed. Not rated or tested.
+Collected 2026-12-31. 306 ideas from 229 posts, mostly from the last three months. We read the opening text or the feed summary of each post, not every word, and wrote each idea in our own words. Many of these already exist as a product or research project. Ideas taken from startup lists share one link. 27 links block automated checks, so those ideas come from the site's own public feed. Not rated or tested.
 
 ## Fun, games and making things (25)
 
@@ -351,3 +351,24 @@ Collected 2026-12-31. 290 ideas from 213 posts, mostly from the last three month
 | Which secret codes do we use? | Lists encryption across a project before replacing old kinds | [blog.trailofbits.com](https://blog.trailofbits.com/2026/12/23/its-10-p.m.-do-you-know-what-your-crypto-is-doing/) |
 | Practice cloud on your laptop | Tests against pretend services without a bill | [aws.amazon.com](https://aws.amazon.com/blogs/aws/test-your-applications-against-aws-locally-with-aws-emulator/) |
 | Switch payment company automatically | Moves payments when one provider starts failing | [wise-engineering](https://medium.com/wise-engineering/from-onboarding-to-production-how-i-built-dynamic-vendor-switching-at-wise-876942d6031f) |
+
+## More from company engineering blogs (16)
+
+| Idea | What it does | Link |
+|---|---|---|
+| Airport gate that just opens | Recognises the car, pays for parking and needs no ticket | [uber.com](https://www.uber.com/us/en/blog/streamlining-the-airport-experience/) |
+| Hidden trigger hunter for AI models | Tests a downloaded model for secret phrases that make it leak data | [uber.com](https://www.uber.com/us/en/blog/hidden-llm-backdoors/) |
+| Office app maker for everyone | Staff describe a small tool and get one with safe data access | [uber.com](https://www.uber.com/us/en/blog/ai-vibe-coding/) |
+| Quiet disaster rehearsal | Tests one service at a time instead of a company-wide drill | [uber.com](https://www.uber.com/us/en/blog/validating-production-failovers/) |
+| Which AI is best on our code? | Builds a private exam from your own past fixes and shows cost | [uber.com](https://www.uber.com/us/en/blog/uber-swe-benchmark/) |
+| Health check for AI skills | Finds which shared instructions work, fail or waste money | [uber.com](https://www.uber.com/us/en/blog/optimizing-ubers-agent-skills/) |
+| Is this what the user meant? | Checks an agent's action against the original request | [uber.com](https://www.uber.com/us/en/blog/securing-ai-agents/) |
+| What do the reviews really say? | Sums up taste, portion size and packaging from many comments | [engineering.grab.com](https://engineering.grab.com/automated-merchant-review-summary-system-with-integrated-feedback) |
+| Find the problem before advising | Checks what went wrong in a shop before suggesting promotions | [engineering.grab.com](https://engineering.grab.com/jarvis-pro-route-firsr-answer-later) |
+| Pretend city for delivery ideas | Tests driver-matching plans in a simulator first | [engineering.grab.com](https://engineering.grab.com/powering-ai-led-research-through-simulation) |
+| Crowd-checked food dictionary | People confirm whether AI linked dishes and ingredients correctly | [engineering.grab.com](https://engineering.grab.com/crowdsourced-taxonomy-verification) |
+| ID reader for more languages | Reads local documents that common AI models get wrong | [engineering.grab.com](https://engineering.grab.com/custom-vision-llm-at-grab) |
+| Phone app that forgets old pictures | Clears stale images to free storage without slowing the app | [engineering.grab.com](https://engineering.grab.com/reclaiming-tetabytes-optimizing-android-image-caching-with-tlru) |
+| Data team front desk | AI answers routine questions so experts can build | [engineering.grab.com](https://engineering.grab.com/from-firefighting-to-building) |
+| AI teammate with signed work | Agents submit traceable changes while a person makes the decisions | [docker.com](https://www.docker.com/blog/my-2026-in-agents/) |
+| Move an AI job from laptop to cloud | Sends a long task away safely without setting it up again | [docker.com](https://www.docker.com/blog/docker-sandboxes-local-vs-cloud/) |

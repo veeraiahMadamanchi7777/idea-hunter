@@ -1,6 +1,6 @@
 # Ideas from feature requests
 
-Collected 2026-12-31. 204 ideas from 204 public posts: things users asked for on voting boards, forums and GitHub, plus some community projects that fill a gap. Written in our own words from the title and opening text. Some may already be built or planned. Not rated or tested.
+Collected 2026-12-31. 256 ideas from 250 public pages: things users asked for on voting boards, forums and GitHub, gaps shown by poor app reviews, and some community projects that fill a gap. Written in our own words from the title and opening text. A review is one person's view, not a checked fact. Some ideas may already be built or planned. Not rated or tested.
 
 ## Photos and memories (18)
 
@@ -265,3 +265,75 @@ Collected 2026-12-31. 204 ideas from 204 public posts: things users asked for on
 | Safe publishing for small projects | Gives solo makers short-lived keys instead of passwords | [roadmap](https://github.com/docker/roadmap/issues/918) |
 | Edit automation as code | Lays out the diagram automatically after changes | [community.n8n.io](https://community.n8n.io/t/code-first-workflow-format-logic-separate-from-ui-layout-auto-layout-on-publish-non-ui-test-runtime/340268) |
 | Pause a program and continue later | Saves a task's progress so another machine can finish | [discuss.python.org](https://discuss.python.org/t/durable-compile-generators-into-picklable-state-machines/109601) |
+
+## More ideas for notes and journals (23)
+
+| Idea | What it does | Link |
+|---|---|---|
+| Notes that remind you | Turns a line like "ask Sam about that book" into a timely nudge | [forum.obsidian.md](https://forum.obsidian.md/t/reminders-notifications-in-obsidian/8850) |
+| See your notes on a calendar | Places books read, films watched and trips on their dates | [forum.obsidian.md](https://forum.obsidian.md/t/base-calendar-view/104383) |
+| Links that say why | Labels a connection as "supports", "disagrees" or "came from" | [forum.obsidian.md](https://forum.obsidian.md/t/add-support-for-link-types-link-info-link-metadata/6994) |
+| Think with a pen | Sketch and handwrite directly on an endless idea board | [forum.obsidian.md](https://forum.obsidian.md/t/canvas-drawing-and-pencil-or-pen-support/50245) |
+| Highlight a PDF inside your notes | Keeps your marks and thoughts beside the original text | [forum.obsidian.md](https://forum.obsidian.md/t/highlighting-annotation-of-pdfs-as-a-core-feature-of-obsidian-annotate/31015) |
+| Ask your phone about your notes | Lets the phone's assistant find and add things in a notes app | [forum.obsidian.md](https://forum.obsidian.md/t/apple-os-27-app-intents-app-schemas/115835) |
+| Mind map that stays put | Remembers where you placed each idea | [forum.obsidian.md](https://forum.obsidian.md/t/save-node-positions-in-graph-view/1423) |
+| Print your web of ideas | Saves a map of linked notes as a sharp poster | [forum.obsidian.md](https://forum.obsidian.md/t/export-of-graph-view-to-svg/25406) |
+| One setup for every notebook | Copies your look, tools and settings to a new notebook | [forum.obsidian.md](https://forum.obsidian.md/t/global-settings-same-settings-themes-and-plugins-across-multiple-vaults/41789) |
+| Ready-made add-on bundles | Groups tools that work well together and warns about clashes | [forum.obsidian.md](https://forum.obsidian.md/t/plugin-theme-collections-and-plugin-dependencies-incompatibilities/111366) |
+| Change a word in every note | Safely replaces text everywhere, with a preview | [forum.obsidian.md](https://forum.obsidian.md/t/global-mass-vault-wise-search-replace/4395) |
+| Leftover picture cleaner | Finds images no note uses before deleting them | [forum.obsidian.md](https://forum.obsidian.md/t/remove-unused-orphan-attachments/4856) |
+| New entry with the right form | Opens the correct template for a book, person or project | [forum.obsidian.md](https://forum.obsidian.md/t/bases-new-with-template-for-new-button/102639) |
+| Open where I stopped reading | Returns to the same spot in a long note | [forum.obsidian.md](https://forum.obsidian.md/t/remember-restore-document-position-scroll-position-cursor-note-position/962) |
+| Private picture board | Shows sketches and photo notes as a visual wall | [discourse.joplinapp.org](https://discourse.joplinapp.org/t/thumbnail-view/2850) |
+| Share one note with family | Shares a single page from an otherwise private notebook | [discourse.joplinapp.org](https://discourse.joplinapp.org/t/sharing-notes-or-notebooks/67) |
+| Record a thought into a note | Captures a quick voice clip next to the text | [discourse.joplinapp.org](https://discourse.joplinapp.org/t/mobile-record-audio-files-and-attach-to-note/3773) |
+| Search inside attached papers | Finds words in PDFs saved with your notes | [discourse.joplinapp.org](https://discourse.joplinapp.org/t/searching-attached-files/5884) |
+| Leave any app with everything | Moves notes, pictures and tags out in one clean export | [discourse.joplinapp.org](https://discourse.joplinapp.org/t/exporting-all-data-should-be-way-easier/18874) |
+| Lock a finished note | Prevents accidental edits or deletion | [discourse.joplinapp.org](https://discourse.joplinapp.org/t/ability-to-lock-notes/1492) |
+| Alarm that keeps coming back | Repeats a note reminder daily, weekly or yearly | [discourse.joplinapp.org](https://discourse.joplinapp.org/t/repeated-alarm/4178) |
+| Citations straight into notes | Connects a research library to everyday writing | [discourse.joplinapp.org](https://discourse.joplinapp.org/t/please-support-zotero-bibtex/4416) |
+| Is this note safely saved? | Shows sync status while you are still typing | [discourse.joplinapp.org](https://discourse.joplinapp.org/t/mobile-display-sync-status-while-in-edit-view/27034) |
+
+## Documents and forms (6)
+
+| Idea | What it does | Link |
+|---|---|---|
+| Form box that grows | Expands as a person types a longer answer | [acrobat.uservoice.com](https://acrobat.uservoice.com/forums/590923-acrobat-for-windows-and-mac/suggestions/18999883-create-expandable-text-field-forms) |
+| Fill forms in Arabic | Makes right-to-left writing work in digital paperwork | [acrobat.uservoice.com](https://acrobat.uservoice.com/forums/590923-acrobat-for-windows-and-mac/suggestions/30962164-arabic-script-with-fill-sign) |
+| Signature drawer | Stores several approved signatures and initials for different roles | [acrobat.uservoice.com](https://acrobat.uservoice.com/forums/590923-acrobat-for-windows-and-mac/suggestions/19538794-more-than-2-signature-initial-options-for-fill) |
+| Place form fields by exact numbers | Lines up boxes using precise positions | [acrobat.uservoice.com](https://acrobat.uservoice.com/forums/590923-acrobat-for-windows-and-mac/suggestions/30923560-precise-placement-of-objects-in-prepare-form-and-e) |
+| A real "no AI" switch | Turns off every AI button, pop-up and background check at once | [acrobat.uservoice.com](https://acrobat.uservoice.com/forums/590923-acrobat-for-windows-and-mac/suggestions/50028282-actually-let-me-disable-the-ai-assistant) |
+| Toolbar built around your job | Shows only the document tools you use | [acrobat.uservoice.com](https://acrobat.uservoice.com/forums/590923-acrobat-for-windows-and-mac/suggestions/18573694-full-tools-menu-customisation) |
+
+## Team work (9)
+
+| Idea | What it does | Link |
+|---|---|---|
+| Give a task to someone outside | Tracks work by a builder or supplier with no account | [feedback.clickup.com](https://feedback.clickup.com/feature-requests/p/fake-or-virtual-usersitems) |
+| Split a big task across days | Books four hours Monday and four hours Friday | [feedback.clickup.com](https://feedback.clickup.com/feature-requests/p/time-blocking-1) |
+| Whisper on a task | Leaves a comment that only chosen people can see | [feedback.clickup.com](https://feedback.clickup.com/feature-requests/p/private-comments-2) |
+| Customer request desk | Turns client problems into tracked team tasks | [feedback.clickup.com](https://feedback.clickup.com/feature-requests/p/support-ticket-system) |
+| Inbox where emails become work | Links each message to a task or document | [feedback.clickup.com](https://feedback.clickup.com/feature-requests/p/email-v2-email-in-clickup) |
+| Fill it once | Passes details from a big task to all its smaller steps | [feedback.clickup.com](https://feedback.clickup.com/feature-requests/p/let-subtasks-inherit-standard-custom-fields-of-parent-tasks-copy-field-values-fr) |
+| Caller directory during support calls | Finds the right customer group quickly among hundreds | [community.zoom.com](https://community.zoom.com/contact-center-15/searchable-dispositions-availability-during-the-call-83182) |
+| Way out of the support bot | Notices when a chatbot is looping and brings in a person | [community.zoom.com](https://community.zoom.com/customer-success-forum-23/lost-in-ai-loop-83311) |
+| Find a meeting from last year | Keeps a simple searchable history of past calls | [community.zoom.com](https://community.zoom.com/meetings-2/how-can-i-see-all-my-old-meetings-before-one-month-ago-11477) |
+
+## Gaps that shop owners complain about (14)
+
+| Idea | What it does | Link |
+|---|---|---|
+| Bill guard for email marketing | Warns before a contact count pushes you into a pricier plan | [apps.shopify.com](https://apps.shopify.com/klaviyo-email-marketing/reviews?ratings%5B%5D=1) |
+| Fake sign-up cleaner | Finds bot contacts before a shop pays to store them | [apps.shopify.com](https://apps.shopify.com/klaviyo-email-marketing/reviews?ratings%5B%5D=1) |
+| Right-size my subscription | Compares what you use with what you pay and drafts a downgrade request | [apps.shopify.com](https://apps.shopify.com/klaviyo-email-marketing/reviews?ratings%5B%5D=1) |
+| Did I really cancel? | Checks that an app is gone, billing stopped and emails ended | [apps.shopify.com](https://apps.shopify.com/klaviyo-email-marketing/reviews?ratings%5B%5D=1) |
+| Clean app remover for online shops | Finds code left behind and tests the shop after removal | [apps.shopify.com](https://apps.shopify.com/klaviyo-email-marketing/reviews?ratings%5B%5D=1) |
+| Update test drive for online shops | Tries an update on a copy and compares speed and checkout | [wordpress.org](https://wordpress.org/support/topic/disappointing-latest-woocommerce-release/) |
+| Bulk product editor that never half-finishes | Changes hundreds of products in safe steps, with undo | [wordpress.org](https://wordpress.org/support/topic/everything-is-hard/) |
+| Shipping rules in plain words | Turns "free over $50, except islands" into correct settings | [wordpress.org](https://wordpress.org/support/topic/everything-is-hard/) |
+| Simple shop scoreboard | Shows baskets, abandoned carts and sales rate without extra tools | [wordpress.org](https://wordpress.org/support/topic/slow-development-dated-features-far-behind-shopify/) |
+| Ask before support changes my account | Shows the planned action, needs a yes and keeps a record | [wordpress.org](https://wordpress.org/support/topic/support-deleted-my-google-merchant-center-account-without-consent/) |
+| Nothing pre-ticked | Checks setup screens for hidden tracking and unwanted extras | [wordpress.org](https://wordpress.org/support/topic/violates-the-gdpr-and-installs-extra-plugins-without-consent/) |
+| True cost of a "free" shop | Adds up paid extras before you choose a shop system | [wordpress.org](https://wordpress.org/support/topic/i-wish-wed-never-started-using-woocommerce/) |
+| Moving van for online shops | Transfers products, orders and customers to another system | [wordpress.org](https://wordpress.org/support/topic/i-wish-wed-never-started-using-woocommerce/) |
+| Sold-out items go last | Moves unavailable products below things people can buy | [wordpress.org](https://wordpress.org/support/topic/i-still-cant-believe-there-is-no-option-for-sorting-out-of-stock-products/) |
