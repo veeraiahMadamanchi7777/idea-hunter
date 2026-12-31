@@ -1,6 +1,6 @@
 # Idea collection
 
-**9,031 ideas** collected on 2026-12-31. Nothing here is rated yet.
+**9,126 ideas** collected on 2026-12-31. Nothing here is rated yet.
 
 | Source | Ideas | File |
 |---|---|---|
@@ -13,7 +13,9 @@
 | Investors and accelerators | 237 | [investors-and-accelerators.md](investors-and-accelerators.md) |
 | X and LinkedIn | 131 | [x-and-linkedin.md](x-and-linkedin.md) |
 | Y Combinator's own wish list | 107 | [y-combinator-wish-list.md](y-combinator-wish-list.md) |
+| Requests nobody answered | 74 | [unanswered-requests.md](unanswered-requests.md) |
 | Our own new ideas | 65 | [our-own-ideas.md](our-own-ideas.md) |
+| Safer products from recalls (our ideas) | 21 | [safer-products.md](safer-products.md) |
 
 - Most entries are real companies, products or projects that already exist. Use them for inspiration, not to copy.
 - Some repeat: 40 names appear in more than one list.
