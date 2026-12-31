@@ -1,6 +1,6 @@
 # Idea collection
 
-**13,974 ideas** collected on 2026-12-31. Nothing here is rated yet.
+**14,510 ideas** collected on 2026-12-31. Nothing here is rated yet.
 
 | Source | Ideas | File |
 |---|---|---|
@@ -25,8 +25,13 @@
 | Invented by ChatGPT, Cursor and Claude | 147 | [invented-ideas.md](invented-ideas.md) |
 | World newspapers, 31 December 2026 | 146 | [news-2026-12-31.md](news-2026-12-31.md) |
 | X and LinkedIn | 131 | [x-and-linkedin.md](x-and-linkedin.md) |
+| Equipment built for one person | 128 | [built-for-one-person.md](built-for-one-person.md) |
+| Insurance disputes | 120 | [insurance-disputes.md](insurance-disputes.md) |
 | English newspapers, 31 December 2026 | 112 | [news-2026-12-31-english.md](news-2026-12-31-english.md) |
 | Y Combinator's own wish list | 107 | [y-combinator-wish-list.md](y-combinator-wish-list.md) |
+| Dying crafts | 105 | [dying-crafts.md](dying-crafts.md) |
+| Japanese accident tests | 98 | [accident-tests.md](accident-tests.md) |
+| African farm radio | 85 | [farm-radio.md](farm-radio.md) |
 | Requests nobody answered | 74 | [unanswered-requests.md](unanswered-requests.md) |
 | Our own new ideas | 65 | [our-own-ideas.md](our-own-ideas.md) |
 | Dreaming ideas | 35 | [dreaming-ideas.md](dreaming-ideas.md) |
