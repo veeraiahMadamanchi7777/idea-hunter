@@ -176,6 +176,7 @@
 | ShelfCommit | Shelf, till and online prices change together | 7.4 | Parked: not checked yet | 18 |
 | RippleBuild | Cheapest place to stop a late design change | 7.4 | Parked: existing tools cover much of it | 19 |
 | GridChain | Projects waiting for electricity swap temporary connection dates | 7.4 | Parked: not checked yet | 26 |
+| MissedRow | A program asking "what is new?" permanently misses some records | 7.4 (judge) | Judge: check more, one step from the queue. All four real query shapes missed rows in our copy (round 36). Still needs one real sync program that loses a row, which needs an install | 55, 36 |
 | ClaimCompiler | Payer policies as executable checks | 7.3 | Parked: not checked yet | 9 |
 | SupplyShock | Hidden shared suppliers | 7.3 | Parked: crowded | 10 |
 | HoursProof | Every lawful way to split one storm into insured events | 7.3 | Parked: a simple method did as well in ChatGPT's test | 13 |
@@ -185,7 +186,6 @@
 | MeldAccess | Joins two companies' access rights safely | 7.3 (Cursor 4) | Parked: close to AccessGraph | 24 |
 | AnswerRace | Pays the first supplier that gives a good answer | 7.3 | Parked | 25 |
 | ThinTrial | Removes needless measurements from a trial | 7.3 | Parked: not checked yet | 27 |
-| MissedRow | A program asking "what is new?" permanently misses some records | 7.3 (judge) | Judge: check more, one step from the queue. Round 36: the real queries of Kafka Connect JDBC, Airbyte, dlt and Meltano all missed 12 of 336 rows in our copy; the programs themselves were not run | 55, 36 |
 | GhostMap | Recovers a system map from timing alone | 7.2 | Parked: several research systems exist | 11 |
 | PartSwap | Substitutes for a part that disappears | 7.2 | Parked: crowded | 12 |
 | PortSwap | Swaps port appointments between truck fleets | 7.2 | Parked: not checked yet | 18 |
@@ -238,6 +238,7 @@
 | ReturnExchange | Matches returned goods to waiting orders | 6.6 | Parked: close to ReturnLoop | 25 |
 | SilentHooks | Commit checks silently do not run when an AI agent works in its own copy of a project | 6.6 (judge) | Judge: check more. Next: find cases where the check exists in the right folder and still does not run | 34 |
 | DoubleOrder | You press "order" once and the browser quietly sends it twice | 6.6 (judge) | Judge: check more. Next: test real nginx and one cloud load balancer | 56 |
+| LostMicros | A list split into pages silently leaves out records, because JavaScript cuts the time short | 6.6 (judge) | Judge: check more. One test with imported records finds it; needs a fault in an app with more than 1,000 stars | 36 |
 | SheetScar + SortGuard | Damage scan and wrong-row check in one tool | 6.5 | Parked: start with SortGuard alone | 3 |
 | Instruction Failure Miner | Finds instruction-file commands that keep failing | 6.5 | Parked: may be too rare | 2 |
 | CropClock | Crop insurance notice countdown and photo set for farmers | 6.5 | Parked: official app overlaps | 5 |
@@ -337,5 +338,5 @@
 | TwoSorts | A database and a page sort the same names differently | not rated yet | Reproduced; waiting for the judge | 33 |
 | NeverExpires | A broken date never counts as expired | not rated yet | From Cursor, not tested | 33 |
 | PageSkip | A paged list skips items when something is deleted | not rated yet | Not tested | 33 |
-| LostMicros | A list split into pages silently leaves out records, because JavaScript cuts the time short | not rated yet | Lead idea of round 36: reproduced, many recent reports; waiting for the judge | 36 |
 | HalfAnswer | A tool answers in two parts, and each AI agent silently throws a different part away | not rated yet | Lead idea of round 37: reproduced, Claude Code and Cursor do the opposite; waiting for the judge | 37 |
+| WrongTwin | An AI agent works in its own copy of a project, but the tests quietly check the main copy, so broken code passes | not rated yet | Lead idea of round 38: reproduced with a real Claude Code agent; a rival covers Python only; waiting for the judge | 38 |
