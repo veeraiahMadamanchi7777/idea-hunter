@@ -338,3 +338,4 @@
 | NeverExpires | A broken date never counts as expired | not rated yet | From Cursor, not tested | 33 |
 | PageSkip | A paged list skips items when something is deleted | not rated yet | Not tested | 33 |
 | LostMicros | A list split into pages silently leaves out records, because JavaScript cuts the time short | not rated yet | Lead idea of round 36: reproduced, many recent reports; waiting for the judge | 36 |
+| HalfAnswer | A tool answers in two parts, and each AI agent silently throws a different part away | not rated yet | Lead idea of round 37: reproduced, Claude Code and Cursor do the opposite; waiting for the judge | 37 |
