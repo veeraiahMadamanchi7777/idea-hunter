@@ -346,3 +346,4 @@
 | NeverExpires | A broken date never counts as expired | not rated yet | From Cursor, not tested | 33 |
 | PageSkip | A paged list skips items when something is deleted | not rated yet | Not tested | 33 |
 | ByteDrift | An AI agent changes one word and damages accents or line endings elsewhere in the file | not rated yet | Second idea of round 42: Cursor and opencode were safe, Claude Code now refuses; mostly solved; waiting for the judge | 42 |
+| EmptyCheck | A security check says "0 problems" when it checked nothing | not rated yet | Lead idea of round 43 (Y Combinator theme): reproduced with npm and pnpm; no rival found so far; waiting for the judge | 43 |
