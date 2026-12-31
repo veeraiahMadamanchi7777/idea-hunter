@@ -11,14 +11,16 @@
 ## Each round (hourly, 20 to 30 minutes)
 1. **Read** IDEAS.md so no rejected idea comes back.
 2. **Research** the web, open papers, X and LinkedIn. X and LinkedIn are read-only.
-3. **Complete 5 to 10 ideas** before asking anyone: pitch, who has the problem weekly, closest tool, kill test.
-4. **Drop the weak ones** where a good free tool already exists.
-5. **One decision**: send the whole batch to ChatGPT in a single message. No back-and-forth.
-6. **Check** the claims the decision depends on. Claude can overrule, with the reason written down.
-7. **Record** the round here and update IDEAS.md.
-8. **Build** the ideas marked BUILD, each in its own session and folder, using Claude and Cursor together.
+3. **Aim at serious real-world problems** where people lose money, health, safety or rights, not small conveniences.
+4. **Complete 5 to 10 ideas** before asking anyone: pitch, who has the problem weekly, closest tool, kill test.
+5. **Drop the weak ones** where a good free tool already exists.
+6. **One decision**: send the whole batch to ChatGPT in a single message. No back-and-forth.
+7. **Check** the claims the decision depends on. Claude can overrule, with the reason written down.
+8. **Record** the round here and update IDEAS.md.
+9. **Hold and review**: nothing new is built straight away. Brainstorm for at least 30 minutes, then the owner reviews the shortlist and says what to build.
+10. **Build** approved ideas, each in its own session, folder and public GitHub repo, using Claude and Cursor together.
 
 ## Rules
 - This repo is public: no personal details, private messages, account data or secrets.
 - Say what was verified and what was not.
-- Builds stay local until the owner decides to publish them.
+- Each prototype is pushed to its own public repo only after its tests pass and its files are checked for personal details.
