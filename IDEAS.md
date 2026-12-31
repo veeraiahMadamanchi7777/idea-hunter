@@ -232,6 +232,7 @@
 | WrongId | An AI agent sends a slightly wrong ID number to a tool, with no error | 6.8 (judge) | Judge: check more. New in round 34: a popular Telegram server (2,330 stars) was really hit and has fixed it; no second popular server found | 31, 34 |
 | BatchProof | Proves planned network maintenance cannot cut off a region | 6.7 (was 8.3) | Parked: a simple method came within 0.1% of perfect in ChatGPT's test | 10, 15, 18 |
 | WardStock | Medicine sharing between hospitals | 6.7 | Parked | 10 |
+| MovingScript | Editing a script while it runs makes it repeat steps or run stray words, and still report success | 6.7 (judge) | Judge: check more. Striking and confirmed, but two short cures worked every time | 35 |
 | ProcessTwin | Simulates operations from event logs | 6.6 | Parked: strong vendors | 9 |
 | PartitionDispatch | Call centres share areas when their network splits | 6.6 (Cursor 7) | Parked: a full guarantee is impossible | 21 |
 | ReturnExchange | Matches returned goods to waiting orders | 6.6 | Parked: close to ReturnLoop | 25 |
@@ -277,6 +278,7 @@
 | GhostPayment | The program asking for a payment is gone, but the database still makes it | 5.5 (judge) | Judge: drop alone. One Postgres setting fixes it | 57 |
 | DidItHappen | One tester for: I stopped, or the line dropped, but did it still happen? | 5.5 (judge) | Judge: check more. Joins three small ideas; not tested as one | 59 |
 | WrongTenant | A shared database connection still acts as the last customer | 5.5 (judge) | Judge: check more. Not tested yet | 57 |
+| OneSecondLimit | A time limit is ignored because the command left a helper running | 5.5 (judge) | Judge: drop. Stopping the whole group fixes it | 35 |
 | FreshCheck | Proves a test run used your latest edit, not an old saved copy | 5.0 (judge) | Judge: drop unless other tools fail too; one setting fixes Python | 30 |
 | BillMatch | Compares a hospital bill with the insurer's statement | 5.0 | Dropped: exists | 4 |
 | DueCheck | One engine for promised versus received | 5.0 | Dropped: too broad | 5 |
@@ -335,6 +337,4 @@
 | TwoSorts | A database and a page sort the same names differently | not rated yet | Reproduced; waiting for the judge | 33 |
 | NeverExpires | A broken date never counts as expired | not rated yet | From Cursor, not tested | 33 |
 | PageSkip | A paged list skips items when something is deleted | not rated yet | Not tested | 33 |
-| MovingScript | Editing a script while it runs makes it repeat steps or run stray words, and still report success | not rated yet | Lead idea of round 35: reproduced with a real Cursor edit; waiting for the judge | 35 |
-| OneSecondLimit | A time limit is ignored because the command left a helper running | not rated yet | Reproduced in Python, Ruby and the shell; rivals not checked; waiting for the judge | 35 |
 | LostMicros | A list split into pages silently leaves out records, because JavaScript cuts the time short | not rated yet | Lead idea of round 36: reproduced, many recent reports; waiting for the judge | 36 |
