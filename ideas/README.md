@@ -9,7 +9,7 @@
 | Product Hunt and social media | 524 | [product-hunt-and-social.md](product-hunt-and-social.md) |
 | Research, prizes and big challenges | 410 | [research-and-challenges.md](research-and-challenges.md) |
 | GitHub projects | 297 | [github.md](github.md) |
-| Reddit and maker sites | 254 | [reddit-and-makers.md](reddit-and-makers.md) |
+| Maker sites (no Reddit: it blocks automated reading) | 254 | [reddit-and-makers.md](reddit-and-makers.md) |
 | Investors and accelerators | 237 | [investors-and-accelerators.md](investors-and-accelerators.md) |
 | X and LinkedIn | 131 | [x-and-linkedin.md](x-and-linkedin.md) |
 | Y Combinator's own wish list | 107 | [y-combinator-wish-list.md](y-combinator-wish-list.md) |
