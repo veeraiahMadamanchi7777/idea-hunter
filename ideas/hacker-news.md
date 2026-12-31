@@ -1,11 +1,11 @@
 # Ideas from Hacker News
 
-Collected 2026-12-31. 355 ideas. Not rated.
+Collected 2026-12-31. 576 ideas. Not rated.
 
 Most are popular "Show HN" projects from the last two years that already exist in some form. The rest come from "What are you working on?" and "What do you wish existed?" threads. Entries marked "a wish" are requests, not products. Descriptions are short and mostly based on the post title or the start of the comment; the projects were not tested. Links go to the Hacker News post.
 
 
-## Hardware and gadgets (32)
+## Hardware and gadgets (51)
 
 | Idea | What it does | Link |
 |---|---|---|
@@ -41,8 +41,27 @@ Most are popular "Show HN" projects from the last two years that already exist i
 | Death Star lamp | An IKEA lamp turned into a remote-controlled moving light | [Hacker News](https://news.ycombinator.com/item?id=43809841) |
 | Game Bub | An open handheld that recreates old game consoles in hardware | [Hacker News](https://news.ycombinator.com/item?id=43027335) |
 | Home touch panels | Touch screens for controlling a smart home | [Hacker News](https://news.ycombinator.com/item?id=51059526) |
+| Remote guitar tuner | Lets others use a real guitar tuner over the internet | [Hacker News](https://news.ycombinator.com/item?id=47280654) |
+| Copperhead | An AI helper for designing circuit boards | [Hacker News](https://news.ycombinator.com/item?id=49610059) |
+| Trash clock | A pendulum clock made from thrown-away parts | [Hacker News](https://news.ycombinator.com/item?id=49930439) |
+| Tiny mapping camera | A small camera with laser sensing for drones and robots | [Hacker News](https://news.ycombinator.com/item?id=50939404) |
+| Icepi Zero | A tiny board whose chip can be rewired by software | [Hacker News](https://news.ycombinator.com/item?id=44115853) |
+| Batteryless business card | A business card with a chip powered by the phone that reads it | [Hacker News](https://news.ycombinator.com/item?id=49478426) |
+| Neon t-shirt | A shirt that glows with bendable light threads | [Hacker News](https://news.ycombinator.com/item?id=50008047) |
+| Landline for small children | A simple home phone that lets a small child call family abroad | [Hacker News](https://news.ycombinator.com/item?id=45515978) |
+| Wi-Fi motion sensing | Detects movement in a room from changes in Wi-Fi signals | [Hacker News](https://news.ycombinator.com/item?id=45953977) |
+| Esp32sim | Tests software for a hobby chip in the browser | [Hacker News](https://news.ycombinator.com/item?id=50131189) |
+| Hotspot texting device | Turns a cheap mobile hotspot into a texting gadget | [Hacker News](https://news.ycombinator.com/item?id=49712102) |
+| Home plane spotting | A home-made system that spots planes flying over | [Hacker News](https://news.ycombinator.com/item?id=42821457) |
+| Sheet music in glasses | Shows sheet music inside smart glasses | [Hacker News](https://news.ycombinator.com/item?id=43906442) |
+| Roons | A kit for building a computer from moving mechanical parts | [Hacker News](https://news.ycombinator.com/item?id=43859464) |
+| Marelleo | An open box that plays stories for children | [Hacker News](https://news.ycombinator.com/item?id=50260753) |
+| Sowbot | An open farm robot with precise positioning | [Hacker News](https://news.ycombinator.com/item?id=47123894) |
+| Giant 3D prints | Cuts huge models into jigsaw pieces that a small printer can make | [Hacker News](https://news.ycombinator.com/item?id=42803822) |
+| AI toy | An open talking toy for children | [Hacker News](https://news.ycombinator.com/item?id=43762409) |
+| Compass CNC | A handheld cutting tool that keeps itself on the line | [Hacker News](https://news.ycombinator.com/item?id=44613438) |
 
-## Maps, places and travel (25)
+## Maps, places and travel (37)
 
 | Idea | What it does | Link |
 |---|---|---|
@@ -71,8 +90,20 @@ Most are popular "Show HN" projects from the last two years that already exist i
 | Local nights out | One page for tonight's live music and drink specials in a town | [Hacker News](https://news.ycombinator.com/item?id=49686765) |
 | RailRaptor | Plans UK train trips fully offline in your browser | [Hacker News](https://news.ycombinator.com/item?id=47744257) |
 | Oil and gas site map | Maps energy sites so satellite methane leaks can be traced to them | [Hacker News](https://news.ycombinator.com/item?id=50880839) |
+| Isometric SF | A pixel-art map of the San Francisco Bay Area | [Hacker News](https://news.ycombinator.com/item?id=50487228) |
+| Plate reader map | Shows where cars are tracked by automatic cameras | [Hacker News](https://news.ycombinator.com/item?id=46220794) |
+| Yamanote.fun | The sounds of a famous Tokyo train line, stop by stop | [Hacker News](https://news.ycombinator.com/item?id=48816987) |
+| Live Sun and Moon | A dashboard with live space agency footage | [Hacker News](https://news.ycombinator.com/item?id=47934261) |
+| Every golf course | A map of all the golf courses in a country | [Hacker News](https://news.ycombinator.com/item?id=49054010) |
+| Flight stop map | Shows live flights during a nationwide halt | [Hacker News](https://news.ycombinator.com/item?id=50491545) |
+| Learn the world map | Teaches where countries are by repeating at the right time | [Hacker News](https://news.ycombinator.com/item?id=43392951) |
+| People of the Roman Empire | A map of people who lived in Roman times | [Hacker News](https://news.ycombinator.com/item?id=48481400) |
+| OpenTimes | Free travel times between areas of a country | [Hacker News](https://news.ycombinator.com/item?id=43392521) |
+| Network peers on a map | A desktop map of the computers yours is talking to | [Hacker News](https://news.ycombinator.com/item?id=44630648) |
+| Subway designer | Design and run your own city subway | [Hacker News](https://news.ycombinator.com/item?id=44490588) |
+| Report idling vehicles | Helps people report trucks that pollute while parked | [Hacker News](https://news.ycombinator.com/item?id=44348448) |
 
-## Games (30)
+## Games (57)
 
 | Idea | What it does | Link |
 |---|---|---|
@@ -106,8 +137,35 @@ Most are popular "Show HN" projects from the last two years that already exist i
 | Graffiti walk | Walk around your real city and tag places on a map | [Hacker News](https://news.ycombinator.com/item?id=47744271) |
 | Space Trader | Mixes card battles, strategy and hex maps in space | [Hacker News](https://news.ycombinator.com/item?id=47743609) |
 | Picobble | A small daily puzzle first made for friends | [Hacker News](https://news.ycombinator.com/item?id=49687843) |
+| 8-bit baseball | Shows live baseball games in old pixel style | [Hacker News](https://news.ycombinator.com/item?id=48573012) |
+| Co-op for a DOS classic | Adds two-player mode to an old space game | [Hacker News](https://news.ycombinator.com/item?id=50369895) |
+| AI plays StarCraft | Watches how well an AI plays a hard strategy game | [Hacker News](https://news.ycombinator.com/item?id=50118688) |
+| Startup border control | Decide which startups get funding, in the style of a border-check game | [Hacker News](https://news.ycombinator.com/item?id=50457230) |
+| Episode guessing game | Guess the science-fiction episode | [Hacker News](https://news.ycombinator.com/item?id=50311686) |
+| Gerrymandle | A daily puzzle about redrawing voting districts | [Hacker News](https://news.ycombinator.com/item?id=48585739) |
+| Shared Minesweeper | The classic mine game played live with others | [Hacker News](https://news.ycombinator.com/item?id=43398081) |
+| Quake in safe Rust | A famous shooter rebuilt and playable in the browser | [Hacker News](https://news.ycombinator.com/item?id=50016312) |
+| Playable 3D photo | Turns a photo-real 3D scan into a video game | [Hacker News](https://news.ycombinator.com/item?id=47876071) |
+| Tiny chess engine | A decent chess player that fits in two kilobytes | [Hacker News](https://news.ycombinator.com/item?id=47014500) |
+| Homegames | An open platform for playing games together at home | [Hacker News](https://news.ycombinator.com/item?id=48798153) |
+| Strategy game for AI | A real-time strategy game that AI agents can play | [Hacker News](https://news.ycombinator.com/item?id=47149586) |
+| AI city mayors | AI agents build and run cities in a city game | [Hacker News](https://news.ycombinator.com/item?id=46946593) |
+| Voice murder mystery | Question AI suspects with your own voice | [Hacker News](https://news.ycombinator.com/item?id=49238851) |
+| AI pong commentator | An AI that comments live on a pong match | [Hacker News](https://news.ycombinator.com/item?id=43872159) |
+| Watch AI learn Snake | See a small network learn a game in real time | [Hacker News](https://news.ycombinator.com/item?id=48136981) |
+| Bubbles | A small bubble game for the browser | [Hacker News](https://news.ycombinator.com/item?id=43355658) |
+| Stickman destroys websites | A stick figure that smashes any web page | [Hacker News](https://news.ycombinator.com/item?id=49880601) |
+| Stacked Game of Life | Shows each step of a famous life simulation as a 3D layer | [Hacker News](https://news.ycombinator.com/item?id=47197218) |
+| Laser puzzles | Guide laser beams with mirrors and portals | [Hacker News](https://news.ycombinator.com/item?id=50854572) |
+| Swarm | Program 200 ants to work together | [Hacker News](https://news.ycombinator.com/item?id=47270807) |
+| Unflip | A puzzle about flipping overlapping squares | [Hacker News](https://news.ycombinator.com/item?id=45891066) |
+| Twitch Roulette | Finds live streamers with almost nobody watching | [Hacker News](https://news.ycombinator.com/item?id=47549160) |
+| Abstract board games | Play strategy board games with friends or bots | [Hacker News](https://news.ycombinator.com/item?id=45609478) |
+| Dark pattern game | Teaches the tricks that websites use on people | [Hacker News](https://news.ycombinator.com/item?id=42737778) |
+| City builder in a text editor | A classic city game inside an old text editor | [Hacker News](https://news.ycombinator.com/item?id=46897332) |
+| Old game world maps | Recovers full maps from a 1990 driving game | [Hacker News](https://news.ycombinator.com/item?id=48344327) |
 
-## Art, design and fun (32)
+## Art, design and fun (59)
 
 | Idea | What it does | Link |
 |---|---|---|
@@ -143,8 +201,35 @@ Most are popular "Show HN" projects from the last two years that already exist i
 | Constant lottery | A page that keeps playing the lottery and shows how it goes | [Hacker News](https://news.ycombinator.com/item?id=46471171) |
 | Hidden-meaning jewellery | Jewellery based on maths and science ideas | [Hacker News](https://news.ycombinator.com/item?id=49687219) |
 | Poem typesetter | Lays out poems nicely and shows how they changed over time | [Hacker News](https://news.ycombinator.com/item?id=50880785) |
+| Laser graffiti | Draw on a wall with a laser pointer while a projector paints your strokes | [Hacker News](https://news.ycombinator.com/item?id=49489376) |
+| Inkwash | A watercolour sketching app that explains how it works | [Hacker News](https://news.ycombinator.com/item?id=48523534) |
+| Life in weeks | Draws your whole life as a grid of weeks | [Hacker News](https://news.ycombinator.com/item?id=43183635) |
+| Terminal screensavers | Screensavers made only of text | [Hacker News](https://news.ycombinator.com/item?id=45731366) |
+| WebTiles | Make a tiny website that sits next to your neighbours' tiny sites | [Hacker News](https://news.ycombinator.com/item?id=46561341) |
+| Koi.rest | Watch fish for a moment of calm | [Hacker News](https://news.ycombinator.com/item?id=49837006) |
+| Brolly | A weather forecast in plain words | [Hacker News](https://news.ycombinator.com/item?id=49049693) |
+| AI in graphics code | Runs a language model using drawing instructions | [Hacker News](https://news.ycombinator.com/item?id=43870998) |
+| How random are you? | Tests how predictable your choices are | [Hacker News](https://news.ycombinator.com/item?id=50074909) |
+| Painter palettes | Colour sets taken from thousands of master paintings | [Hacker News](https://news.ycombinator.com/item?id=48026342) |
+| Text 3D engine | Draws 3D scenes with letters and symbols | [Hacker News](https://news.ycombinator.com/item?id=48612025) |
+| Living pixels | Pictures that grow and repair themselves from simple rules | [Hacker News](https://news.ycombinator.com/item?id=48567877) |
+| Windows 98 band page | A band website that looks like an old desktop | [Hacker News](https://news.ycombinator.com/item?id=44032470) |
+| Letter editor | Write letters in the style of a cosy village game | [Hacker News](https://news.ycombinator.com/item?id=45039292) |
+| Butterfly in 3D | A photo-real 3D scan of a blue butterfly | [Hacker News](https://news.ycombinator.com/item?id=50807506) |
+| Terminal in PHP | A text window built with an unlikely language | [Hacker News](https://news.ycombinator.com/item?id=43438797) |
+| Film shot handbook | A guide to camera angles and film shots | [Hacker News](https://news.ycombinator.com/item?id=50734761) |
+| 90s demo effects | Rebuilds old computer art effects for the browser | [Hacker News](https://news.ycombinator.com/item?id=44295667) |
+| Curved infinite notes | A notes board that bends space so everything fits | [Hacker News](https://news.ycombinator.com/item?id=48372138) |
+| Clickbait news | Rewrites every tech headline as wild clickbait | [Hacker News](https://news.ycombinator.com/item?id=46324579) |
+| Rip.so | A graveyard for things that died on the internet | [Hacker News](https://news.ycombinator.com/item?id=47945955) |
+| Supergif | Makes GIF files smaller with a fresh approach | [Hacker News](https://news.ycombinator.com/item?id=50950997) |
+| Famous first lines | Shows the opening lines of well-known books | [Hacker News](https://news.ycombinator.com/item?id=48908271) |
+| IKEA Complexity Index | Ranks furniture by how hard it is to build | [Hacker News](https://news.ycombinator.com/item?id=48955042) |
+| Escher spiral | An endless picture spiral you can move through | [Hacker News](https://news.ycombinator.com/item?id=47642601) |
+| Spellbook language | A programming language that reads like magic spells | [Hacker News](https://news.ycombinator.com/item?id=45555523) |
+| Handwritten blogging | A blog platform for pages written by hand | [Hacker News](https://news.ycombinator.com/item?id=49119751) |
 
-## Music, audio and video (23)
+## Music, audio and video (42)
 
 | Idea | What it does | Link |
 |---|---|---|
@@ -171,8 +256,27 @@ Most are popular "Show HN" projects from the last two years that already exist i
 | Wallfly | Fixes the booming sound of a room with active correction | [Hacker News](https://news.ycombinator.com/item?id=50880730) |
 | Tuneping | Finds which internet radio stations are playing a song right now | [Hacker News](https://news.ycombinator.com/item?id=50880765) |
 | Amp control from Mac | Controls a guitar amp without the phone app | [Hacker News](https://news.ycombinator.com/item?id=47743576) |
+| Audiocube | A music studio where sounds have a place in 3D space | [Hacker News](https://news.ycombinator.com/item?id=42877399) |
+| Kanti TTS | A voice model smaller than most photos | [Hacker News](https://news.ycombinator.com/item?id=51104266) |
+| Eigendrum | Draw any shape and hear it as a drum | [Hacker News](https://news.ycombinator.com/item?id=49246366) |
+| Techno machine | A techno music maker in one web file | [Hacker News](https://news.ycombinator.com/item?id=49419351) |
+| Tinnitus tool | Finds the pitch of ringing ears and filters it from sound | [Hacker News](https://news.ycombinator.com/item?id=50541568) |
+| OnKey | Shows singers exactly where they go off-key | [Hacker News](https://news.ycombinator.com/item?id=50195488) |
+| Pitch training for kids | Helps children learn to name notes by ear | [Hacker News](https://news.ycombinator.com/item?id=48618488) |
+| Device | A free music studio for all computers | [Hacker News](https://news.ycombinator.com/item?id=50704595) |
+| Piano Trainer | Learn scales and chords with a connected keyboard | [Hacker News](https://news.ycombinator.com/item?id=44467838) |
+| Online drum machine | Makes its own drum patterns in the browser | [Hacker News](https://news.ycombinator.com/item?id=45220069) |
+| Petrichor | A simple offline music player for Mac | [Hacker News](https://news.ycombinator.com/item?id=44515266) |
+| Control tower radio | Mixes air traffic talk with calm music for focus | [Hacker News](https://news.ycombinator.com/item?id=43071934) |
+| TV Explorer | A nicer way to browse free online TV | [Hacker News](https://news.ycombinator.com/item?id=48325624) |
+| Cadence | Teaches music theory for guitar | [Hacker News](https://news.ycombinator.com/item?id=45566730) |
+| Guitar practice studio | Splits songs into parts so you can play along | [Hacker News](https://news.ycombinator.com/item?id=50735795) |
+| Duck synthesizer | Makes realistic duck sounds | [Hacker News](https://news.ycombinator.com/item?id=50131006) |
+| Petal | Free screen sharing where both people can control | [Hacker News](https://news.ycombinator.com/item?id=50092470) |
+| HN.watch | Turns forum posts into videos | [Hacker News](https://news.ycombinator.com/item?id=49879401) |
+| Search every video frame | Finds any photo or video moment on a Mac by asking | [Hacker News](https://news.ycombinator.com/item?id=49952111) |
 
-## AI and models (27)
+## AI and models (38)
 
 | Idea | What it does | Link |
 |---|---|---|
@@ -203,8 +307,19 @@ Most are popular "Show HN" projects from the last two years that already exist i
 | Text to CNC | Turns a written request into instructions for a cutting machine | [Hacker News](https://news.ycombinator.com/item?id=50880670) |
 | GrandpaCAD | Describe an object and get a model to 3D print | [Hacker News](https://news.ycombinator.com/item?id=49686727) |
 | Should you vibe it? | Helps you decide whether to build, buy or hand off a tool | [Hacker News](https://news.ycombinator.com/item?id=47742593) |
+| How language models work | An interactive picture guide to AI text models | [Hacker News](https://news.ycombinator.com/item?id=47886517) |
+| AI makes the calls | An AI that phones companies for you | [Hacker News](https://news.ycombinator.com/item?id=44716414) |
+| AI for smartphones | Runs AI models on phones | [Hacker News](https://news.ycombinator.com/item?id=44524544) |
+| OCR Arena | Compares tools that read text from images | [Hacker News](https://news.ycombinator.com/item?id=46006104) |
+| Image to 3D on a Mac | Turns one picture into a 3D model on your own computer | [Hacker News](https://news.ycombinator.com/item?id=47828896) |
+| Video call with an AI | Talk face to face with a made-up character | [Hacker News](https://news.ycombinator.com/item?id=43785044) |
+| AI that knows it is wrong | A small model that asks for help when unsure | [Hacker News](https://news.ycombinator.com/item?id=49010782) |
+| One photo to 3D in browser | Gives depth to a single photo without a server | [Hacker News](https://news.ycombinator.com/item?id=47995037) |
+| AI drone pilots | Tests which AI models can fly a simulated drone | [Hacker News](https://news.ycombinator.com/item?id=46764170) |
+| See AI attention | Shows which words an AI looks at | [Hacker News](https://news.ycombinator.com/item?id=49613068) |
+| Shorter manuals for AI | Shrinks documentation so AI can read more of it | [Hacker News](https://news.ycombinator.com/item?id=43994987) |
 
-## Learning and knowledge (28)
+## Learning and knowledge (50)
 
 | Idea | What it does | Link |
 |---|---|---|
@@ -236,8 +351,30 @@ Most are popular "Show HN" projects from the last two years that already exist i
 | Quantum experiments in 3D | Lets you play with famous quantum physics experiments | [Hacker News](https://news.ycombinator.com/item?id=47743538) |
 | Elliptic curve toy | A visual playground for advanced number theory | [Hacker News](https://news.ycombinator.com/item?id=47743397) |
 | Alliteration dictionary | Type a word and get others with the same start (a wish) | [Hacker News](https://news.ycombinator.com/item?id=44631730) |
+| History of Lisp | A book about the history of a famous language | [Hacker News](https://news.ycombinator.com/item?id=47048733) |
+| Data engineering book | A free guide written by the community | [Hacker News](https://news.ycombinator.com/item?id=47008163) |
+| Voyager in pieces | Take a space probe apart down to one memory chip | [Hacker News](https://news.ycombinator.com/item?id=50548161) |
+| Gardening for engineers | Explains vegetable growing in an engineer's way | [Hacker News](https://news.ycombinator.com/item?id=50362963) |
+| Three-body simulator | Play with three objects pulling on each other in 3D | [Hacker News](https://news.ycombinator.com/item?id=45967079) |
+| Gravity | A solar system you can test old and new physics on | [Hacker News](https://news.ycombinator.com/item?id=48459837) |
+| Kanji by parts | Learn Japanese characters through their pieces | [Hacker News](https://news.ycombinator.com/item?id=50690132) |
+| Transistor animations | Shows how the smallest computer switches work | [Hacker News](https://news.ycombinator.com/item?id=49039868) |
+| Learn your partner's language | Practice talking in the language of someone you love | [Hacker News](https://news.ycombinator.com/item?id=44549549) |
+| Rebuild famous tools | Learn by making simple copies of real software | [Hacker News](https://news.ycombinator.com/item?id=48871973) |
+| Science feed | Short, scrollable summaries of science papers | [Hacker News](https://news.ycombinator.com/item?id=48096842) |
+| Unicode pages | One clear page for every symbol | [Hacker News](https://news.ycombinator.com/item?id=46384975) |
+| Rare tech books | Collects technical books hardly anyone has read | [Hacker News](https://news.ycombinator.com/item?id=50024055) |
+| Thermodynamics textbook | A free engineering textbook | [Hacker News](https://news.ycombinator.com/item?id=47911013) |
+| Linear algebra notebook | Learn matrix maths through small programs | [Hacker News](https://news.ycombinator.com/item?id=45384617) |
+| Principia in code | Checks a historic maths book with a proof program | [Hacker News](https://news.ycombinator.com/item?id=43797256) |
+| Redis City | A 3D city that shows how a database works | [Hacker News](https://news.ycombinator.com/item?id=49676425) |
+| DragDropMath | Learn algebra by moving pieces around | [Hacker News](https://news.ycombinator.com/item?id=50669673) |
+| AlgoDrill | Practice that stops you from forgetting coding patterns | [Hacker News](https://news.ycombinator.com/item?id=46203581) |
+| Enigma walkthrough | Shows step by step how the wartime code machine works | [Hacker News](https://news.ycombinator.com/item?id=50788058) |
+| Ithihasas | Explore the characters of Hindu epics | [Hacker News](https://news.ycombinator.com/item?id=47756569) |
+| Calculator collection | Many useful calculators in one place | [Hacker News](https://news.ycombinator.com/item?id=43137248) |
 
-## Health and daily life (35)
+## Health and daily life (49)
 
 | Idea | What it does | Link |
 |---|---|---|
@@ -276,8 +413,22 @@ Most are popular "Show HN" projects from the last two years that already exist i
 | Friendly wake-up call | A kind stranger somewhere in the world calls to wake you | [Hacker News](https://news.ycombinator.com/item?id=47742161) |
 | Free immigration forms | Helps people fill in immigration forms without special software | [Hacker News](https://news.ycombinator.com/item?id=47743460) |
 | Don | A work companion that sets goals, reminds you to rest and cheers | [Hacker News](https://news.ycombinator.com/item?id=49687316) |
+| Children's investing page | A one-file app that shows kids how savings grow | [Hacker News](https://news.ycombinator.com/item?id=45758421) |
+| Self-run tax filing | Continues a free public tax filing tool | [Hacker News](https://news.ycombinator.com/item?id=44428438) |
+| Scream to unlock | Unlocks social media only after you shout something silly | [Hacker News](https://news.ycombinator.com/item?id=44375761) |
+| ExpenseOwl | A simple spending tracker you run yourself | [Hacker News](https://news.ycombinator.com/item?id=42977388) |
+| Tap to focus | Tap a physical tag to block distracting apps | [Hacker News](https://news.ycombinator.com/item?id=42782295) |
+| Respectify | Helps commenters argue more kindly | [Hacker News](https://news.ycombinator.com/item?id=47151842) |
+| Groceries from the terminal | Orders food from a shop with typed commands | [Hacker News](https://news.ycombinator.com/item?id=47571183) |
+| Zenta | A mindfulness break inside the terminal | [Hacker News](https://news.ycombinator.com/item?id=44394929) |
+| Onlyrecipe | Shows only the recipe from any cooking page | [Hacker News](https://news.ycombinator.com/item?id=46148460) |
+| Safe-now.live | A tiny emergency page that loads on bad connections | [Hacker News](https://news.ycombinator.com/item?id=46868479) |
+| Weedout | Hides videos labelled as AI-made | [Hacker News](https://news.ycombinator.com/item?id=49528895) |
+| Poppy | Reminds you to keep in touch with people you care about | [Hacker News](https://news.ycombinator.com/item?id=47257352) |
+| Money app for nonprofits | A phone app for groups that manage shared funds | [Hacker News](https://news.ycombinator.com/item?id=46130260) |
+| Patio | Rent tools and learn home repairs from neighbours | [Hacker News](https://news.ycombinator.com/item?id=44147803) |
 
-## Work, writing and data (43)
+## Work, writing and data (70)
 
 | Idea | What it does | Link |
 |---|---|---|
@@ -324,8 +475,35 @@ Most are popular "Show HN" projects from the last two years that already exist i
 | Verse Draft | Keeps a fiction writer's whole universe next to the text | [Hacker News](https://news.ycombinator.com/item?id=49686920) |
 | Proof of typing | Proves that a person really typed a text | [Hacker News](https://news.ycombinator.com/item?id=47743314) |
 | Newfeed | Turns technical release notes into updates that users enjoy | [Hacker News](https://news.ycombinator.com/item?id=47743354) |
+| Doxx | Reads Word files inside the terminal | [Hacker News](https://news.ycombinator.com/item?id=44934391) |
+| Teacher's slide maker | An AI presentation tool made by a teacher | [Hacker News](https://news.ycombinator.com/item?id=43451141) |
+| News spread tracker | Follows how a story moves across thousands of sites | [Hacker News](https://news.ycombinator.com/item?id=46053076) |
+| Book tracker | A modern place to track and discuss books | [Hacker News](https://news.ycombinator.com/item?id=43230994) |
+| ExitPath | Shows open ways out of locked-in office tools | [Hacker News](https://news.ycombinator.com/item?id=50547980) |
+| Your own cloud drive | Uses cheap storage you control in place of a drive service | [Hacker News](https://news.ycombinator.com/item?id=47673394) |
+| Two-way spreadsheet | Change the result and the inputs update too | [Hacker News](https://news.ycombinator.com/item?id=46234734) |
+| Oil route simulation | Shows what happens if a key shipping route closes | [Hacker News](https://news.ycombinator.com/item?id=49020545) |
+| Cornhole News | News for one region, ranked by readers | [Hacker News](https://news.ycombinator.com/item?id=50561515) |
+| Cascii | Draws diagrams made of plain text | [Hacker News](https://news.ycombinator.com/item?id=43377897) |
+| Uruky | A paid, private search engine without ads | [Hacker News](https://news.ycombinator.com/item?id=48396004) |
+| Govbase | Follows a law from its text to how people talk about it | [Hacker News](https://news.ycombinator.com/item?id=47220809) |
+| Textlog | A quiet, text-only place for short posts | [Hacker News](https://news.ycombinator.com/item?id=49208458) |
+| Screenshot service | Send a web address, get back a picture of the page | [Hacker News](https://news.ycombinator.com/item?id=42965267) |
+| Ledge | Notes with commands you can run | [Hacker News](https://news.ycombinator.com/item?id=49902382) |
+| Trace | Private meeting transcripts with moments you mark | [Hacker News](https://news.ycombinator.com/item?id=48521236) |
+| Not-for-profit search | A search engine with no ads and no AI | [Hacker News](https://news.ycombinator.com/item?id=46417748) |
+| Justif | Gives web text the spacing of a printed book | [Hacker News](https://news.ycombinator.com/item?id=48946738) |
+| MemEx | A personal store of linked notes | [Hacker News](https://news.ycombinator.com/item?id=43667061) |
+| Boss changes feed | Shows every new top manager at public companies | [Hacker News](https://news.ycombinator.com/item?id=47778306) |
+| Own web forms | A home-made choice against costly form tools | [Hacker News](https://news.ycombinator.com/item?id=44518898) |
+| New life for old printers | A small box that lets any device print to an old printer without drivers | [Hacker News](https://news.ycombinator.com/item?id=43888157) |
+| Pryzmera | A very fast PDF viewer | [Hacker News](https://news.ycombinator.com/item?id=50730306) |
+| Omni | Searches all of a company's tools in one place | [Hacker News](https://news.ycombinator.com/item?id=47215427) |
+| Pdfwithlove | PDF tools that never upload your file | [Hacker News](https://news.ycombinator.com/item?id=46675231) |
+| One-to-one notes | Active notes for meetings that repeat | [Hacker News](https://news.ycombinator.com/item?id=46198430) |
+| Search ranking by contest | Improves search results with chess-style ratings | [Hacker News](https://news.ycombinator.com/item?id=44582662) |
 
-## Developer tools and systems (76)
+## Developer tools and systems (117)
 
 | Idea | What it does | Link |
 |---|---|---|
@@ -405,8 +583,49 @@ Most are popular "Show HN" projects from the last two years that already exist i
 | Drag-and-drop app builder | Old-school visual design of real desktop programs | [Hacker News](https://news.ycombinator.com/item?id=47743632) |
 | Signal without a phone | Helps set up a private messenger account without a smartphone | [Hacker News](https://news.ycombinator.com/item?id=47743540) |
 | VCamper | Spots quiet security fixes so that defenders can patch earlier | [Hacker News](https://news.ycombinator.com/item?id=47741642) |
+| Bolt | A very fast scripting language | [Hacker News](https://news.ycombinator.com/item?id=44856935) |
+| See encrypted traffic safely | Shows your own programs' traffic without a proxy | [Hacker News](https://news.ycombinator.com/item?id=43928118) |
+| Kakehashi | Tries to run Mac programs on Linux | [Hacker News](https://news.ycombinator.com/item?id=49145937) |
+| FlashSpace | Switches Mac workspaces instantly | [Hacker News](https://news.ycombinator.com/item?id=42984420) |
+| Sphinx | Quizzes you on AI-written code before you ship it | [Hacker News](https://news.ycombinator.com/item?id=50137950) |
+| TinyPDF | A tiny tool for making PDF files | [Hacker News](https://news.ycombinator.com/item?id=46316968) |
+| Git who | Shows who wrote which parts of a project | [Hacker News](https://news.ycombinator.com/item?id=43404548) |
+| MyraOS | A small operating system made from zero | [Hacker News](https://news.ycombinator.com/item?id=45715055) |
+| Oberon on a Raspberry Pi | Runs a classic operating system on a cheap board | [Hacker News](https://news.ycombinator.com/item?id=47739174) |
+| NetViews | A Mac tool for people who run networks | [Hacker News](https://news.ycombinator.com/item?id=46955712) |
+| Visual Erlang | Build programs by connecting boxes | [Hacker News](https://news.ycombinator.com/item?id=44006231) |
+| Peer-to-peer internet | A small internet with no central owner | [Hacker News](https://news.ycombinator.com/item?id=50864434) |
+| System call guide | A clear list of what Linux programs can ask for | [Hacker News](https://news.ycombinator.com/item?id=50334704) |
+| SQL-tap | Watch database queries as they happen | [Hacker News](https://news.ycombinator.com/item?id=47011567) |
+| Vaev | A new browser engine built from zero | [Hacker News](https://news.ycombinator.com/item?id=44023144) |
+| Home-made OS with a block game | A hobby system good enough for a popular game | [Hacker News](https://news.ycombinator.com/item?id=45958988) |
+| Lstr | A modern way to view folders as a tree | [Hacker News](https://news.ycombinator.com/item?id=44306041) |
+| Clawk | Gives coding agents a throwaway computer | [Hacker News](https://news.ycombinator.com/item?id=48892859) |
+| Coi | A new language for fast web apps | [Hacker News](https://news.ycombinator.com/item?id=46696283) |
+| Knock-Knock | Shows the bots that keep trying to break in | [Hacker News](https://news.ycombinator.com/item?id=47025338) |
+| Rust but Lisp | Two very different languages combined | [Hacker News](https://news.ycombinator.com/item?id=48078575) |
+| What AI tools send | Shows exactly what your AI tools send out | [Hacker News](https://news.ycombinator.com/item?id=46799898) |
+| Alloy CSS | Menus and tabs that work without scripts | [Hacker News](https://news.ycombinator.com/item?id=50532385) |
+| Gander | A file viewer that asks for no phone permissions | [Hacker News](https://news.ycombinator.com/item?id=49119425) |
+| Han | A programming language written in Korean | [Hacker News](https://news.ycombinator.com/item?id=47381382) |
+| Glide | A web browser made for keyboard users | [Hacker News](https://news.ycombinator.com/item?id=45430294) |
+| AirAP | Sends Mac sound to an iPhone | [Hacker News](https://news.ycombinator.com/item?id=44174190) |
+| Tilde.run | A safe workspace where every file change can be undone | [Hacker News](https://news.ycombinator.com/item?id=48037724) |
+| Sonar | Finds and stops programs running on your computer | [Hacker News](https://news.ycombinator.com/item?id=47452515) |
+| Enveil | Keeps secret keys away from AI helpers | [Hacker News](https://news.ycombinator.com/item?id=47133055) |
+| DaedalOS | A full desktop inside the browser | [Hacker News](https://news.ycombinator.com/item?id=44088777) |
+| Tattoy | Adds visual effects to any terminal | [Hacker News](https://news.ycombinator.com/item?id=44268644) |
+| Trapman | An endless maze that wastes attackers' time | [Hacker News](https://news.ycombinator.com/item?id=51102137) |
+| Bor | Manages rules on many Linux desktops | [Hacker News](https://news.ycombinator.com/item?id=49142569) |
+| Decomp Academy | Learn to turn machine code back into source | [Hacker News](https://news.ycombinator.com/item?id=48703412) |
+| RetroTick | Runs old Windows programs in the browser | [Hacker News](https://news.ycombinator.com/item?id=47180083) |
+| Background Mac driver | Controls any Mac app without taking your mouse | [Hacker News](https://news.ycombinator.com/item?id=47936312) |
+| Luciole Mono | A terminal font made for easy reading | [Hacker News](https://news.ycombinator.com/item?id=50677091) |
+| Fresh | A new, friendly text editor for the terminal | [Hacker News](https://news.ycombinator.com/item?id=46135067) |
+| Sping | Shows connection delay in a pleasant way | [Hacker News](https://news.ycombinator.com/item?id=45008819) |
+| Cargo for C | Makes building C programs simple | [Hacker News](https://news.ycombinator.com/item?id=47705413) |
 
-## Science (4)
+## Science (6)
 
 | Idea | What it does | Link |
 |---|---|---|
@@ -414,3 +633,5 @@ Most are popular "Show HN" projects from the last two years that already exist i
 | Prime number triangles | Searches for record patterns in prime numbers | [Hacker News](https://news.ycombinator.com/item?id=50880818) |
 | Automated DNA lab | Automates DNA preparation from yeast | [Hacker News](https://news.ycombinator.com/item?id=49687173) |
 | Rocket guidance solver | Steers a rocket in a space simulator from the command line | [Hacker News](https://news.ycombinator.com/item?id=49687152) |
+| Number theory record | Checks a famous maths guess further than before | [Hacker News](https://news.ycombinator.com/item?id=43734583) |
+| Torch Lens Maker | Designs lenses by letting the computer learn the shape | [Hacker News](https://news.ycombinator.com/item?id=43435438) |
