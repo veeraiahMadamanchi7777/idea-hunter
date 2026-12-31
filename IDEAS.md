@@ -235,6 +235,7 @@
 | DebtKnot | Cancels circular debts without showing invoices | 6.8 | Parked: recent papers and a working design exist | 20 |
 | LoadChain | Rival hauliers swap trips without revealing customers | 6.8 (Cursor 3) | Parked: crowded | 26 |
 | WrongId | An AI agent sends a slightly wrong ID number to a tool, with no error | 6.8 (judge) | Judge: check more. New in round 34: a popular Telegram server (2,330 stars) was really hit and has fixed it; no second popular server found | 31, 34 |
+| FullDisk | The disk is full, the file is cut off, and the program still reports success | 6.8 (judge) | Judge: check more. Real, with a striking compiler demo, but only three programs failed and Linux's /dev/full finds most cases | 40, 46 |
 | BatchProof | Proves planned network maintenance cannot cut off a region | 6.7 (was 8.3) | Parked: a simple method came within 0.1% of perfect in ChatGPT's test | 10, 15, 18 |
 | WardStock | Medicine sharing between hospitals | 6.7 | Parked | 10 |
 | MovingScript | Editing a script while it runs makes it repeat steps or run stray words, and still report success | 6.7 (judge) | Judge: check more. Striking and confirmed, but two short cures worked every time | 35 |
@@ -244,6 +245,7 @@
 | SilentHooks | Commit checks silently do not run when an AI agent works in its own copy of a project | 6.6 (judge) | Judge: check more. Next: find cases where the check exists in the right folder and still does not run | 34 |
 | DoubleOrder | You press "order" once and the browser quietly sends it twice | 6.6 (judge) | Judge: check more. Next: test real nginx and one cloud load balancer | 56 |
 | LostMicros | A list split into pages silently leaves out records, because JavaScript cuts the time short | 6.6 (judge) | Judge: check more. One test with imported records finds it; needs a fault in an app with more than 1,000 stars | 36 |
+| ZeroRan | A test command says "passed" although not one test ran, and the AI agent believes it | 6.6 (judge) | Judge: check more, do not queue. The free tools atleast and zerocase already cover most of it; mainly the Node.js case is left, and Node.js may fix that itself | 45 |
 | SheetScar + SortGuard | Damage scan and wrong-row check in one tool | 6.5 | Parked: start with SortGuard alone | 3 |
 | Instruction Failure Miner | Finds instruction-file commands that keep failing | 6.5 | Parked: may be too rare | 2 |
 | CropClock | Crop insurance notice countdown and photo set for farmers | 6.5 | Parked: official app overlaps | 5 |
@@ -351,5 +353,4 @@
 | TwoSorts | A database and a page sort the same names differently | not rated yet | Reproduced; waiting for the judge | 33 |
 | NeverExpires | A broken date never counts as expired | not rated yet | From Cursor, not tested | 33 |
 | PageSkip | A paged list skips items when something is deleted | not rated yet | Not tested | 33 |
-| ZeroRan | A test command says "passed" although not one test ran, and the AI agent believes it | not rated yet | Lead idea of round 45 (Y Combinator theme): Claude Code believed it in 3 of 3 runs, Cursor in 2 of 3; waiting for the judge | 45 |
-| FullDisk | The disk is full, the file is cut off, and the program still reports success | not rated yet | Lead idea of round 46: sqlite3 backup, Node.js output and Apple's C compiler all reported success on a full disk; close to ExitZero (round 29); waiting for the judge | 40, 46 |
+| OldCopyWins | An AI agent saves an old copy of a page and silently wipes out a colleague's newer edit | not rated yet | Lead idea of round 47: the newer edit was lost in 4 of 4 runs, and kept in 3 of 3 when the tool checked the version; related to StaleRead (round 29); waiting for the judge | 47 |
