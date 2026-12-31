@@ -8,7 +8,7 @@
 | Cursor | Writes the code for a chosen prototype |
 | Claude (build session) | Writes the spec and tests first, reviews Cursor's code, runs the tests |
 
-## Each round (hourly, 20 to 30 minutes)
+## Each round (a new one starts about every 30 minutes)
 1. **Read** IDEAS.md so no rejected idea comes back.
 2. **Research** the web, open papers, X and LinkedIn. X and LinkedIn are read-only.
 3. **Aim at serious real-world problems** where people lose money, health, safety or rights, not small conveniences.
@@ -17,8 +17,8 @@
 6. **One decision**: send the whole batch to ChatGPT in a single message. No back-and-forth.
 7. **Check** the claims the decision depends on. Claude can overrule, with the reason written down.
 8. **Record** the round here and update IDEAS.md.
-9. **Hold and review**: nothing new is built straight away. Brainstorm for at least 30 minutes, then the owner reviews the shortlist and says what to build.
-10. **Build** approved ideas, each in its own session, folder and public GitHub repo, using Claude and Cursor together.
+9. **Rate and build**: Claude gives its own score. If ChatGPT says BUILD and Claude scores it 7 or more, it is built without waiting for the owner.
+10. **Each build** has its own session, folder and public GitHub repo, uses Claude and Cursor together, and includes a short explainer video.
 
 ## Rules
 - This repo is public: no personal details, private messages, account data or secrets.
