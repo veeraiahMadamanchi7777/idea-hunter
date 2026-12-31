@@ -138,6 +138,7 @@
 | OneLedger | Joins two sets of books with nothing doubled or lost | 7.8 (Cursor 6) | Parked: close to DayClose | 24 |
 | PostSwap | Nurses, teachers or officers swap workplaces in large loops | 7.8 (Claude 7.2) | Next candidate | 26 |
 | CutProof | Long tool results are cut without telling the model | 7.8 (Cursor 6) | Tech candidate | 29 |
+| WrongTwin | An AI agent works in its own copy of a project, but the tests quietly check the main copy, so broken code passes | 7.8 (judge) | **Queued thirteenth** (judge: QUEUE). A real agent passed broken code in 3 of 3 runs. Build Node first, then test 10 public projects; stop if fewer than 3 give a wrong green | 38 |
 | CareReach | Real specialist access | 7.7 | Parked: no public waiting times | 8 |
 | TowerProof | Events where stacked insurance leaves nobody paying | 7.7 | Parked: turning contracts into logic is most of the work | 13 |
 | DigStage | Digs deep next to buildings without damaging them | 7.7 | Parked: needs a ground engineer | 19 |
@@ -271,6 +272,7 @@
 | LooksInstalled | Packages listed as installed but with missing or changed files | 6.0 (judge) | Judge: check more, as one tool with FileClash; no real case found in 17 setups | 41, 32 |
 | HalfEmoji | Shortening a text cuts an emoji in half, and another program breaks later | 6.0 (judge) | Judge: check more. Real and frequent, but random tests with many emoji find it quickly | 33, 54 |
 | NeighbourID | A rounded ID number now points at somebody else's record | 6.0 (judge) | Judge: join with WrongId | 59 |
+| WrongPort | Tests in one copy of a project talk to a server started from another copy | 6.0 (judge) | Judge: check more. Fits as a second check inside WrongTwin | 38 |
 | TwinAccounts | One name that looks the same opens two accounts | 5.8 (judge) | Judge: check more. Serious, but the fixes are known | 54 |
 | SlowTwice | A slow tool passes the time limit, the agent asks again, and the work is done twice | 5.8 (judge) | Judge: check more. Seen in 1 of 3 runs with a short time limit | 37 |
 | ReturnLoop | Where each returned item should go | 5.6 | Parked: crowded | 18 |
@@ -340,6 +342,5 @@
 | TwoSorts | A database and a page sort the same names differently | not rated yet | Reproduced; waiting for the judge | 33 |
 | NeverExpires | A broken date never counts as expired | not rated yet | From Cursor, not tested | 33 |
 | PageSkip | A paged list skips items when something is deleted | not rated yet | Not tested | 33 |
-| WrongTwin | An AI agent works in its own copy of a project, but the tests quietly check the main copy, so broken code passes | not rated yet | Lead idea of round 38: reproduced with a real Claude Code agent; a rival covers Python only; waiting for the judge | 38 |
 | ShortExport | A CSV export breaks halfway, and the user gets a short file with no error | not rated yet | Lead idea of round 39: reproduced in 9 of 12 server setups; few public reports found; waiting for the judge | 39 |
 | CutStream | An app saves half of an AI answer as if it were complete | not rated yet | Second idea of round 39: real reports, but Claude Code and opencode are safe and a free test tool exists; waiting for the judge | 39 |
