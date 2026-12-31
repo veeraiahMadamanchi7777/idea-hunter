@@ -50,6 +50,7 @@
 | SharedFate | Backups that secretly share a duct, power feed or supplier | 8.0 (Cursor), Claude 6.8 | Parked: research since 2005, real records are private | 15 |
 | CrankReplan | Replans a power restart when generators fail | 8.0 (Cursor), Claude 6.5 | Parked: needs a grid specialist | 15 |
 | RestoreSelectivity | Protection settings work at every restart step | 8.0 (Cursor), Claude 6.0 | Parked: needs a grid specialist | 15 |
+| TrialClash | Finds a possible patient whom one clinical trial system allows and another forbids | 8.0 (Cursor), Claude 7.8 | **Queued fourth**: ChatGPT should challenge it first | 17 |
 | AirShed | Neighbourhood air pollution | 7.9 | Parked: EPA AirFuse overlaps | 8 |
 | RootCell | True causes of defects and the fewest trials to confirm | 7.9 | Parked: active research, causRCA data is open | 12 |
 | PensionLineage | Lost pensions traced through company mergers | 7.9 | Next candidate: public filings exist | 13 |
@@ -95,6 +96,9 @@
 | IslandHold | Splits a failing grid into parts that survive | 7.0 (Cursor), Claude 5.5 | Parked: needs a grid specialist | 15 |
 | EvictProof | Everything an intruder could still hold, and the smallest action set that removes it | 7.0 | Parked: needs a clear limit on what intruders can do | 16 |
 | CertCliff | Proves certificate renewal survives an issuer failure | 7.0 (Cursor), Claude 6.8 | Parked: not checked yet | 16 |
+| PlantSwitch | Proves a shared medicine factory can change its product order safely | 7.0 (Cursor), Claude 6.8 | Parked: not checked yet | 17 |
+| ReleaseReplay | Can a medicine batch with missing measurements still be released | 7.0 (Cursor), Claude 6.8 | Parked: not checked yet | 17 |
+| LabDrift | Finds the laboratory machine that quietly shifted | 7.0 (Cursor), Claude 6.0 | Parked: recent studies already do this | 17 |
 | InventoryReality | True shelf stock from conflicting signals | 6.9 | Parked: not checked yet | 9 |
 | CrewReset | Airline recovery | 6.9 | Parked | 10 |
 | RestitutionFlow | Court-ordered money reaches victims | 6.9 | Parked | 13 |
@@ -118,11 +122,14 @@
 | RideThrough | Keeps large data centres from all leaving the grid at once | 6.0 | Parked: no validated public models | 15 |
 | QuantumCutover | Quantum-safe encryption without broken connections | 6.0 | Parked: PQC Planner overlaps | 16 |
 | PatchWave | Best order for urgent security fixes | 6.0 (Cursor), Claude 5.5 | Parked: crowded | 16 |
+| ImpurityRoute | How a process change could let an impurity through | 6.0 (Cursor), Claude 5.5 | Parked: needs a chemist | 17 |
 | SheetScar | Finds silent damage in one spreadsheet | 5.5 | Dropped: free tools cover most of it | 3 |
 | TravelGap | Villages too far from emergency care | 5.5 | Dropped: exists | 6 |
+| CellSlot | Schedules one-patient cell therapies | 5.5 | Parked | 17 |
 | BillMatch | Compares a hospital bill with the insurer's statement | 5.0 | Dropped: exists | 4 |
 | DueCheck | One engine for promised versus received | 5.0 | Dropped: too broad | 5 |
 | QueueClear | Grid connection studies that survive withdrawals | 5.0 | Parked | 15 |
+| SignalSplit | Separates real side effects from reporting changes | 5.0 | Parked: established methods exist | 17 |
 | AlertLookup | Checks medicine batches against alerts | 4.5 | Dropped: exists | 6 |
 | Failure Ledger | Tracks failed tests until they pass again | 4.0 | Dropped: cut from 7.5 after challenge | 2 |
 | AppealPack | Organises a health insurance appeal | 4.0 | Dropped: exists, wrong deadlines are harmful | 4 |
