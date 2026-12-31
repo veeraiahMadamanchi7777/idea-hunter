@@ -195,6 +195,7 @@
 | StableRoute | Steers calculations away from unstable number formats | 7.2 | Parked | 22 |
 | TrustStepChain + BedChain | One free bed releases a chain of beds | 7.2 (Cursor 8) | Parked: hard to know who is ready to move | 26 |
 | AdOnce | Limits repeat adverts across rival platforms | 7.2 (Cursor 4) | Parked: products exist | 28 |
+| EmptyCheck | A security check says "0 problems" when it checked nothing | 7.2 (judge) | Judge: check more. Reproduced in npm and pnpm; a small separate test project catches 3 of the 4 false npm results. Needs a third scanner (an install) and two cases the simple method misses | 43 |
 | AgentControl | Control plane for company AI agents | 7.1 | Parked: crowded | 9 |
 | GridBalance | Batteries, vehicles and factories as one reserve | 7.1 | Parked: crowded | 10 |
 | FamilyAllocation | Competing tax claims for the same child | 7.1 | Parked: could harm families if wrong | 13 |
@@ -277,6 +278,7 @@
 | WrongPort | Tests in one copy of a project talk to a server started from another copy | 6.0 (judge) | Judge: check more. Fits as a second check inside WrongTwin | 38 |
 | TwinAccounts | One name that looks the same opens two accounts | 5.8 (judge) | Judge: check more. Serious, but the fixes are known | 54 |
 | SlowTwice | A slow tool passes the time limit, the agent asks again, and the work is done twice | 5.8 (judge) | Judge: check more. Seen in 1 of 3 runs with a short time limit | 37 |
+| StillCalling | A program still contacts the internet although its offline setting is on | 5.8 (judge) | Judge: check more. Confirmed for npm; needs the same fault in five well-known programs | 43 |
 | ReturnLoop | Where each returned item should go | 5.6 | Parked: crowded | 18 |
 | SheetScar | Finds silent damage in one spreadsheet | 5.5 | Dropped: free tools cover most of it | 3 |
 | TravelGap | Villages too far from emergency care | 5.5 | Dropped: exists | 6 |
@@ -347,5 +349,5 @@
 | TwoSorts | A database and a page sort the same names differently | not rated yet | Reproduced; waiting for the judge | 33 |
 | NeverExpires | A broken date never counts as expired | not rated yet | From Cursor, not tested | 33 |
 | PageSkip | A paged list skips items when something is deleted | not rated yet | Not tested | 33 |
-| EmptyCheck | A security check says "0 problems" when it checked nothing | not rated yet | Lead idea of round 43 (Y Combinator theme): reproduced with npm and pnpm; no rival found so far; waiting for the judge | 43 |
 | HiddenPages | An AI tool passes on only the first page of data and does not say that more exists | not rated yet | Lead idea of round 44 (Y Combinator theme): Claude Code answered 30 instead of 412 in 3 of 3 runs; no direct rival found so far; waiting for the judge | 44 |
+| ZeroRan | A test command says "passed" although not one test ran, and the AI agent believes it | not rated yet | Lead idea of round 45 (Y Combinator theme): Claude Code believed it in 3 of 3 runs, Cursor in 2 of 3; waiting for the judge | 45 |
