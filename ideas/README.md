@@ -1,0 +1,22 @@
+# Idea collection
+
+**9,031 ideas** collected on 2026-12-31. Nothing here is rated yet.
+
+| Source | Ideas | File |
+|---|---|---|
+| Y Combinator companies | 6,430 | [y-combinator-companies/](y-combinator-companies/) |
+| Hacker News | 576 | [hacker-news.md](hacker-news.md) |
+| Product Hunt and social media | 524 | [product-hunt-and-social.md](product-hunt-and-social.md) |
+| Research, prizes and big challenges | 410 | [research-and-challenges.md](research-and-challenges.md) |
+| GitHub projects | 297 | [github.md](github.md) |
+| Reddit and maker sites | 254 | [reddit-and-makers.md](reddit-and-makers.md) |
+| Investors and accelerators | 237 | [investors-and-accelerators.md](investors-and-accelerators.md) |
+| X and LinkedIn | 131 | [x-and-linkedin.md](x-and-linkedin.md) |
+| Y Combinator's own wish list | 107 | [y-combinator-wish-list.md](y-combinator-wish-list.md) |
+| Our own new ideas | 65 | [our-own-ideas.md](our-own-ideas.md) |
+
+- Most entries are real companies, products or projects that already exist. Use them for inspiration, not to copy.
+- Some repeat: 40 names appear in more than one list.
+- `y-combinator-new-startups.md` describes 895 of the Y Combinator companies in plain words. They are already counted above.
+- Ideas from our earlier brainstorming rounds are in [IDEAS.md](../IDEAS.md).
+- This is a large sample, not every idea on the internet. Some sites block automated reading.
