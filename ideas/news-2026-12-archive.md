@@ -1,6 +1,105 @@
 # Ideas from a month of English-language newspapers
 
-**205 product ideas** from 31 English-language newspapers and news sites, going back day by day from 4 to 30 December 2026.
+**328 product ideas** from 33 English-language newspapers and news sites, going back day by day through 1 to 30 December 2026. Ten patterns with a few extra ideas come first.
+
+How it was made: about 5,000 headlines, around 170 a day, came from the papers' own day archives, dated site maps and feeds. Big headlines were mostly skipped in favour of odd local stories, science, farming, shops and schools. Each story is filed under the date on its own page, which can be a day or more away from the day it was listed. Pages without a date use the paper's own listing day. For paid articles, only the text the page shows openly was read.
+
+These ideas are collected, not rated, and nobody has checked whether something like them already exists. The thinnest days are 10 and 28 December, with seven ideas each. The papers are not evenly spread: some countries have only one paper here, and many good papers do not let programs read them (see the end).
+
+## The twenty best, in very plain words
+
+- **Your Kitchen Band.** Your fridge, kettle and washing machine play a song together.
+- **Call the Box.** An old street phone rings. Pick it up, and a stranger tells you a story.
+- **Follow Her Hands.** A light shows an old master's hands on top of yours, so you can learn the craft.
+- **Tree's Second Winter.** Your old Christmas tree goes into a lake, and you watch fish move in.
+- **Pigeon Restaurant.** Pigeons get their own eating place, so the benches stay clean.
+- **Rubbish Radiator.** A dial at home shows how many rubbish bags are keeping you warm.
+- **Marry in Our Weird Place.** Once a year a town lets you marry somewhere strange, like a cave or a crane.
+- **Cafe of Second Tries.** People with memory loss serve you. If the order is wrong, everybody smiles.
+- **Swap Songs With Your Twin.** Find a stranger who loves the same music, and give each other one new song.
+- **Village Chooses You.** A village gives away an empty house to the person it likes best at dinner.
+- **Human Chess Yard.** Children stand on a giant chessboard and are the pieces.
+- **Un-Twinkle.** A room where you switch off the air and the stars stop twinkling.
+- **Text From a Giant Fish.** A huge fish swims past your village and you get a message.
+- **Where Has This Snow Been?** A sign tells you the snow was once a shower, a river and a cloud.
+- **Save-a-Life Karaoke.** Sing a pop song and learn to restart a heart at the same time.
+- **Sinking Dinner.** Eat on a boat that "sinks" a little with every course.
+- **Longest Wait Switch.** The person who waited longest turns on the town's lights.
+- **Museum Hairdresser.** Watch stuffed animals from the museum get a wash and a haircut.
+- **Sunk Pantry.** Keep your jam and cheese in a cage under the sea, then dive to get it.
+- **Water With a Song.** Fill your bottle, and the more bottles the town saves, the longer the tune.
+
+## Patterns across the month
+
+These only show up when you read many papers over many days. Each has the stories behind it and a few extra ideas.
+
+### 1. "Keep some cash and a paper map"
+
+Fear of computer attacks made very old things useful again. On 16 December [New Zealand told people to store cash, water and toilet paper](https://www.independent.co.uk/news/world/australasia/new-zealand-cyberattacks-essentials-nema-emergency-b3103528.html). On 17 December [Canada's leader said to keep some cash and a paper map](https://nationalpost.com/news/canada/carry-a-physical-map-and-a-modest-sum-of-cash-in-case-of-disruptions-carney-says/). By 23 December [a Singapore paper counted several countries giving the same advice](https://www.straitstimes.com/singapore/stockpile-food-keep-cash-authorities-abroad-urge-public-to-brace-for-ai-cyberattacks). By 24 December [some Canadians said their bank machine or branch had run out of cash](https://nationalpost.com/news/canada/are-canadian-banks-running-out-of-cash-criticism-levelled-at-ottawa-for-bank-branch-panic/).
+
+- **No-Screen Saturday Shop:** one Saturday a month a shop runs with a paper price list, a cash tin and a pencil, for fun and for practice.
+- **Street Cupboard:** ten homes share one emergency cupboard, and each family looks after one thing: water, candles, games or soup.
+- **Paper Phone Book Party:** neighbours meet once a year and write the ten numbers they would need if phones stopped.
+
+### 2. El Niño arrived on the plate
+
+Most people met the big weather change through food. [Rice in Asia stayed expensive](https://www.straitstimes.com/asia/se-asia/asia-rice-supply-crunch-fuels-inflation-as-el-nino-persists). [Bees died and honey ran short in Chile](https://www.straitstimes.com/world/el-nino-has-devastating-impact-on-chiles-bees-and-honey-producers). [Restaurants in Peru said sorry for their fries](https://www.seattletimes.com/nation-world/el-nino-has-come-for-the-french-fries-in-the-birthplace-of-the-potato/).
+
+- **Why Is This Dearer?:** a small card beside the price tells the weather story behind it, with a picture of the farm.
+- **Stand-In Supper:** when one food gets scarce, cooks compete to copy its taste with something plentiful.
+
+### 3. Squishy toys: one craze, four chapters
+
+This story changed during December. First came [safety worries about what is inside them](https://www.scmp.com/spark/learning-zone/study-tools/worksheets/article/3376697/spark-study-buddy-challenger-safety-concerns-surround-popular-squishy-toys) on 6 December. Then [long queues and fights in shops](https://www.independent.co.uk/life-style/squishy-fidget-toy-in-a-2026-craze-b3105667.html) on 19 December. Then [more than 25,000 risky squishies seized in Britain](https://www.irishnews.com/news/uk/counterfeit-squishies-haul-leads-to-christmas-fake-toy-warning-to-families-2FVO4N2HNJLO5LOQOXUVNIVC4M/) by 21 December. By 24 December the story was [small toy makers beating the giants](https://www.seattletimes.com/business/squishy-toys-are-the-latest-craze-leaving-toy-giants-behind-2/).
+
+- **Squish Kitchen:** children cook their own squishy toy from safe kitchen things, so nobody needs a fake.
+- **Craze Cemetery:** a museum wall of dead crazes, where you bring last year's toy and vote for what dies next.
+
+### 4. Phones left school, and then what?
+
+[Australia's ban was looked at again](https://www.independent.co.uk/tech/phone-ban-schools-uk-australia-social-media-b3095300.html) on 2 December. A [large American study found small gains in maths and reading](https://www.irishtimes.com/ireland/education/2026/12/15/large-study-suggests-phone-bans-in-schools-improve-academic-results/) on 15 December. [Washington State was urged to join 32 other states](https://www.seattletimes.com/opinion/editorials/wa-should-join-32-other-states-and-ban-smartphones-in-school/) the next day. [Sydney schools said bullying online had dropped](https://www.smh.com.au/national/nsw/from-zombie-land-to-bustling-playground-how-the-mobile-phone-ban-transformed-sydney-schools-20261222-p61kco.html) on 22 December.
+
+- **Phone Hotel:** phones "check in" at the school door, get a tiny bed and a key, and check out at three.
+- **Lunch Break Inventors:** each class invents one new yard game a month, and the best ones travel to other schools.
+
+### 5. Old machines come back, but only the ones you can hold
+
+[Irish parents fit landlines for children](https://www.irishtimes.com/life-style/people/2026/12/20/landline-phones-are-back-meet-the-parents-installing-them-for-their-kids-to-chat/). [iPods are loved again](https://www.spokesman.com/stories/2026/dec/13/the-ipod-turns-25-why-music-lovers-are-falling-for/). [CDs](https://www.irishtimes.com/world/us/2026/12/25/unlikely-cd-revival-driven-by-nostalgia-and-desire-to-physically-own-music/) and [DVDs](https://www.irishnews.com/news/uk/charity-shops-report-rising-dvd-and-cd-sales-as-nostalgia-drives-demand-MU3KQ2LTMROYFE6LJSFZAT5KI4/) are selling, and [typewriters have young fans in Bengaluru](https://www.deccanherald.com/specials/the-saturday-story-return-to-the-familiar-hum-chasing-the-quiet-magic-of-mechanical-typewriter-4267618). Yet [a Yorkshire town may lose its last payphone](https://www.yorkshirepost.co.uk/news/people/last-payphone-in-yorkshire-dales-town-could-be-removed-after-just-14-calls-were-made-in-a-year-9487773) and [a famous London record shop closed](https://www.standard.co.uk/news/london/people-s-sound-record-shop-closing-b1307301.html). People want the object at home, not always the place outside.
+
+- **Museum You Can Borrow:** take home a typewriter, a cassette player or a dial phone for one week.
+- **One-Job Gadget Fair:** a market only for machines that do a single thing well.
+
+### 6. Too many desks, too few children
+
+The same worry came from [Japan](https://www.japantimes.co.jp/news/2026/12/16/japan/school-figure-survey/), [New York](https://gothamist.com/news/hundreds-of-nyc-schools-to-see-budget-cuts-tied-to-enrollment-mamdani-administration-says), [Chicago](https://chicago.suntimes.com/other-views/2026/12/23/chicago-public-school-enrollment-city-population-brentano-elementary-seth-lavin) and Yorkshire, where [almost half the places in one town could be empty by 2030](https://www.yorkshirepost.co.uk/education/half-of-hebden-bridge-primary-school-places-could-be-empty-by-2030-9387114) and [one school is down to six pupils](https://www.yorkshirepost.co.uk/education/parents-fight-for-north-yorkshire-primary-school-with-only-six-pupils-on-roll-9520884). In Australia, [one girl was the only pupil in her final year](https://www.smh.com.au/national/nsw/quite-isolating-and-boring-what-it-s-like-being-the-only-year-12-student-at-your-school-20261209-p61a98.html).
+
+- **School Twin Day:** two tiny schools in different countries share one teacher on a big screen every Friday.
+- **Borrowed Class:** a crowded city class spends one week in a nearly empty village school.
+
+### 7. The purple penguin, and other toys that fly home
+
+On 8 December [a Singapore family asked for help finding a lost purple penguin](https://www.straitstimes.com/singapore/mama-jasmin-lau-puts-out-appeal-for-sons-missing-purple-penguin-toy-and-netizens-flock-to-help). On 25 December [it came home](https://www.straitstimes.com/singapore/christmas-reunion-jasmin-lau-celebrates-return-of-sons-purple-penguin-plushie), and the news was out the next day. In between, [an American pilot offered to fly a lost toy otter back](https://www.independent.co.uk/travel/news-and-advice/bismarck-airport-stuffed-otter-pinky-returned-b3104183.html).
+
+- **Toy Passport:** a small sewn-in booklet that lost toys carry, stamped by everyone who helps them home.
+
+### 8. Glasses that can film you
+
+[Sydney's state banned smart glasses in public schools](https://www.straitstimes.com/asia/australianz/australias-most-populous-state-bans-smart-glasses-in-public-schools) on 9 December. A [Hong Kong university looked into cheating with them](https://www.scmp.com/news/hong-kong/education/article/3378522/hong-kongs-cityu-investigates-reports-students-using-smart-glasses-exams) on 17 December. [An Indian student was caught filming an exam paper](https://www.hindustantimes.com/cities/chandigarh-news/too-smart-for-their-own-good-pu-student-found-using-meta-smart-glasses-to-record-question-paper-omr-101797970475745.html) by 23 December, and [a Dutch court was about to rule on sales](https://www.japantimes.co.jp/business/2026/12/24/tech/meta-glasses-dutch-ban-privacy/) the day after.
+
+- **Shutter Click Law Kit:** a clip-on that makes any pair of camera glasses click loudly and flash when it films.
+- **No-Filming Hat Stand:** cafes with a pretty shelf at the door where camera glasses wait, next to the umbrellas.
+
+### 9. Bottles became money, and then roads
+
+[Delhi](https://www.newindianexpress.com/cities/delhi/2026/Dec/10/delhi-cabinet-approves-deposit-refund-on-return-of-plastic-material) and [Hong Kong](https://www.scmp.com/news/hong-kong/health-environment/article/3376875/hongkongers-set-earn-cash-or-e-payments-under-drink-container-recycling-plan) both plan to pay people for empties, and [Singapore already has return machines](https://www.straitstimes.com/singapore/man-under-investigation-for-allegedly-inserting-power-bank-into-beverage-container-return-machine). Meanwhile [Hawaii put 195,000 bottles' worth of plastic in a road](https://www.hindustantimes.com/world-news/us-news/hawaii-paved-fort-weaver-road-with-recycled-plastic-equal-to-195-000-bottles-university-teams-are-testing-the-pavement-for-durability-and-pollution-101796019525895.html), and [Australia tried glass](https://www.hindustantimes.com/world-news/engineers-in-port-stephens-reused-the-equivalent-of-46-125-glass-bottles-on-a-700-metre-road-the-project-also-saved-16-1-tonnes-of-natural-sand-101798092768057.html).
+
+- **Bottle Choir:** a return machine where each bottle plays a note, so a full bag makes a tune.
+
+### 10. Neighbours keep the last place open
+
+[Irish villagers bought their pub](https://www.japantimes.co.jp/business/2026/12/27/irish-villagers-pubs/). [Another Irish pub rose again after a fire](https://www.irishtimes.com/ireland/2026/12/11/a-community-once-again-150-year-old-meath-pub-reduced-to-ashtray-after-nye-fire-is-restored/). [A Shetland village shop reopened](https://www.shetnews.co.uk/2026/12/29/new-chapter-vidlin-shop-doors/). [A small London museum raised the money to stay alive](https://www.standard.co.uk/news/london/walthamstow-pumphouse-museum-electricity-bill-fundraiser-b1307875.html). [A Yorkshire village moved to protect its only car park](https://www.yorkshirepost.co.uk/news/transport/yorkshire-villages-only-public-car-park-to-be-made-asset-of-community-value-9490634).
+
+- **Last One Standing Map:** a map of every place that is the last of its kind nearby, so you can visit before it needs saving.
 
 ## Wednesday 30 December
 
@@ -304,15 +403,190 @@
 | One-Skill Sunday | Everyone in a street learns the same tiny skill in ten minutes, like cutting an onion well. | A Sydney cook explained how to cut onions without tears. | [Sydney Morning Herald](https://www.smh.com.au/national/a-cookery-teacher-explains-how-to-perfectly-dice-an-onion-without-the-tears-20261211-p61iic.html) |
 | Robot Manners | People teach street robots politeness: wait, wave, let the pram go first. | Over 50 robots will soon work in one Singapore district. | [Straits Times](https://www.straitstimes.com/tech/over-50-robots-to-patrol-clean-and-guide-in-punggols-new-robot-precinct-from-early-2027) |
 | Corridor Garden Tour | Flats open their corridors for one evening, so neighbours can swap plants and stories. | A Singapore artist grew a garden in a shared corridor. | [Straits Times](https://www.straitstimes.com/life/home-design/small-spaces-big-green-dreams-how-an-hdb-dwellers-common-corridor-garden-took-root) |
+| Your Kitchen Band | Fridge, kettle and washing machine each get an instrument, so a normal morning becomes a song. | A Bengaluru website turns live bus traffic into classical music. | [Deccan Herald](https://www.deccanherald.com/india/karnataka/bengaluru/what-if-bengalurus-traffic-jams-were-a-raga-this-website-turns-buses-into-music-4249732) |
+
+## Thursday 10 December
+
+| Idea | What it does | The news behind it | Link |
+| --- | --- | --- | --- |
+| Bouquet Bus Stop | One garden on each street grows flowers just for a free jar at the bus stop. | A Los Angeles woman turned her lawn into free flowers. | [Los Angeles Times](https://www.latimes.com/lifestyle/story/2026-12-10/how-la-tv-writer-transformed-her-lawn-into-free-flower-farm-native-plants) |
+| Dance Taught by 80s | Dancers over 80 teach one simple dance to a school, and both perform it together. | An American line dance group has members aged 80 to 88. | [Spokesman-Review](https://www.spokesman.com/stories/2026/dec/10/step-into-fun-ageless-outlaws-line-dance-group-exe/) |
+| Bottle Lottery | Every returned bottle gives your coin back and one tiny chance to win the whole day's coins. | Delhi will pay people back for returned bottles and packets. | [New Indian Express](https://www.newindianexpress.com/cities/delhi/2026/Dec/10/delhi-cabinet-approves-deposit-refund-on-return-of-plastic-material) |
+| Quiet Sky Hour | A town picks one hour a day when no delivery drone may fly, and birds get the sky. | Some Idaho residents say delivery drones are like a nightmare. | [Seattle Times](https://www.seattletimes.com/seattle-news/politics/like-a-nightmare-residents-annoyed-by-amazons-idaho-drones/) |
+| Finish the Drawer | Old writers open their drawer, and readers vote which unfinished story they must complete. | A lost spy story by John le Carré was found. | [Independent](https://www.independent.co.uk/arts-entertainment/books/news/john-le-carre-new-george-smiley-book-b3100628.html) |
+| What Lives in the Well | A tiny camera on a string shows a village the strange animals living in its well water. | Bengaluru scientists found tiny eyeless creatures living deep underground. | [Deccan Herald](https://www.deccanherald.com/science/bengaluru-researchers-spot-tiny-underground-creatures-that-carry-clues-about-ancient-continents-4249540) |
+| Slow Door Sign | A doorbell that tells the courier "I am coming, 40 seconds" and counts down. | A disabled writer says couriers leave too soon. | [Independent](https://www.independent.co.uk/voices/deliveries-ofcom-porch-pirates-parcels-christmas-rush-b3099564.html) |
 
 ## Wednesday 9 December
 
 | Idea | What it does | The news behind it | Link |
 | --- | --- | --- | --- |
 | Three Lonely Shoes | A shop puts its oddest unsold things together in one funny shelf that changes weekly. | A Ghana writer asked why a make-up shop sold three pairs of shoes. | [MyJoyOnline](https://www.myjoyonline.com/the-make-up-shop-that-sells-three-shoes-when-diversification-becomes-a-poor-remedy-for-slow-sales/) |
+| Unwanted Fish Menu | Cooks compete to make the best dish from a fish that is taking over the river. | Sucker fish are 96% of the catch in a Dhaka river. | [Deccan Herald](https://www.deccanherald.com/world/asia/invasive-sucker-fish-dominate-bangladesh-river-authorities-plan-cash-incentives-for-cull-4247830) |
+| Ask My Rock | Farmers post the odd rocks from their fields, and a scientist answers one live each week. | A farmer's plough hit a rock with 15-million-year-old fossils. | [Hindustan Times](https://www.hindustantimes.com/world-news/a-farmer-hit-a-hard-rock-while-ploughing-in-new-south-wales-by-2022-researchers-had-found-15-million-year-old-fish-with-preserved-stomach-contents-101796719465044.html) |
+| Piano Without End | A town keeps one piano playing for a week, with a new neighbour every ten minutes. | A British Santa tried to play piano for 144 hours. | [Hindustan Times](https://www.hindustantimes.com/trending/64yearold-british-musician-dressed-as-santa-claus-aims-for-144-hour-piano-marathon-record-ive-had-12-hours-sleep-in-seven-days-101796782671774.html) |
+| Snack From the Tide | A tasting box where each bite grew at a different depth of the sea. | An Alaskan salmon and kelp mix won a food prize. | [Juneau Empire](https://www.juneauempire.com/2026/12/09/juneau-kelp-farm-takes-home-award-at-seafood-innovation-competition/) |
+| Temple Sweet Tap | Order a festival sweet from home, and it drops when you scan your ticket at the gate. | Indian pilgrims buy holy sweets from machines to skip queues. | [New Indian Express](https://www.newindianexpress.com/states/kerala/2026/Dec/09/sabarimala-pilgrims-turn-to-vending-machines-to-beat-long-queues-for-aravana) |
+| Human Chess Yard | The school yard is a chessboard, and children are the pieces who must agree on each move. | Zimbabwe is bringing chess into its schools. | [NewsDay (Zimbabwe)](https://newsday.co.zw/article/chess-set-for-classroom-takeover-as-zcf-education-ministry-seal-deal) |
+| Robot Family Reunion | Home inventors bring their strangest homemade robots to one village for a weekend. | A Chinese mechanic built 63 robots he calls his sons. | [South China Morning Post](https://www.scmp.com/news/people-culture/china-personalities/article/3377385/china-self-taught-mechanic-builds-63-robot-sons-can-paint-climb-walls-pull-rickshaws) |
+| Violin's Diary | A rented violin carries a small book in which every child who played it writes one line. | A Tacoma violin shop has served musicians for over 20 years. | [Spokesman-Review](https://www.spokesman.com/stories/2026/dec/09/tacoma-violin-shop-has-fueled-the-music-community-/) |
+| Class of One | Pupils who are alone in their year, in different countries, form one class online. | One girl was her outback school's only final-year student. | [Sydney Morning Herald](https://www.smh.com.au/national/nsw/quite-isolating-and-boring-what-it-s-like-being-the-only-year-12-student-at-your-school-20261209-p61a98.html) |
+| My Year, Badly Counted | A yearly summary of silly things: keys lost, socks missing, times you said "just five minutes". | An Irish writer is tired of apps summing up the year. | [Irish Times](https://www.irishtimes.com/abroad/2026/12/09/forget-spotify-wrapped-that-song-i-played-on-repeat-last-march-is-none-of-my-business/) |
+
+## Tuesday 8 December
+
+| Idea | What it does | The news behind it | Link |
+| --- | --- | --- | --- |
+| School for Everyone | A closed school reopens with one room per hobby, run by whoever has the key that week. | A Maine town is turning its closed school into a hub. | [Bangor Daily News](https://www.bangordailynews.com/2026/12/08/midcoast/midcoast-government/liberty-grant-telementary-school-community-hub/) |
+| Lost Here in 1973 | A map where people pin things they lost long ago, so finders know whom to call. | A ring lost in a 1973 snowball fight was found. | [Hindustan Times](https://www.hindustantimes.com/world-news/us-news/a-kansas-man-lost-his-high-school-ring-during-a-snowball-fight-with-his-future-wife-college-workers-recovered-it-53-years-later-101796648579999.html) |
+| Playground Fossil Hunt | Builders put real old rocks around playgrounds, with a small magnifier on a chain. | A girl of seven found a very old fossil at her playground. | [Hindustan Times](https://www.hindustantimes.com/world-news/a-7-year-old-girl-in-calgary-stopped-to-examine-a-rock-at-a-playground-and-found-a-445-million-year-old-sea-star-fossil-101796649885523.html) |
+| Bark Alphabet | Winter walks where you learn trees by touch, with your eyes closed. | A gardener praised trees with beautiful bark in winter. | [Independent](https://www.independent.co.uk/news/virginia-texas-asia-oceania-north-america-b3098882.html) |
+| Rescue From the Sofa | People at home watch wild cameras and press one button when an animal is stuck. | Nine bison were pulled out of a Polish swamp. | [Irish News](https://www.irishnews.com/news/world/herd-of-bison-rescued-from-treacherous-forest-swamp-in-poland-FGGR5TK6TRNT5CURUCMEER6MVI/) |
+| Quiet Score | Restaurants show how loud they are right now, in plain words: "library", "chat" or "shouting". | An Irish writer with ringing ears misses true silence. | [Irish Times](https://www.irishtimes.com/health/your-wellness/2026/12/08/i-didnt-appreciate-the-sound-of-silence-until-i-lost-it/) |
+| Learn to Swim, Find a Meadow | Free swimming lessons that end with a real sea survey you helped make. | Irish volunteers mapped underwater meadows, and some learned to swim first. | [Irish Times](https://www.irishtimes.com/environment/2026/12/08/snorkelling-citizen-scientists-discover-kerry-seagrass-meadows-the-size-of-76-gaa-pitches/) |
+| Eclipse Postcards | Schools along the eclipse path each draw the sun at their minute, making one long picture. | Ghana will hand out viewers before February's solar eclipse. | [MyJoyOnline](https://www.myjoyonline.com/ghana-launches-national-stem-day-ahead-of-february-2027-solar-eclipse/) |
+| Please Not Me Awards | A friendly prize for the worst signs, longest queues and silliest rules, won by nobody willingly. | Chinese finance firms are begging not to win an award. | [South China Morning Post](https://www.scmp.com/business/banking-finance/article/3377161/bizarre-drama-chinas-brokerage-oscars-firms-demand-not-win-awards) |
+| Throw a Coat Day | Fans throw a warm coat onto the pitch at half-time, and it is worn by evening. | Ice hockey fans threw 9,909 soft toys onto the ice. | [Spokesman-Review](https://www.spokesman.com/stories/2026/dec/08/spokane-chiefs-teddy-bear-toss-breaks-its-own-reco/) |
+| Stairs Race | Delivery robots, postmen and children race up the same steps for charity. | Amazon is testing delivery robots that can climb stairs. | [Seattle Times](https://www.seattletimes.com/business/amazon-is-bringing-back-delivery-robots-this-time-they-climb-stairs/) |
+| Grandpa's Watch Day | Bring a stopped watch, and learn to make it tick again in one afternoon. | Queues formed for old-style Indian HMT watches. | [Deccan Herald](https://www.deccanherald.com/opinion/beyond-nostalgia-how-hmt-can-turn-collector-frenzy-into-a-sustainable-watchmaking-revival-4245756) |
+| Evening Paper Club | A one-page evening paper sold only on trains, with one story, one puzzle and one joke. | A Bengaluru commuter loves his daily evening newspaper habit. | [Deccan Herald](https://www.deccanherald.com/opinion/the-after-work-paper-trail-lives-held-together-by-small-unscripted-ceremonies-4245755) |
+| Village Car Boot Museum | The only car park in a village becomes a tiny museum on Sundays, one car boot per family. | A Yorkshire village wants to protect its only free car park. | [Yorkshire Post](https://www.yorkshirepost.co.uk/news/transport/yorkshire-villages-only-public-car-park-to-be-made-asset-of-community-value-9490634) |
+| Berry Street | Neighbours plant one berry bush each, so birds find food on every fence all winter. | A gardener explained which berries help birds in winter. | [Irish News](https://www.irishnews.com/life/6-types-of-berries-to-help-birds-through-the-winter-EG3QP3MDSZI2NA32HUWN2Q25WQ/) |
+
+## Monday 7 December
+
+| Idea | What it does | The news behind it | Link |
+| --- | --- | --- | --- |
+| Drink the Sky | A bench that pulls water from the air and shows how many glasses today's sky gave. | An Indian company will show a machine making water from air. | [New Indian Express](https://www.newindianexpress.com/states/telangana/2026/Dec/07/harvesting-water-from-air-eesl-to-showcase-machine-at-telangana-summit) |
+| Office Rice | Each office grows one small rice field and eats its own harvest at the yearly party. | Bank workers in Kerala are growing their third rice crop. | [New Indian Express](https://www.newindianexpress.com/states/kerala/2026/Dec/07/bank-employees-sow-seeds-of-change-eye-a-hat-trick-of-paddy-harvests-in-kozhikode) |
+| Giant Shared Bite | A food too big for one person, sold only to groups of strangers. | Half-metre cups of milk tea are popular in China. | [South China Morning Post](https://www.scmp.com/news/people-culture/trending-china/article/3377064/move-over-60cm-egg-tarts-half-metre-milk-tea-cups-are-chinas-latest-viral-food-trend) |
+| Un-Twinkle | A museum room where you turn the air on and off and watch the stars stop twinkling. | A child asked a newspaper why stars twinkle. | [Spokesman-Review](https://www.spokesman.com/stories/2026/dec/07/ask-dr-universe-stars-glow-and-our-atmosphere-make/) |
+| Window by Everyone | A town draws its own coloured-glass window, one small piece from each child. | Notre Dame showed bright new windows after a long argument. | [Straits Times](https://www.straitstimes.com/world/europe/notre-dame-unveils-vivid-modern-stained-glass-windows-after-a-heritage-fight) |
+| Shop Toilet Star | Shops that let anyone use the toilet get a star on the map and a thank-you wall. | Seoul may put its hard-to-find toilets on Google Maps. | [Straits Times](https://www.straitstimes.com/asia/east-asia/seouls-hard-to-find-restrooms-could-soon-be-on-google-maps) |
+| Fish Moving Day | Children wave signs as a pond's fish are carried to their holiday home and back. | Central Park fish are moving while their pond is repaired. | [Gothamist](https://gothamist.com/news/the-fish-of-central-parks-harlem-meer-are-moving-down-the-block) |
+| Lights Off Lottery | One street a night goes dark for 20 minutes, and everyone brings chairs outside. | Singapore's bright lights hide almost all of its stars. | [Straits Times](https://www.straitstimes.com/singapore/the-sky-is-full-of-stars-but-why-cant-we-see-them-in-singapore) |
+| Marry in Our Weird Place | Towns offer one strange spot a year for a wedding: a lighthouse, a cave or a crane. | Stonehenge will hold weddings on four dates in 2027. | [Straits Times](https://www.straitstimes.com/world/europe/say-i-do-at-stonehenge-as-custodians-of-ancient-ruin-open-site-to-wedding-ceremonies) |
+| Mural Finds a Home | Market stalls bid with ideas, not money, to host a hidden artwork for a year. | Hull traders want a long-hidden Banksy in their market. | [Yorkshire Post](https://www.yorkshirepost.co.uk/news/politics/bring-back-banksy-market-traders-campaign-to-bring-famous-street-art-to-trinity-market-in-2027-9488814) |
+
+## Sunday 6 December
+
+| Idea | What it does | The news behind it | Link |
+| --- | --- | --- | --- |
+| Snake Day Care | Try living with a gecko or snake for one week before you ever buy one. | A Maine man cares for 85 unwanted snakes in his basement. | [Bangor Daily News](https://www.bangordailynews.com/2026/12/06/homestead/shawn-gott-serpent-sanctuary-glenburn-joam40zk0w/) |
+| Too Spicy for Squirrels | Bird food in three heat levels, because birds cannot taste chilli but squirrels can. | Gardeners were told to put chilli powder on bird food. | [Express](https://www.express.co.uk/life-style/garden/2272117/gardeners-scatter-chilli-powder-garden-december) |
+| Two-Week Scientist | A school class does one real job for a scientist far away and gets its name on the result. | American pupils worked as helpers for scientists in Antarctica. | [Hindustan Times](https://www.hindustantimes.com/trending/us/us-school-takes-class-8-students-on-two-week-trip-to-antarctica-to-work-as-citizen-scientists-101796532604852.html) |
+| Village Chooses You | Empty houses are given by neighbours, who pick the newcomer after a shared dinner. | A traveller bought an empty Japanese country house for $12,000. | [Hindustan Times](https://www.hindustantimes.com/trending/i-found-a-place-i-didn-t-want-to-leave-woman-buys-abandoned-house-in-rural-japan-for-12000-101796550628296.html) |
+| Sing My Language | Choirs learn one old song in a language nobody in the room speaks, taught by a grandparent. | An American choir's 500-year-old Telugu song got five million views. | [Independent](https://www.independent.co.uk/news/andhra-pradesh-telugu-youtube-swiss-hindu-b3097521.html) |
+| School of Bad Cooks | A cooking class only for people who burn things, where the worst dish wins a prize. | A self-confessed terrible cook went to an Irish cookery school. | [Irish Times](https://www.irishtimes.com/food/2026/12/06/a-clueless-cook-goes-to-cookery-school-what-could-possibly-go-wrong/) |
+| Pupils Hold the Purse | Each class gets a small budget to fix one thing in school, and must agree. | Indian students asked for fans and desks, and got them. | [New Indian Express](https://www.newindianexpress.com/thesundaystandard/2026/Dec/06/students-get-a-say-in-schools-makeover) |
+| Sign From My Village | A video map of local hand signs, each shown by the people who invented them. | Deaf Nigerians are using their own local sign languages. | [South China Morning Post](https://www.scmp.com/yp/learning-zone/study-tools/reading-comprehension/article/3376669/study-buddy-challenger-deaf-nigerians-embrace-indigenous-sign-languages) |
+| Goats for Hire | A herd walks from garden to garden eating weeds, and you follow it on a map. | A Hong Kong goatherd is losing land for his 60 goats. | [South China Morning Post](https://www.scmp.com/news/hong-kong/health-environment/article/3376939/kids-will-be-kids-can-hong-kongs-lonely-goatherd-avoid-trouble-and-survive) |
+| Text From a Giant Fish | A huge river fish wears a tag, and villages get a message when it swims past. | Cambodia released a record 102 kg fish into a river. | [Straits Times](https://www.straitstimes.com/asia/se-asia/cambodia-welcomes-2027-with-release-of-record-breaking-102kg-giant-barb-into-tonle-sap) |
+| Swap Songs With Your Twin | You and a stranger with the same taste each send one song the other has never heard. | Spotify users are searching for their "musical twin" abroad. | [Sydney Morning Herald](https://www.smh.com.au/culture/music/spotify-found-our-musical-twins-now-users-want-to-find-them-for-real-20261206-p61k59.html) |
+| Power Our Museum | Visitors pedal bikes to run the old machines, and a meter shows the bill going down. | A small London museum faced a £40,800 electricity bill. | [Evening Standard](https://www.standard.co.uk/news/london/walthamstow-pumphouse-museum-electricity-bill-fundraiser-b1307875.html) |
+| Pigeon Restaurant | One proper pigeon feeding spot, far from the benches, with its own opening hours. | Bradford may fine people who feed pigeons in the city centre. | [Yorkshire Post](https://www.yorkshirepost.co.uk/news/people/people-who-feed-pigeons-in-bradford-could-be-fined-up-to-ps2500-council-warns-9487776) |
+| Call the Box | A lonely payphone rings at set times, and whoever answers hears a story from a stranger. | A Yorkshire town's last payphone made 14 calls in a year. | [Yorkshire Post](https://www.yorkshirepost.co.uk/news/people/last-payphone-in-yorkshire-dales-town-could-be-removed-after-just-14-calls-were-made-in-a-year-9487773) |
+
+## Saturday 5 December
+
+| Idea | What it does | The news behind it | Link |
+| --- | --- | --- | --- |
+| Leftover Matchmaker | Food makers post today's scraps, and the nearest farm says which animal would love them. | Tofu leftovers now feed 750 sheep in Illinois. | [Chicago Sun-Times](https://chicago.suntimes.com/news/2026/12/05/tofu-byproduct-landfills-feeding-750-sheep-illinois-farm) |
+| Tick-Off Path | A garden path edged with fir branches, tested to see if fewer ticks cross it. | Oils in fir needles killed sleeping ticks in a study. | [Concord Monitor](https://www.concordmonitor.com/2026/12/05/balsam-fir-repels-ticks/) |
+| Peel to Plate | A sack of rice shows which streets' kitchen scraps fed the field it grew in. | An Indian town's wet waste now feeds the fields of 225 farmers. | [Deccan Herald](https://www.deccanherald.com/india/karnataka/chikkaballapur-city-s-waste-turns-into-farmers-gold-4243605) |
+| Rude Map of Us | Every district draws the funniest map of itself, before outsiders do it. | A joke map of London has split the internet. | [Evening Standard](https://www.standard.co.uk/news/london/london-map-kent-oyster-card-viral-internet-b1307800.html) |
+| Oldest Menu | A pub cooks one night a year from the oldest food remains ever found. | A 4,000-year-old food and drink house was found in Iraq. | [Express](https://www.express.co.uk/news/world/2271379/world-first-pub-discovered-archaeology-4000-years-old) |
+| Smell a Word | Cards that let you smell, touch or hear a word before you learn to say it. | Kolkata opened a museum where you can smell and touch language. | [Hindustan Times](https://www.hindustantimes.com/lifestyle/art-culture/tales-from-the-scripts-check-out-kolkata-s-museum-of-word-where-language-comes-alive-101796469503204.html) |
+| Pool Vote | Each week swimmers vote how one city pool should be: silent, warm, wavy or dark with music. | Copenhagen opened a water house with ten pools. | [Independent](https://www.independent.co.uk/news/copenhagen-denmark-japanese-b3097297.html) |
+| Beach Guard Shift | Neighbours take turns sitting by a turtle nest, and get a call when it hatches. | A sea turtle nested on a Los Angeles beach. | [Los Angeles Times](https://www.latimes.com/california/story/2026-12-04/sea-turtle-spotted-laying-eggs-on-torrance-beach-in-first-for-los-angeles-county) |
+| Half a Metre a Day | A shop label shows how many hours of a real person's day are in the cloth. | A Cambodian weaver makes half a metre of lotus cloth a day. | [Phnom Penh Post](https://phnompenhpost.com/lifestyle/arts-culture/lotus-weaving-pond-tours-bring-work-closer-to-home-for-siem-reap-women/) |
+| Sunk Pantry | A cage on the sea floor where people age jam, cheese and pickles, and dive to fetch them. | An Australian winery ages its wine at the bottom of the sea. | [Sydney Morning Herald](https://www.smh.com.au/traveller/inspiration/ancient-shipwreck-inspires-australia-s-most-unusual-winery-20261205-p61hoh.html) |
+| Beat the Robot Barista | A blind tasting where you guess which coffee was made by a person. | A robot made free coffee in Hanoi's post office. | [Vietnam News](https://vietnamnews.vn/Sci-Tech/1806041/robot-cafe-at-ha-noi-s-hoan-kiem-lake-pedestrian-area.html) |
+| Meet the Rug's Farm | A code on a rug or jumper opens the field and the herd it came from. | A Yorkshire farm sells rugs made from its own cattle. | [Yorkshire Post](https://www.yorkshirepost.co.uk/country-and-farming/the-yorkshire-farm-producing-hide-rugs-from-its-pedigree-cattle-9437757) |
+| One-Table Lookout | A single table travels to the best view in town, with a new cook every week. | A Japanese chef opened a grill on a sea cliff. | [Japan Times](https://www.japantimes.co.jp/life/2026/12/06/food-drink/destination-restaurants-hokkaido-robata-wine-k-charcoal-grill/) |
+| Night Train Hosts | A station waiting hall gets hammocks, lockers and a volunteer who wakes you for work. | A worker in Chennai sleeps at the station to save rent. | [Deccan Herald](https://www.deccanherald.com/opinion/a-rent-free-night-wisdom-in-a-railways-waiting-hall-4242600) |
+| Same Photo Every Summer | A holiday town keeps your family photo spot marked, and hangs all the years side by side. | Australian families love going back to the same beach. | [Sydney Morning Herald](https://www.smh.com.au/lifestyle/life-and-relationships/i-feel-free-why-emma-and-her-family-have-holidayed-in-the-same-place-for-generations-20261206-p61eyi.html) |
 
 ## Friday 4 December
 
 | Idea | What it does | The news behind it | Link |
 | --- | --- | --- | --- |
 | Run With an Astronaut | Run on your treadmill while the screen shows the countries passing below the space station. | An astronaut planned to run a marathon in space. | [Seattle Times](https://www.seattletimes.com/seattle-news/health/nasa-astronaut-gears-up-to-run-a-marathon-on-the-space-station/) |
+| Talk With Your Hands Dog Class | Any dog learns twelve hand signs, so old deaf dogs and quiet owners can still talk. | A deaf London rescue dog is learning sign language. | [Express](https://www.express.co.uk/life-style/life/2271722/deaf-battersea-dog-learns-hand-signals-so-she-can-find-her-forever-home) |
+| Sinking Dinner | A theatre meal on a boat that "sinks" a little with every course. | A London floating restaurant's kitchen began to sink during service. | [Irish News](https://www.irishnews.com/news/uk/abandon-chips-diners-evacuated-as-kitchen-at-floating-restaurant-sinks-KAIDL5YOTJLKDORM6EEK2DEOVU/) |
+| Too Much Milk Party | When farms have too much milk, schools hold a cheese-making day with the extra. | A cool summer gave Hokkaido farms more milk than expected. | [Japan Times](https://www.japantimes.co.jp/news/2026/12/04/japan/society/hokkaido-milk-surplus/) |
+| Egg Clock | A city sign shows how many eggs farms have today and where they are cheapest. | A Christmas egg sale in Accra sold out in two days. | [MyJoyOnline](https://www.myjoyonline.com/eggs-poultry-birds-sell-out-at-joy-fm-christmas-egg-sale/) |
+| Design My Border | Buyers draw the border, and an old weaver tells them if it can be woven. | Indian silk weavers are struggling as buyers want fancier borders. | [New Indian Express](https://www.newindianexpress.com/states/tamil-nadu/2026/Dec/04/changing-market-demand-leaves-salem-silk-weavers-struggling-to-adapt-2) |
+| Monster Files | A town's strangest old reports become a detective game played on its real streets. | America released its 1980s files on Bigfoot sightings. | [Seattle Times](https://www.seattletimes.com/nation-world/feds-probed-northwest-bigfoot-sightings-in-the-80s-heres-what-they-found/) |
+| Lake for a Week | An alert for places that exist only briefly: desert lakes, flower fields, ice caves. | Rare rain may bring a lost lake back to Death Valley. | [Spokesman-Review](https://www.spokesman.com/stories/2026/dec/04/death-valley-got-80-of-its-annual-rain-in-2-days-c/) |
+| Smoke Year Beer | Drinks labelled by the weather of their year, so you can taste a smoky or rainy summer. | Oregon scientists are testing hops touched by wildfire smoke. | [Spokesman-Review](https://www.spokesman.com/stories/2026/dec/04/oregon-state-researchers-find-signs-of-promise-for/) |
+| Silent Walk Partner | Walk with a stranger for one hour in silence, then talk for ten minutes. | A man walked 288 miles in silence so men would talk. | [Yorkshire Post](https://www.yorkshirepost.co.uk/news/people/i-walked-from-scotland-to-yorkshire-without-talking-or-listening-to-music-and-podcasts-9437057) |
+| Cafe of Second Tries | A cafe where staff have dementia and wrong orders are a happy part of the menu. | Some Japanese cafes give work to people with dementia. | [Japan Times](https://www.japantimes.co.jp/life/2026/12/05/lifestyle/dementia-cafe-japan-mistaken-orders-aging-society/) |
+| One Shelf Forward | Pass on your record collection one album at a time, each to a person you choose. | A famous music critic passed on his lifetime of records. | [Gothamist](https://gothamist.com/arts-entertainment/what-does-a-legendary-music-critic-do-with-a-lifetime-record-collection-pass-them-on) |
+| Gingerbread Earthquake | Teams build biscuit houses, and a shaking table decides which one stands longest. | An architect and a baker explained how to build gingerbread houses. | [Sydney Morning Herald](https://www.smh.com.au/goodfood/tips-and-advice/how-to-build-a-structurally-sound-gingerbread-house-according-to-a-pastry-chef-and-architect-20261205-p61j5a.html) |
+| Clothes Mountain | A school weighs its unwanted clothes and builds a playground cushion hill from them. | Bengaluru students collected 3.7 tonnes of old clothes. | [Deccan Herald](https://www.deccanherald.com/india/karnataka/bengaluru/bengaluru-students-surpass-collection-drive-target-for-used-clothes-4241046) |
+
+## Thursday 3 December
+
+| Idea | What it does | The news behind it | Link |
+| --- | --- | --- | --- |
+| Bike Drop Night | Volunteers fix old bikes all evening and leave them, unlocked, with a "take me" ribbon. | People across America are giving away free bikes. | [Bangor Daily News](https://www.bangordailynews.com/2026/12/03/nation/a-growing-ad-hoc-bike-movement-is-giving-out-bikes-and-reshaping-americas-bike-culture/) |
+| Donkey Retirement Card | Every working donkey gets a card with rest days, check-ups and a retirement date. | A South African station cares for hurt working donkeys. | [Daily Maverick](https://www.dailymaverick.co.za/article/2026-12-03-makhanda-care-station-gives-abused-and-injured-donkeys-a-second-chance/) |
+| Penguin Walk to School | Zoo penguins take their daily walk past a school gate, and children copy the walk. | Penguins paraded through Taipei Zoo to stay healthy. | [Daily Maverick](https://www.dailymaverick.co.za/article/2026-12-03-endangered-african-penguin-parade-enchants-onlookers-at-taipei-zoo/) |
+| Bus Station Santa | You have one hour, little money and one bus station to find three great gifts. | New York reporters bought family gifts in a bus terminal. | [Gothamist](https://gothamist.com/arts-entertainment/we-got-our-families-gifts-for-under-40-at-the-port-authority-bus-terminal) |
+| Walk Like a T. Rex | Painted footprints on a pavement show how far a dinosaur went in one step. | A teacher found four huge footprints, maybe from a T. rex. | [Hindustan Times](https://www.hindustantimes.com/world-news/us-news/a-high-school-teacher-found-four-huge-north-dakota-footprints-researchers-say-they-may-belong-to-an-adult-t-rex-101796200476644.html) |
+| Easy-Out Box | Packaging that is strong from outside and opens with one push from inside, like an egg. | Scientists worked out why eggshells break easily from inside. | [Independent](https://www.independent.co.uk/news/science/bird-eggshell-cracked-nest-b3096279.html) |
+| Rain Club | A walking club that meets only when it rains, with soup at the end. | A doctor listed good reasons to walk in the rain. | [Irish News](https://www.irishnews.com/life/health/5-surprising-reasons-going-out-in-the-rain-is-actually-good-for-you-Q3MHB6EYUVASJJVWKFTXSVAK4Y/) |
+| Slow Way There | A trip planner that shows what you would see, eat and hear on the long way. | An Irish climate expert took 13 trains to Turkey. | [Irish Times](https://www.irishtimes.com/environment/climate-crisis/2026/12/03/i-took-the-train-to-turkey-and-found-the-ticket-to-low-emission-travel/) |
+| Heads Up Lesson | Pupils secretly press a button when a lesson gets good, and the teacher learns from it. | A Chinese university dropped cameras that counted raised heads. | [South China Morning Post](https://www.scmp.com/spark/news/china/article/3376581/why-nanjing-university-stopped-its-plan-track-how-often-students-raise-their-heads) |
+| Bad Date Museum | People give one object from their worst date, with its short funny story. | A Seattle show turns terrible dates into comedy. | [Seattle Times](https://www.seattletimes.com/life/culture/at-about-last-night-share-seattle-dating-mishaps-and-laugh-about-it/) |
+| Biscuit Nobody Makes | A bakery brings back one forgotten local biscuit each month from old family recipes. | An American bakery has sold sweet treats for 103 years. | [Seattle Times](https://www.seattletimes.com/pacific-nw-magazine/edmonds-bakery-marks-a-sweet-century-with-chicken-bones-and-more/) |
+| Cook to Study | Students from abroad cook one home dish a week, and diners pay for their books. | International students in Spokane cooked to raise scholarship money. | [Spokesman-Review](https://www.spokesman.com/stories/2026/dec/03/international-students-cook-at-feast-world-kitchen/) |
+| Name Tree | See how your name would look, sound and mean in ten other countries. | Japan's top baby names this year are Saku and Himari. | [Japan Times](https://www.japantimes.co.jp/news/2026/12/03/japan/society/japan-popular-names-list/) |
+| Plate From a Field | Plates and lamps made from farm leftovers, stamped with the crop they came from. | A Karnataka woman makes home goods from farm waste. | [Deccan Herald](https://www.deccanherald.com/india/karnataka/a-handicraft-enterprise-in-karnataka-that-crafts-livelihoods-from-agricultural-waste-4239707) |
+
+## Wednesday 2 December
+
+| Idea | What it does | The news behind it | Link |
+| --- | --- | --- | --- |
+| Garden of Odd Statues | Each street may add one strange statue to a secret garden, voted in by children. | Salt Lake City protected a strange old sculpture garden. | [Deseret News](https://www.deseret.com/utah/2026/12/02/salt-lake-city-gilgal-sculpture-garden-now-protected-landmark/) |
+| Five Million Neighbours | A sign counts the wild creatures living under a quiet patch of grass. | About 5.5 million bees were living under a New York cemetery. | [Hindustan Times](https://www.hindustantimes.com/world-news/us-news/researchers-estimate-5-56-million-ground-nesting-bees-were-beneath-an-ithaca-cemetery-drawing-attention-to-cemeteries-as-pollinator-refuges-101796110800029.html) |
+| Tree's Second Winter | Old Christmas trees go to the lake, and a camera shows you which fish moved into yours. | Old Christmas trees brought life back to a Finnish lake. | [Hindustan Times](https://www.hindustantimes.com/world-news/volunteers-and-researchers-submerged-1-500-christmas-trees-in-finland-s-lake-saimaa-lakebed-animal-numbers-multiplied-and-species-diversity-increased-101796103604063.html) |
+| Cat in the Box Check | A box that meows if anything warm is inside when you tape it shut. | A cat was posted 600 miles inside a returned parcel. | [Independent](https://www.independent.co.uk/news/world/americas/cat-shipped-amazon-box-south-dakota-b3095420.html) |
+| Honest Reviews by Children | Bookshops use only reviews from children, and "boring after page nine" is allowed. | Britain's queen gave pupils books and asked for honest reviews. | [Irish News](https://www.irishnews.com/news/uk/queen-hands-out-books-to-pupils-and-asks-for-reviews-during-school-visit-MK2RTTHSDFL2BA47P7326AIHZQ/) |
+| Goat Job Interview | A town rents goats, gives them a contract and a farewell party when the grass is gone. | Two goats finished weeding a Tokyo station early. | [Japan Times](https://www.japantimes.co.jp/news/2026/12/02/japan/yotsuya-goats-mission-done/) |
+| Juice and a Rare Book | Small shops each keep one shelf on one odd subject, and a map leads you there. | An Indian juice shop owner also sells rare books. | [New Indian Express](https://www.newindianexpress.com/states/kerala/2026/Dec/02/kasaragod-juice-shop-owner-has-researchers-for-customers-of-rare-books-3) |
+| Goodbye, Old Sign | When a famous sign is switched off, each letter goes to someone who has a story about it. | Osaka's Running Man sign went dark until 2027. | [Phnom Penh Post](https://phnompenhpost.com/international/osakas-iconic-glico-running-man-sign-goes-dark-ahead-of-2027-return/) |
+| Bamboo Bridge Contest | Schools build bamboo bridges, then drive a toy train over them until one breaks. | Chinese engineers are testing bamboo for railway tracks. | [South China Morning Post](https://www.scmp.com/news/china/science/article/3376444/could-bamboo-based-railway-track-be-answer-chinas-quake-zones) |
+| Scary Music Class | Learn an instrument by playing film monsters: shark first, wizard later. | Orchestras now test players on film music like "Jaws". | [Seattle Times](https://www.seattletimes.com/explore/careers/to-get-an-orchestra-job-study-jaws-as-much-as-mahler/) |
+| Who Crossed Tonight? | Guess each evening which wild animal will use the bridge first, and watch it live. | The world's largest wildlife bridge opened near Los Angeles. | [Seattle Times](https://www.seattletimes.com/nation-world/nation/over-a-freeway-near-los-angeles-animals-can-roam-safely-thanks-to-worlds-largest-wildlife-crossing-2/) |
+| Train Comes to Tea | A famous old engine visits small stations, and each town bakes something for it. | The Flying Scotsman steam train will tour Britain in 2027. | [Yorkshire Post](https://www.yorkshirepost.co.uk/whats-on/things-to-do/flying-scotsman-popular-locomotive-to-return-to-the-national-railway-museum-this-christmas-ahead-of-2027-tour-9387936) |
+| Doctor Plays the Patient | New doctors swap roles on stage: they must be the worried patient for an hour. | Hong Kong medical students learn care through drama and music. | [South China Morning Post](https://www.scmp.com/presented/news/hong-kong/topics/medical-training-age-ai/article/3376407/fifteen-years-performing-arts-and-medicine-building-doctors-who-think-and-feel) |
+| One Stroke a Day | Draw one brush stroke each day, and after a month you can write one perfect sign. | Japanese calligraphy joined the United Nations' heritage list. | [Japan Times](https://www.japantimes.co.jp/news/2026/12/02/japan/japan-calligraphy-artists-reactions/) |
+
+## Tuesday 1 December
+
+| Idea | What it does | The news behind it | Link |
+| --- | --- | --- | --- |
+| Tip the Building | Neighbours thank each other for small jobs: who salted the steps, who fixed the light. | A New York site says nobody owes a virtual doorman a tip. | [Gothamist](https://gothamist.com/news/early-addition-well-you-dont-owe-a-year-end-tip-to-a-virtual-doorman-system) |
+| Road That Tells You | Paint a road's story on it: how many bottles, from which school, in which year. | Hawaii paved a road with plastic equal to 195,000 bottles. | [Hindustan Times](https://www.hindustantimes.com/world-news/us-news/hawaii-paved-fort-weaver-road-with-recycled-plastic-equal-to-195-000-bottles-university-teams-are-testing-the-pavement-for-durability-and-pollution-101796019525895.html) |
+| Save-a-Life Karaoke | Sing at the right speed while pressing a practice dummy, and the screen scores both. | Doctors say a Wham! Christmas song has the right beat for CPR. | [Independent](https://www.independent.co.uk/arts-entertainment/music/news/wham-last-christmas-cpr-bpm-b3094053.html) |
+| Mend a Tile | When public art is damaged, residents paint the new pieces and sign the back. | Belfast's Big Fish was repaired after an attack. | [Irish News](https://www.irishnews.com/news/northern-ireland/sadness-and-delight-after-restoration-of-lagan-landmark-the-big-fish-2TQ4CDPBLRAEBLV6UNIDVDRPJY/) |
+| Work Three Days, Ride Free | A village pays your train ticket if you come and help with one real job. | Japan may give travel tickets to people who help villages. | [Japan Times](https://www.japantimes.co.jp/news/2026/12/01/japan/air-train-tickets-furusato-nozei/) |
+| Money Torture Test | A museum machine lets you wash, crumple and stamp on play banknotes to see which survives. | Ghana's new small note mixes plastic and paper. | [MyJoyOnline](https://www.myjoyonline.com/bog-explains-why-new-gh%c2%a21-note-uses-a-plastic-and-paper-material/) |
+| Doodle Prescription | The dentist draws your story while you wait, and you take it home. | An Indian dentist turns people's memories into drawings. | [New Indian Express](https://www.newindianexpress.com/kerala/2026/Dec/01/a-dentist-with-a-flair-for-doodles-and-a-knack-for-turning-memories-into-art) |
+| Pick Your Own Rainbow | A field where each row is one colour, and you pick one flower from every row. | A Yorkshire farm won a world prize for its tulips. | [Yorkshire Post](https://www.yorkshirepost.co.uk/business/farmer-copleys-yorkshire-farm-wins-international-tulip-festival-award-ahead-of-new-attraction-opening-near-york-9386031) |
+| One Gift, Twelve People | A family buys one good present together, and it spends a month with each person. | British families are swapping big gift piles for simpler customs. | [Mirror](https://www.mirror.co.uk/lifestyle/people-swapping-one-christmas-tradition-37861001) |
+| Taste of Heritage | A dinner where every dish and every bowl is on the world heritage list. | Chinese cooking and Hungarian pottery joined a world heritage list. | [Hindustan Times](https://www.hindustantimes.com/lifestyle/art-culture/chinese-cuisine-hungary-s-pottery-making-tradition-others-added-to-unesco-s-ich-list-101796121241256.html) |
+
+## Papers used and papers that refused
+
+**Used for the daily ideas (33):** Bangor Daily News, Chicago Sun-Times, Chronicle Live, Concord Monitor, Daily Maverick, Deccan Herald, Deseret News, Evening Standard, Express, Gothamist, Hindustan Times, Honolulu Civil Beat, Independent, Irish News, Irish Times, Japan Times, Juneau Empire, Los Angeles Times, Mirror, MyJoyOnline, National Post, New Indian Express, NewsDay (Zimbabwe), Phnom Penh Post, Punch, Seattle Times, Shetland News, South China Morning Post, Spokesman-Review, Straits Times, Sydney Morning Herald, Vietnam News, Yorkshire Post.
+
+**Headlines read, but no daily idea came from them:** Las Vegas Sun, The National (UAE), The Post (New Zealand).
+
+**Their rules for robots say no, so they were left alone:** Guardian, Indian Express, Dawn, New Straits Times, Mainichi, Hong Kong Free Press, Rappler, New Zealand Herald, Canberra Times, Belfast Telegraph, Colorado Sun, Portland Press Herald, Anchorage Daily News, Honolulu Star-Advertiser, Metro, Daily Mail, York Press, Northern Echo, The Herald (Scotland), Eastern Daily Press, Oxford Mail.
+
+**Blocked the page or gave an error:** The Hindu, Manila Bulletin, The Tyee, Mississippi Today, Vanguard, Iceland Review.
+
+**No usable day-by-day list found, or it did not load:** CBC, Global News, Malay Mail, Philstar, Bangkok Post, IOL, GroundUp, Capital FM, Jamaica Gleaner, Jamaica Observer, Barbados Today, TheJournal.ie, ABC Australia, Christian Science Monitor, Korea Times, Korea Herald, Taipei Times, RNZ, BBC, Irish Examiner, Telangana Today, The Citizen (South Africa), Kathmandu Post, Texas Tribune, Express Tribune, Times of India.
