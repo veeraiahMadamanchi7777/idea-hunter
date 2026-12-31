@@ -315,3 +315,10 @@
 | PasteCut | A password box quietly cuts a long pasted password | not rated yet | Reproduced; waiting for the judge | 51 |
 | UpgradeHang | A site's new version waits forever because an old tab is open | not rated yet | Reproduced; waiting for the judge | 51 |
 | DeadPin | A misspelled version pin does nothing, and nobody is told | not rated yet | Reproduced in npm and pip with made-up packages; rivals not checked; waiting for the judge | 32 |
+| HalfEmoji | Shortening a text cuts an emoji in half, and another program breaks later | not rated yet | Lead idea of round 33: reproduced, many real reports, no tool found that locates the cut; waiting for the judge | 33 |
+| GhostColumn | An invisible mark hides the first column of a CSV file | not rated yet | Reproduced; waiting for the judge | 33 |
+| DayEarly | A date is shown one day early in America | not rated yet | Reproduced, old and well known; waiting for the judge | 33 |
+| MonthSlip | 31 January plus one month becomes 3 March | not rated yet | Reproduced, old and well known; waiting for the judge | 33 |
+| TwoSorts | A database and a page sort the same names differently | not rated yet | Reproduced; waiting for the judge | 33 |
+| NeverExpires | A broken date never counts as expired | not rated yet | From Cursor, not tested | 33 |
+| PageSkip | A paged list skips items when something is deleted | not rated yet | Not tested | 33 |
