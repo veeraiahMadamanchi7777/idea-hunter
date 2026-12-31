@@ -8,7 +8,7 @@
 | Cursor | Writes the code for a chosen prototype |
 | Claude (build session) | Writes the spec and tests first, reviews Cursor's code, runs the tests |
 
-## Each round (a new one starts about every 30 minutes)
+## Each round (a new one starts about every 30 minutes, until round 40)
 1. **Read** IDEAS.md so no rejected idea comes back.
 2. **Research** the web, open papers, X and LinkedIn. X and LinkedIn are read-only.
 3. **Aim at serious real-world problems** where people lose money, health, safety or rights, not small conveniences.
