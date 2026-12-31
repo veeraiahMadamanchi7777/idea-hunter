@@ -293,3 +293,17 @@
 | Fact-drift highlighter | Lists facts an AI rewrite changed | n/a | Dropped before judging: KeepFacts exists | 3 |
 | Quote and number checker | Checks a report against its sources | n/a | Dropped before judging: sourcetrace exists | 3 |
 | AI tool inventory | Lists what AI tools installed on a computer | n/a | Dropped before judging: exists | 3 |
+| WrongId | An AI agent sends a slightly wrong ID number to a tool, with no error | not rated yet | Lead idea of round 31: reproduced in two apps; waiting for the judge | 31 |
+| LockDrop | Reading its own SQLite file can switch off the lock, and a saved change disappears | not rated yet | Lead idea of round 50: reproduced; waiting for the judge | 50 |
+| HalfBuilt | A build stopped by force is later accepted as finished | not rated yet | Reproduced in make, not in ninja; simple fixes exist | 40 |
+| EditRace | A file saved while it is being compiled is never rebuilt | not rated yet | Reproduced in make, not in ninja; known since 2015 | 40 |
+| HalfInstall | A killed package install is later accepted as complete | not rated yet | Did not fail in 15 of 15 tries | 40 |
+| CascadeTrap | A database upgrade of one table deletes rows in others | not rated yet | Reproduced; `sqlite-doctor` already finds it | 50 |
+| BackupRace | A backup made during writing misses saved rows | not rated yet | Reproduced; official backup methods work | 50 |
+| VolumeLock | Tests whether a disk or share really honours database locks | not rated yet | Not tested | 50 |
+| CutManual | The end of a long tool description never reaches the agent | not rated yet | Reported by others, not tested | 31 |
+| TwoFaces | A tool answers in two forms that disagree, and the agent sees one | not rated yet | Partly seen | 31 |
+| LateServer | A slow MCP server is skipped and its tools are missing | not rated yet | Reported by others, not tested | 31 |
+| FullErrorPipe | An MCP server freezes because nobody reads its error output | not rated yet | From Cursor, not tested; close to PipeFill | 31 |
+| CrossedReplies | Two tool calls at once get each other's answers | not rated yet | From Cursor, not tested | 31 |
+| ForgottenSession | A lost MCP session quietly starts empty | not rated yet | From Cursor, not tested | 31 |
