@@ -8,9 +8,11 @@
 | CityMemory | What a city promised, paid and finished | 8.8 | Parked: Council Data Project overlaps | 8 |
 | TrialLedger | Registered versus published trial outcomes | 8.7 | Parked: RegCheck and others overlap | 8 |
 | DefectSignal | Vehicle defects before recalls | 8.6 | Dropped: many exist, weak signal | 8 |
+| PulseLedger | Proves where money went and catches fraud, odd timing and silent stops | 8.6 and 8.1 (Claude 8.0) | **Building** (SettlementProof + BusinessPulse) | 9 |
 | ShiftBrief | Two staff schedules in, a personal change message per employee out | 8.5 | **First version public**: https://github.com/veeraiahMadamanchi7777/shiftbrief | 3 |
 | GridReality | Which power projects will really be built | 8.5 | Parked: not checked yet | 8 |
 | Hydrograph | Street-level flood simulation | 8.4 | Parked: SFINCS is a strong base | 8 |
+| ChangeGuard | Predicts what a production change will break | 8.3 | Next candidate, with RecoveryGraph | 9 |
 | MethaneProof | Do repaired gas leaks stay fixed | 8.2 | Parked: not checked yet | 8 |
 | SortGuard | Detects that one spreadsheet column was sorted on its own | 8.0 | **First version public**: https://github.com/veeraiahMadamanchi7777/sortguard | 3 |
 | RationLog | Food ration promised versus food actually received | 8.0 | **Building** | 5 |
@@ -18,21 +20,32 @@
 | SpellingPile | Groups variant spellings in minority-language texts | 8.0 (Claude 6.0) | Parked: demand unproven, OpenRefine and others overlap | 7 |
 | ShortageRadar | Fragile medicine supply | 8.0 | Parked: several exist | 8 |
 | AirShed | Neighbourhood air pollution | 7.9 | Parked: EPA AirFuse overlaps | 8 |
+| RecoveryGraph | Consistent recovery across systems | 7.9 | Next candidate, with ChangeGuard | 9 |
+| MigrationProver | Legacy migration with checked behaviour | 7.8 | Parked: very large for a small team | 9 |
 | CareReach | Real specialist access | 7.7 | Parked: no public waiting times | 8 |
 | mcp-leakcheck | Checks whether AI apps leave server processes running after closing | 7.5 | **First version public**: https://github.com/veeraiahMadamanchi7777/mcp-leakcheck | 1 |
 | PayProof | Weeks of hours and pay stubs become an evidence pack for unpaid wages | 7.5 | Parked: needs a clearer difference | 4 |
 | TenderWatch | Flags risky patterns in public contracts | 7.5 | Parked: strong candidate if made simple | 6 |
 | FalseStart | How often planting on a date was followed by a dry spell | 7.5 | Parked: existing software calculates it | 7 |
 | ReproEngine | Reruns published science | 7.5 | Parked: not checked yet | 8 |
+| SharedRing | Fraud rings across institutions | 7.5 | Parked: needs banks to cooperate | 9 |
+| DayClose | Continuous agreement of money and stock records | 7.5 (Cursor) | Merged into PulseLedger | 9 |
+| ClaimCompiler | Payer policies as executable checks | 7.3 | Parked: not checked yet | 9 |
+| AgentControl | Control plane for company AI agents | 7.1 | Parked: crowded | 9 |
 | LastWeek | Finds last week's dates and links left in this week's newsletter | 7.0 | Parked: repeated links cause false alarms | 3 |
 | RenewalGuard | Keeps benefits paperwork, deadlines and proof of sending together | 7.0 | Parked: cut from 8.5, closer competitor found | 5 |
 | FridgeTale | Explains vaccine fridge temperature problems | 7.0 | Parked: ColdGuard overlaps | 6 |
 | FormVoice | Shows what a screen reader says for each PDF form field | 7.0 | Parked: outloud overlaps | 7 |
+| LimitCompose | One credit limit across a bank's systems | 7.0 (Cursor) | Parked: not checked yet | 9 |
+| InventoryReality | True shelf stock from conflicting signals | 6.9 | Parked: not checked yet | 9 |
+| ProcessTwin | Simulates operations from event logs | 6.6 | Parked: strong vendors | 9 |
 | SheetScar + SortGuard | Damage scan and wrong-row check in one tool | 6.5 | Parked: start with SortGuard alone | 3 |
 | Instruction Failure Miner | Finds instruction-file commands that keep failing | 6.5 | Parked: may be too rare | 2 |
 | CropClock | Crop insurance notice countdown and photo set for farmers | 6.5 | Parked: official app overlaps | 5 |
 | WellBoard | Village water test results and overdue tests | 6.5 | Parked: national systems overlap | 6 |
 | HotNights | Finds runs of nights that stayed too hot | 6.5 | Parked: already measured elsewhere | 7 |
+| AccessGraph | Who can really do what across systems | 6.3 | Parked: strong vendors | 9 |
+| CapacityExchange | Cloud capacity allocation | 6.1 | Parked: strong vendors | 9 |
 | LossList | Old home photos become a dated inventory for an insurance claim | 6.0 | Parked: too much for a day | 4 |
 | WaterLog | Records when water really arrives | 6.0 | Parked: similar tool exists | 5 |
 | SheetScar | Finds silent damage in one spreadsheet | 5.5 | Dropped: free tools cover most of it | 3 |

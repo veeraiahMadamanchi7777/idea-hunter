@@ -11,7 +11,7 @@
 ## Each round (a new one starts about every 30 minutes, until round 40)
 1. **Read** IDEAS.md so no rejected idea comes back.
 2. **Research** the web, open papers, X and LinkedIn. X and LinkedIn are read-only.
-3. **Aim at serious real-world problems** where people lose money, health, safety or rights. Think big: it should matter to very many people, have a hard technical core and use public data. No single-page checkers, forms or logs.
+3. **Aim at serious real-world problems** where people lose money, health, safety or rights. Think big: it should matter to very many people, have a hard technical core and use public data. Prefer enterprise-level platforms with a named buyer and a large documented cost. No single-page checkers, forms or logs.
 4. **Complete 5 to 10 ideas** before asking anyone: pitch, who has the problem weekly, closest tool, kill test.
 5. **Drop the weak ones** where a good free tool already exists.
 6. **One combined message**: send Claude's and Cursor's ideas to ChatGPT, ask for its own research and ideas, and get one ranking. No back-and-forth.
