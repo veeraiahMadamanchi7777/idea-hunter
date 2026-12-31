@@ -35,6 +35,6 @@
 - Most entries are real companies, products or projects that already exist. Use them for inspiration, not to copy.
 - Some repeat: 57 names appear in more than one list.
 - `y-combinator-new-startups.md` describes 895 of the Y Combinator companies in plain words. They are already counted above.
-- Want more? See [where to look next](where-to-look-next.md).
+- Want more? See [thirty new ways to find ideas](thirty-new-ways.md) and [where to look next](where-to-look-next.md).
 - Ideas from our earlier brainstorming rounds are in [IDEAS.md](../IDEAS.md).
 - This is a large sample, not every idea on the internet. Some sites block automated reading.
