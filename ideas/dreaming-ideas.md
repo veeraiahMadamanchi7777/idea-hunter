@@ -1,6 +1,15 @@
-# Dreams
+# Dreaming ideas
 
 35 things ChatGPT imagined on 2026-12-31 when asked to dream of what nobody has thought of. Not rated, and not checked for whether they already exist.
+
+## Start here: the favourites in plain words
+
+- **The Long Table:** families in two homes share one table on screen. Tilt your side and a marble rolls to theirs.
+- **Another Ten Minutes:** two people secretly choose whether to stay longer. They only find out if both said yes.
+- **The Younger Sky:** a night sky where stars vanish once their light is younger than you.
+- **The Geography of Hesitation:** handwriting becomes a landscape you can walk through.
+- **Breakfast's Word:** a bedtime story stops one word early, and the child finishes it at breakfast.
+- **The First Dictionary:** a child's invented word spreads until a stranger says it back.
 
 ## Strange, simple and human
 
