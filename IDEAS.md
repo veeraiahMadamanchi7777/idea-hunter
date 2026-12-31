@@ -6,6 +6,7 @@
 | AccessWorks | Which elevator repairs restore the most step-free journeys | 9.2 (Claude 8.0) | **Building** | 8 |
 | RecoveryGraph | Consistent recovery across systems | 9.2 (Cursor 6) | Carried into CompanyUndo | 9, 10 |
 | CompanyUndo | Removes one bad cause and its effects across a company, keeps the good work | 9.2 (Claude 8.2) | **Building** | 11 |
+| WrongedBefore | Finds and corrects past wrong decisions, even with missing records | 9.1 (Claude 7.9) | **Queued first**: waiting for a free build slot | 13 |
 | CareTruth | Nursing home staffing, inspections, fines and ownership joined | 9.0 | Next candidate | 8 |
 | IslandMode | Disconnected branches keep selling without overselling | 9.0 | Next candidate | 11 |
 | ReverseCompile | Data changes that carry their own compact undo | 9.0 | Parked: may join CompanyUndo | 11 |
@@ -16,9 +17,10 @@
 | BridgeChoir | Bridge damage from passing trucks and buried fibre | 8.8 | Parked: needs real sensor data | 11 |
 | TrialLedger | Registered versus published trial outcomes | 8.7 | Parked: RegCheck and others overlap | 8 |
 | ChangeGuard | Predicts what a production change will break | 8.7 | Next candidate: learn overload behaviour from real traces | 9, 10 |
-| ChangeWitness | Proves a factory control program edit is safe, or plays the exact sequence that jams or collides | 8.7 (Claude 7.7) | **Queued**: waiting for a free build slot | 12 |
+| ChangeWitness | Proves a factory control program edit is safe, or plays the exact sequence that jams or collides | 8.7 (Claude 7.7) | **Queued second**: waiting for a free build slot | 12 |
 | DefectSignal | Vehicle defects before recalls | 8.6 | Dropped: many exist, weak signal | 8 |
 | PulseLedger | Proves where money went and catches fraud, odd timing and silent stops | 8.6 and 8.1 (Claude 8.0) | **Building** (SettlementProof + BusinessPulse) | 9 |
+| DisasterDivide | Splits disaster costs between insurance, grants and loans | 8.6 | Parked: not checked yet | 13 |
 | ShiftBrief | Two staff schedules in, a personal change message per employee out | 8.5 | **First version public**: https://github.com/veeraiahMadamanchi7777/shiftbrief | 3 |
 | GridReality | Which power projects will really be built | 8.5 | Parked: not checked yet | 8 |
 | StateTwin | Stops at the first hidden difference between two versions | 8.5 | Parked: not checked yet | 11 |
@@ -26,10 +28,12 @@
 | Hydrograph | Street-level flood simulation | 8.4 | Parked: SFINCS is a strong base | 8 |
 | ScrapAlchemy | Good steel from uncertain scrap | 8.4 | Parked: not checked yet | 12 |
 | BatchProof | Proves planned network maintenance cannot cut off a region | 8.3 | Parked: not checked yet | 10 |
+| RecoverableCascade | Follows an insurer's failure through the chain | 8.3 | Parked: real contracts are private | 13 |
 | MethaneProof | Do repaired gas leaks stay fixed | 8.2 | Parked: not checked yet | 8 |
 | Vaccine | Spreads a tested, expiring protection to sibling services | 8.2 | Parked: a wrong rule could cause an outage | 11 |
 | WaveBrake | Clears a robot traffic jam by slowing one robot | 8.2 | Parked: MIT and Symbotic overlap | 11 |
 | BlockAuthority | Re-times trains after a disruption, with proof | 8.2 | Next candidate: open benchmark DISPLIB exists, strong solvers too | 12 |
+| TransitionalProof | People a new law leaves with no rule, or two | 8.1 | Parked: Catala and OpenFisca overlap | 13 |
 | SortGuard | Detects that one spreadsheet column was sorted on its own | 8.0 | **First version public**: https://github.com/veeraiahMadamanchi7777/sortguard | 3 |
 | RationLog | Food ration promised versus food actually received | 8.0 | **Building** | 5 |
 | CrashCorridor | Ranks road stretches by deaths and serious injuries | 8.0 | **Building** | 6 |
@@ -40,11 +44,13 @@
 | FitRescue | Fits imperfect building modules with the least rework | 8.0 | Parked: not checked yet | 12 |
 | AirShed | Neighbourhood air pollution | 7.9 | Parked: EPA AirFuse overlaps | 8 |
 | RootCell | True causes of defects and the fewest trials to confirm | 7.9 | Parked: active research, causRCA data is open | 12 |
+| PensionLineage | Lost pensions traced through company mergers | 7.9 | Next candidate: public filings exist | 13 |
 | MigrationProver | Legacy migration with checked behaviour | 7.8 | Parked: very large for a small team | 9 |
 | SealedLedger | Proves a rule about private books | 7.8 | Parked: hard to prove the input is complete | 11 |
 | ClaimsBridge | Healthcare claims keep moving when a clearinghouse fails | 7.8 | Parked: no public live data | 10 |
 | RiverSplit | Re-plans barge freight when rivers run low | 7.8 | Parked: not checked yet | 12 |
 | CareReach | Real specialist access | 7.7 | Parked: no public waiting times | 8 |
+| TowerProof | Events where stacked insurance leaves nobody paying | 7.7 | Parked: turning contracts into logic is most of the work | 13 |
 | HospitalFlow | Smallest change that prevents blocked admissions | 7.6 | Parked: crowded | 10 |
 | PortWeave | Re-plans a port when companies share limited facts | 7.6 | Parked: hard to get adopted | 12 |
 | mcp-leakcheck | Checks whether AI apps leave server processes running after closing | 7.5 | **First version public**: https://github.com/veeraiahMadamanchi7777/mcp-leakcheck | 1 |
@@ -55,12 +61,15 @@
 | SharedRing | Fraud rings across institutions | 7.5 | Parked: needs banks to cooperate | 9 |
 | DayClose | Continuous agreement of money and stock records | 7.5 (Cursor) | Merged into PulseLedger | 9 |
 | FleetMosaic | Scarce aircraft parts and repair slots | 7.5 | Parked: no public parts data | 12 |
+| PayerOrder | Which insurer should have paid first | 7.5 | Parked: not checked yet | 13 |
 | ClaimCompiler | Payer policies as executable checks | 7.3 | Parked: not checked yet | 9 |
 | SupplyShock | Hidden shared suppliers | 7.3 | Parked: crowded | 10 |
+| HoursProof | Every lawful way to split one storm into insured events | 7.3 | Parked: a simple method did as well in ChatGPT's test | 13 |
 | GhostMap | Recovers a system map from timing alone | 7.2 | Parked: several research systems exist | 11 |
 | PartSwap | Substitutes for a part that disappears | 7.2 | Parked: crowded | 12 |
 | AgentControl | Control plane for company AI agents | 7.1 | Parked: crowded | 9 |
 | GridBalance | Batteries, vehicles and factories as one reserve | 7.1 | Parked: crowded | 10 |
+| FamilyAllocation | Competing tax claims for the same child | 7.1 | Parked: could harm families if wrong | 13 |
 | LastWeek | Finds last week's dates and links left in this week's newsletter | 7.0 | Parked: repeated links cause false alarms | 3 |
 | RenewalGuard | Keeps benefits paperwork, deadlines and proof of sending together | 7.0 | Parked: cut from 8.5, closer competitor found | 5 |
 | FridgeTale | Explains vaccine fridge temperature problems | 7.0 | Parked: ColdGuard overlaps | 6 |
@@ -69,6 +78,7 @@
 | ColdStart | Safe, load-aware restart order for thousands of systems | 7.0 (Cursor) | Parked: not ranked by ChatGPT | 10 |
 | InventoryReality | True shelf stock from conflicting signals | 6.9 | Parked: not checked yet | 9 |
 | CrewReset | Airline recovery | 6.9 | Parked | 10 |
+| RestitutionFlow | Court-ordered money reaches victims | 6.9 | Parked | 13 |
 | HeatShift | Foundries sell power flexibility | 6.8 | Parked | 12 |
 | WardStock | Medicine sharing between hospitals | 6.7 | Parked | 10 |
 | ProcessTwin | Simulates operations from event logs | 6.6 | Parked: strong vendors | 9 |
@@ -77,6 +87,7 @@
 | CropClock | Crop insurance notice countdown and photo set for farmers | 6.5 | Parked: official app overlaps | 5 |
 | WellBoard | Village water test results and overdue tests | 6.5 | Parked: national systems overlap | 6 |
 | HotNights | Finds runs of nights that stayed too hot | 6.5 | Parked: already measured elsewhere | 7 |
+| HiddenAccum | One outage that hits thousands of insured companies | 6.5 | Parked: vendors exist, links are hard to verify | 13 |
 | AccessGraph | Who can really do what across systems | 6.3 | Parked: strong vendors | 9 |
 | FieldTwin | Storm repair crews | 6.3 | Parked: already exists | 10 |
 | BoxBarter | Competitors swap empty containers | 6.3 | Parked | 12 |
@@ -100,6 +111,7 @@
 | Prose-to-guard | Turns "never do X" into real blocks | 3.0 | Dropped: exists | 2 |
 | SoundOut | Marks words a beginning reader cannot decode yet | 3.0 | Dropped: exists | 7 |
 | HeatShift | Work and rest plan for hot days | 3.0 | Dropped: exists, unsafe from temperature and humidity alone | 7 |
+| ClaimSurge | Plans repairs after a disaster | 3.0 (Cursor) | Dropped: ordinary scheduling | 13 |
 | ChatVault | Offline search of chat exports | 2.5 | Dropped: exists | 3 |
 | RecallMatch | Checks an item list against recalls | 2.5 | Dropped: exists | 4 |
 | Skill lockfile | Pins agent skills and shows changes | 2.0 | Dropped: exists | 2 |
