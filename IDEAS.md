@@ -186,6 +186,7 @@
 | MeldAccess | Joins two companies' access rights safely | 7.3 (Cursor 4) | Parked: close to AccessGraph | 24 |
 | AnswerRace | Pays the first supplier that gives a good answer | 7.3 | Parked | 25 |
 | ThinTrial | Removes needless measurements from a trial | 7.3 | Parked: not checked yet | 27 |
+| HalfAnswer | A tool answers in two parts, and each AI agent silently throws a different part away | 7.3 (judge) | Judge: check more, one step from the queue. Real products were hit, but 0 of 6 public servers it could compare lost anything important | 37 |
 | GhostMap | Recovers a system map from timing alone | 7.2 | Parked: several research systems exist | 11 |
 | PartSwap | Substitutes for a part that disappears | 7.2 | Parked: crowded | 12 |
 | PortSwap | Swaps port appointments between truck fleets | 7.2 | Parked: not checked yet | 18 |
@@ -271,6 +272,7 @@
 | HalfEmoji | Shortening a text cuts an emoji in half, and another program breaks later | 6.0 (judge) | Judge: check more. Real and frequent, but random tests with many emoji find it quickly | 33, 54 |
 | NeighbourID | A rounded ID number now points at somebody else's record | 6.0 (judge) | Judge: join with WrongId | 59 |
 | TwinAccounts | One name that looks the same opens two accounts | 5.8 (judge) | Judge: check more. Serious, but the fixes are known | 54 |
+| SlowTwice | A slow tool passes the time limit, the agent asks again, and the work is done twice | 5.8 (judge) | Judge: check more. Seen in 1 of 3 runs with a short time limit | 37 |
 | ReturnLoop | Where each returned item should go | 5.6 | Parked: crowded | 18 |
 | SheetScar | Finds silent damage in one spreadsheet | 5.5 | Dropped: free tools cover most of it | 3 |
 | TravelGap | Villages too far from emergency care | 5.5 | Dropped: exists | 6 |
@@ -338,5 +340,4 @@
 | TwoSorts | A database and a page sort the same names differently | not rated yet | Reproduced; waiting for the judge | 33 |
 | NeverExpires | A broken date never counts as expired | not rated yet | From Cursor, not tested | 33 |
 | PageSkip | A paged list skips items when something is deleted | not rated yet | Not tested | 33 |
-| HalfAnswer | A tool answers in two parts, and each AI agent silently throws a different part away | not rated yet | Lead idea of round 37: reproduced, Claude Code and Cursor do the opposite; waiting for the judge | 37 |
 | WrongTwin | An AI agent works in its own copy of a project, but the tests quietly check the main copy, so broken code passes | not rated yet | Lead idea of round 38: reproduced with a real Claude Code agent; a rival covers Python only; waiting for the judge | 38 |
