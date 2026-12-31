@@ -1,6 +1,6 @@
 # Ideas from personal blogs and newsletters
 
-164 ideas that people shared for free on their own blogs, newsletters and public notes. Collected on 31 December 2026 and written in our own words. Nothing here has been rated, tested or built, and some of these may already exist.
+228 ideas that people shared for free on their own blogs, newsletters and public notes. Collected on 31 December 2026 and written in our own words. Nothing here has been rated, tested or built, and some of these may already exist.
 
 Several ideas can come from the same page, so links repeat.
 
@@ -202,3 +202,87 @@ Several ideas can come from the same page, so links repeat.
 | Mini-course maker | Builds short interactive lessons for a website | [Source](https://dev.to/geiger01/side-project-ideas-steal-these-build-something-cool-3b71) |
 | Funny sound keyboard | Makes your own set of sounds | [Source](https://dev.to/geiger01/side-project-ideas-steal-these-build-something-cool-3b71) |
 | Money helper before you are rich | Advice for people who may soon have a lot of money | [Source](https://aimode.substack.com/p/problems-ideas-i-am-excited-about) |
+
+## Small app ideas: out and about
+
+| Idea | What it does | Link |
+| --- | --- | --- |
+| Ice cream van tracker | Shows which ice cream vans are near you | [Source](https://daviddelahunty.com/app-ideas) |
+| Walk of the right length | Enter your address and a distance and get a walking loop | [Source](https://daviddelahunty.com/app-ideas) |
+| Walk that spells a word | Plans a route that writes a word on the map | [Source](https://daviddelahunty.com/app-ideas) |
+| Quiet navigation | Stays silent until you leave the area you know | [Source](https://daviddelahunty.com/app-ideas) |
+| Draw a route for a friend | They follow your drawn line as normal directions | [Source](https://daviddelahunty.com/app-ideas) |
+| Pick your weather | Choose the weather you want and see the nearest place that has it | [Source](https://daviddelahunty.com/app-ideas) |
+| Evening sun map | Shows where in the city still has sun after work | [Source](https://daviddelahunty.com/app-ideas) |
+| What smells so good? | Helps you find the source of a nice smell in a strange city | [Source](https://daviddelahunty.com/app-ideas) |
+| Tree and flower finder | Type a tree or flower and see which parks have it | [Source](https://daviddelahunty.com/app-ideas) |
+| Nearest bench or bin | Finds a place to sit or drop rubbish | [Source](https://daviddelahunty.com/app-ideas) |
+| Voices of this place | Tours made from local people's recorded memories | [Source](https://daviddelahunty.com/app-ideas) |
+| Lost cat alert | Shows lost cats near where you are now | [Source](https://daviddelahunty.com/app-ideas) |
+| Dinner with another couple | Couples find other couples nearby to eat with | [Source](https://daviddelahunty.com/app-ideas) |
+| How long is the queue? | Tells you the line at your favourite takeaway before you go | [Source](https://daviddelahunty.com/app-ideas) |
+| Treat map for Halloween | Marks the houses giving out good sweets | [Source](https://daviddelahunty.com/app-ideas) |
+| Message in a bottle | Throw a virtual bottle at the beach and it lands somewhere in the world | [Source](https://daviddelahunty.com/app-ideas) |
+| Find the bathroom in this building | Directions to toilets inside places you do not know | [Source](https://daviddelahunty.com/app-ideas) |
+| Scenic drive swap | People share the prettiest roads near them | [Source](https://daviddelahunty.com/app-ideas) |
+
+## Small app ideas: people and friends
+
+| Idea | What it does | Link |
+| --- | --- | --- |
+| Three strikes meeting app | Cancel on someone more than three times and you give to their charity | [Source](https://daviddelahunty.com/app-ideas) |
+| Kind words for a bad day | Friends write nice notes and you open one when you need it | [Source](https://daviddelahunty.com/app-ideas) |
+| Bucket list groups | Puts people with the same life wishes together | [Source](https://daviddelahunty.com/app-ideas) |
+| Who does the chores? | Tracks each person's share of the housework over time | [Source](https://daviddelahunty.com/app-ideas) |
+| Someone who just listens | One person talks and the others can only listen | [Source](https://daviddelahunty.com/app-ideas) |
+| Friends who hate the same films | Matches people by the books and films they did not enjoy | [Source](https://daviddelahunty.com/app-ideas) |
+| Same page friends | Matches readers who highlighted the same lines | [Source](https://daviddelahunty.com/app-ideas) |
+| You pick our dinner | Two hungry groups that cannot decide choose for each other | [Source](https://daviddelahunty.com/app-ideas) |
+| Hungry button | Tap it and see which friends are hungry too | [Source](https://daviddelahunty.com/app-ideas) |
+| Talk in pictures | People with no shared language chat using images | [Source](https://daviddelahunty.com/app-ideas) |
+| Airport company | Meet other people who are also waiting for a flight | [Source](https://daviddelahunty.com/app-ideas) |
+| Sober flat share | Helps people who do not drink find housemates | [Source](https://daviddelahunty.com/app-ideas) |
+| Ask an elder | Younger people send in problems and older people answer | [Source](https://daviddelahunty.com/app-ideas) |
+| Alone at the concert | Connects people who came to a show by themselves | [Source](https://daviddelahunty.com/app-ideas) |
+| Wheelchair fitness classes | Home workouts with a live community for wheelchair users | [Source](https://daviddelahunty.com/app-ideas) |
+| Party dress swap | Trade dresses instead of buying new ones | [Source](https://daviddelahunty.com/app-ideas) |
+| Unwanted present swap | Exchange Christmas gifts you will not use | [Source](https://daviddelahunty.com/app-ideas) |
+| Early riser weather | Someone who wakes before you says what it is really like outside | [Source](https://daviddelahunty.com/app-ideas) |
+
+## Small app ideas: scan and see
+
+| Idea | What it does | Link |
+| --- | --- | --- |
+| Bookshelf scanner | Point at a shelf and it marks the books you would like | [Source](https://daviddelahunty.com/app-ideas) |
+| Sugar cube scanner | Shows the sugar in a product as a stack of cubes | [Source](https://daviddelahunty.com/app-ideas) |
+| Flat-pack frustration score | Guesses the time and stress of building a piece of furniture | [Source](https://daviddelahunty.com/app-ideas) |
+| Who really owns this brand? | Scan a barcode to see the parent company | [Source](https://daviddelahunty.com/app-ideas) |
+| Ear piercing preview | See several piercings together on a photo of your ear | [Source](https://daviddelahunty.com/app-ideas) |
+| Paint match for artists | Upload a picture and learn which paint colours you need | [Source](https://daviddelahunty.com/app-ideas) |
+| Were you in the background? | Finds you by accident in strangers' photos | [Source](https://daviddelahunty.com/app-ideas) |
+| Peek inside the card | Scan a greeting card in a shop to see the inside | [Source](https://daviddelahunty.com/app-ideas) |
+| Where to drill | Marks the exact spot for a hole on your wall | [Source](https://daviddelahunty.com/app-ideas) |
+| See art on your wall | Arrange pictures through your phone before hanging them | [Source](https://daviddelahunty.com/app-ideas) |
+| What does that cloud look like? | Turns a cloud's shape into an object | [Source](https://daviddelahunty.com/app-ideas) |
+
+## Small app ideas: everyday help
+
+| Idea | What it does | Link |
+| --- | --- | --- |
+| To-do parrot | Repeats your spoken tasks every time you open the app | [Source](https://daviddelahunty.com/app-ideas) |
+| Which article is this film about? | Finds reading that matches the documentary you are watching | [Source](https://daviddelahunty.com/app-ideas) |
+| Cold map | Tap when you catch a cold so others can see it spreading | [Source](https://daviddelahunty.com/app-ideas) |
+| Is it cold for you? | Learns what you call cold and forecasts that | [Source](https://daviddelahunty.com/app-ideas) |
+| Scream map | Record a scream and hear others from around the world | [Source](https://daviddelahunty.com/app-ideas) |
+| Tiny wins log | Records small daily achievements and shares them | [Source](https://daviddelahunty.com/app-ideas) |
+| Skincare order | Lists the order to use the products you own | [Source](https://daviddelahunty.com/app-ideas) |
+| Shopping list by aisle | Sorts your groceries the way the shop is laid out | [Source](https://daviddelahunty.com/app-ideas) |
+| School trip bracelets | Reusable wristbands so teachers can find every child | [Source](https://daviddelahunty.com/app-ideas) |
+| Honest task timer | Learns how long jobs really take you | [Source](https://daviddelahunty.com/app-ideas) |
+| Delete it until Friday | Removes an app and puts it back on a date you choose | [Source](https://daviddelahunty.com/app-ideas) |
+| Bills first | Warns you if a purchase would leave a bill unpaid | [Source](https://daviddelahunty.com/app-ideas) |
+| Your blood helped someone | Tells donors when their blood was used | [Source](https://daviddelahunty.com/app-ideas) |
+| Sleepy audiobook | Pauses when it senses you have fallen asleep | [Source](https://daviddelahunty.com/app-ideas) |
+| Sing for chords | Sing a tune and get the chords to play | [Source](https://daviddelahunty.com/app-ideas) |
+| Free seat at the library | Shows how busy it is before you go | [Source](https://daviddelahunty.com/app-ideas) |
+| Quiet haircut option | Choose no small talk when you book a barber | [Source](https://daviddelahunty.com/app-ideas) |

@@ -1,13 +1,13 @@
 # Ideas from governments and universities
 
-195 ideas from NASA, the Massachusetts Institute of Technology (MIT) and the European Union. Collected on 31 December 2026 and written in our own words. Nothing here has been rated, tested or built.
+240 ideas from NASA, the Massachusetts Institute of Technology (MIT), Oxford University, the European Space Agency and the European Union, plus open science and disability aid projects. Collected on 31 December 2026 and written in our own words. Nothing here has been rated, tested or built.
 
 Good to know:
 
-- NASA and MIT inventions are usually patented. Using one may need a licence.
-- MIT pages show little more than a title, so those lines only say what the title suggests.
+- NASA, MIT and Oxford inventions are usually patented. Using one may need a licence.
+- MIT, Oxford and European Space Agency pages show little more than a title, so those lines stay close to the title.
 - European Union entries are problems it offers research money for, not finished products.
-- The last group is already on sale or in use. It is here for inspiration.
+- The groups on disability aids, volunteer science and space technology used on Earth already exist. They are here for inspiration.
 - Health ideas are not medical advice.
 
 ## Health and body
@@ -239,3 +239,68 @@ Good to know:
 | Wool smoke mask | Wool filters for firefighters | [Source](https://spinoff.nasa.gov/Spinoff2020/ps_4.html) |
 | Bag that is almost all air | Fashion and art made from the lightest insulation | [Source](https://spinoff.nasa.gov/Aerogel_Art_Attracts_Attention) |
 | Belt for stronger bones | Gentle vibration for early bone loss | [Source](https://spinoff.nasa.gov/Boosting_Bone_Health) |
+
+## Helping people live with a disability
+
+| Idea | What it does | Link |
+| --- | --- | --- |
+| Two-knob music player | Looks like an old radio so people with memory loss can use it | [Source](https://www.makersmakingchange.com/product/memory-loss-music-player/01tJR00000068z9YAA) |
+| Dog treats from a wheelchair | A lever drops a reward for an assistance dog | [Source](https://www.makersmakingchange.com/product/wheelchair-mounted-dog-treat-dispenser/01tJR00000068zJYAQ) |
+| Arm bike racing games | Your pedalling arms control the car in a video game | [Source](https://www.makersmakingchange.com/product/arm-cycle-gaming-interface/01tJR0000006900YAA) |
+| Hula hoop game controller | Move a hoop to play computer games and build coordination | [Source](https://www.makersmakingchange.com/product/hula-hoop-game-controller/01tJR0000006901YAA) |
+| Musical paint brushes | Painting makes sound and trains hand control | [Source](https://www.makersmakingchange.com/product/musical-paint-brushes/01tJR0000006902YAA) |
+| Mouth joystick | Move and puff to control a phone, computer or game console | [Source](https://www.makersmakingchange.com/product/lipsync/01tJR000000698fYAA) |
+| Face mask with a window | Lets people read your lips | [Source](https://www.makersmakingchange.com/product/clearly-mask/01tJR000000698xYAA) |
+| Road crossings you can feel | Printed maps teach blind people different junctions | [Source](https://www.makersmakingchange.com/product/tactile-maps/01tJR000000nEbJYAU) |
+| Pen you push like a mouse | Write or draw without a tight grip | [Source](https://www.makersmakingchange.com/product/drag-assistive-writing-and-drawing-device/01tJR0000037zufYAA) |
+| Push-button dice | A cup shakes the dice for you | [Source](https://www.makersmakingchange.com/product/rumble-plate-dice-roller/01tJR000000694JYAQ) |
+| Cup holder that stays level | Keeps a drink from spilling while you move | [Source](https://www.makersmakingchange.com/product/universal-travel-coffee-gimbal/01tJR000000690UYAQ) |
+| Card that shows where to sign | A wallet-size frame for writing in the right place | [Source](https://www.makersmakingchange.com/product/signature-guide/01tJR00000068zMYAQ) |
+| Playing card stand | Holds your cards and hides them from other players | [Source](https://www.makersmakingchange.com/product/multi-row-playing-cards-holder/01tJR000000690mYAA) |
+| One-hand book holder | A small ring keeps the pages open | [Source](https://www.makersmakingchange.com/product/one-handed-book-holder/01tJR00000092SPYAY) |
+| Talking braille calculator | Feel the keys and hear the answer | [Source](https://www.makersmakingchange.com/product/braille-calculator/01tJR0000006907YAA) |
+| Clap switch | A clap turns things on for people who cannot press buttons | [Source](https://www.makersmakingchange.com/product/wearable-clap-switch/01tJR000000694WYAQ) |
+| Hand raiser for class | A sign on your laptop asks for attention for you | [Source](https://www.makersmakingchange.com/product/handraiser/01tJR000000699FYAQ) |
+| Second handle for a knife | Cut with both hands and less strength | [Source](https://www.makersmakingchange.com/product/knife-guide-arthritis-aid/01tJR0000008XRpYAM) |
+| Toy that plays while you hold it | Music stops when you let go, to practise gripping | [Source](https://www.makersmakingchange.com/product/musical-grasping-training-aid/01tJR000007kNIXYA2) |
+| Pill popper | Pushes tablets out of the pack for weak hands | [Source](https://www.makersmakingchange.com/product/blister-pack-opener/01tJR0000009H85YAE) |
+
+## From Oxford University
+
+| Idea | What it does | Link |
+| --- | --- | --- |
+| Portable malaria reader | Uses light to spot and measure malaria quickly | [Source](https://innovation.ox.ac.uk/licence-details/rapid-quantitative-malaria-diagnosis-through-portable-optical-detection-and) |
+| Body age from proteins | Software estimates how old your body really is | [Source](https://innovation.ox.ac.uk/licence-details/protage-biomarker-panel-and-software-predict-your-proteomic-age) |
+| Hospital ward at home | Watches sicker patients from a distance | [Source](https://innovation.ox.ac.uk/licence-details/virtual-ward-platform-higher-acuity-patient-monitoring) |
+| Faster oxygen reading | Measures blood oxygen about ten times quicker | [Source](https://innovation.ox.ac.uk/licence-details/10x-faster-blood-oxygen-saturation-measurement) |
+| See-through antenna | An antenna you can look through | [Source](https://innovation.ox.ac.uk/licence-details/drop-demand-manufacture-optically-transparent-antenna) |
+| Pollution sensor | Detects harmful chemicals in the environment | [Source](https://innovation.ox.ac.uk/licence-details/halogen-bonding-sensors-environmental-pollutants) |
+| Power from movement | A cheap device that turns motion into electricity | [Source](https://innovation.ox.ac.uk/licence-details/low-cost-nanogenerator-capable-harvesting-energy-motion) |
+| Flexible power for data centres | Manages electricity use in buildings that run AI | [Source](https://innovation.ox.ac.uk/licence-details/gridflexdc-intelligent-power-system-optimisation-ai-data-centres) |
+| Museum plant and animal catalogue | One system to manage a natural history collection | [Source](https://innovation.ox.ac.uk/licence-details/intuitive-scalable-and-powerful-management-system-any-natural-history-collection) |
+
+## Science anyone can help with
+
+| Idea | What it does | Link |
+| --- | --- | --- |
+| Teach a computer bird songs | Volunteers check what the computer thinks it heard | [Source](https://www.zooniverse.org/projects) |
+| Frog finder | Help spot threatened frogs in Australian parks | [Source](https://www.zooniverse.org/projects) |
+| Count iguanas from the air | Look through photos of the Galapagos coast | [Source](https://www.zooniverse.org/projects) |
+| Fish spotting in New Zealand | Name the fish in underwater videos | [Source](https://www.zooniverse.org/projects) |
+| Maps after a disaster | Volunteers study images to help relief teams | [Source](https://www.zooniverse.org/projects) |
+| Clouds on Mars | Help find clouds in the Martian sky | [Source](https://www.zooniverse.org/projects) |
+| Squirrel evolution watch | Sort squirrel photos to see nature changing | [Source](https://www.zooniverse.org/projects) |
+| Write up old museum labels | Turn handwritten records into searchable text | [Source](https://www.zooniverse.org/projects) |
+| Colour in cells | Outline parts of cells for medical research | [Source](https://www.zooniverse.org/projects) |
+
+## European space ideas
+
+| Idea | What it does | Link |
+| --- | --- | --- |
+| Robot that builds with found rocks | Uses stones lying around instead of brought material | [Source](https://www.esa.int/articles/implemented-osip-ideas-2025) |
+| Plant food from urine | Makes fertiliser for growing food in space | [Source](https://www.esa.int/articles/implemented-osip-ideas-2025) |
+| Fix electronics with Moon soil | Repairs parts using what is already there | [Source](https://www.esa.int/articles/implemented-osip-ideas-2025) |
+| Rent a satellite | A marketplace for sharing satellites | [Source](https://www.esa.int/articles/implemented-osip-ideas-2025) |
+| Rain-on-snow flood watch | Tracks a mix of weather that causes sudden floods | [Source](https://www.esa.int/articles/implemented-osip-ideas-2025) |
+| Room that gets a crew talking | A smart living space that encourages people to connect | [Source](https://www.esa.int/articles/implemented-osip-ideas-2025) |
+| Radiation sensor you wear | Shows how much radiation a person is getting | [Source](https://www.esa.int/articles/implemented-osip-ideas-2025) |

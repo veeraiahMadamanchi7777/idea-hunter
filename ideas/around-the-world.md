@@ -1,6 +1,6 @@
 # Ideas from around the world
 
-146 ideas from start-ups, designers and makers, mostly outside the United States. Collected on 31 December 2026 from news and design sites and written in our own words. Korean, Russian and Portuguese pages were translated into plain English.
+187 ideas from start-ups, designers and makers, mostly outside the United States. Collected on 31 December 2026 from news and design sites and written in our own words. Korean, Japanese, Russian and Portuguese pages were translated into plain English.
 
 Most of these already exist as a product, company or project, so use them for inspiration, not to copy. Nothing here has been rated or tested. Many of the African stories are from 2023, so some companies may have changed or closed. Many lines are based on the headline and short summary, not the full article.
 
@@ -194,3 +194,59 @@ Most of these already exist as a product, company or project, so use them for in
 | Easier home dialysis | A low-cost machine that handles the fluid steps | [Source](https://tribune.net.ph/2026/09/18/up-diliman-grads-win-james-dyson-award) |
 | Crack sensor for buildings | Spots damage in concrete from a distance | [Source](https://tribune.net.ph/2026/09/18/up-diliman-grads-win-james-dyson-award) |
 | Elbow trainer robot | Portable help for people recovering from a stroke | [Source](https://tribune.net.ph/2026/09/18/up-diliman-grads-win-james-dyson-award) |
+
+## Japan (design awards)
+
+| Idea | What it does | Link |
+| --- | --- | --- |
+| Trumpet for small children | Light, washable and hard to break, with no keys to learn | [Source](https://www.g-mark.org/en/gallery/winners/33889) |
+| Cooler you wear on your neck | Cools or warms your skin on the way to work | [Source](https://www.g-mark.org/en/gallery/winners/35805) |
+| Cooling made from sound | Turns waste heat into sound waves that make cold | [Source](https://www.g-mark.org/en/gallery/winners/35523) |
+| Ride at walking speed | A slow self-driving platform for stations, airports and malls | [Source](https://www.g-mark.org/en/gallery/winners/39623) |
+| Power strip that fits big plugs | Plugs go in sideways or upright so none are blocked | [Source](https://www.g-mark.org/en/gallery/winners/37907) |
+| Two hundred mattresses an hour | A kit that makes beds on the spot after a disaster | [Source](https://www.g-mark.org/en/gallery/winners/38651) |
+| Support socks for children | Gently hold up unsteady feet | [Source](https://www.g-mark.org/en/gallery/winners/34540) |
+| Cat breathing monitor | Uses radar to check a cat without touching it | [Source](https://www.g-mark.org/en/gallery/winners/36920) |
+| Paw stamp sunscreen | Children stamp on the right amount themselves | [Source](https://www.g-mark.org/en/gallery/winners/38307) |
+| All-paper event badge | Badge and strap are thrown away together with no sorting | [Source](https://www.g-mark.org/en/gallery/winners/37510) |
+| Wheelchair that climbs stairs | Wheels and tracks handle steps, slopes and kerbs | [Source](https://www.g-mark.org/en/gallery/winners/34849) |
+| Clipboard with no metal | The springiness of the paper holds your pages | [Source](https://www.g-mark.org/en/gallery/winners/34249) |
+
+## Japan (crowdfunding, translated)
+
+| Idea | What it does | Link |
+| --- | --- | --- |
+| Sake that rescues cats | Buying a bottle helps cats in need | [Source](https://camp-fire.jp/projects/993029/view) |
+| Village beekeeping | Starts a honey business in an African village | [Source](https://camp-fire.jp/projects/992292/view) |
+| Green curtains for temporary homes | Climbing plants shade housing after an earthquake | [Source](https://camp-fire.jp/projects/985250/view) |
+| Pocket bike pump | A tiny electric pump that fills a tyre in about a minute | [Source](https://camp-fire.jp/projects/1005711/view) |
+| Stick-on paper-screen clock | Put it anywhere and change its face | [Source](https://camp-fire.jp/projects/997480/view) |
+| Phone that films your match | Follows the game so you can watch it back straight away | [Source](https://camp-fire.jp/projects/995791/view) |
+| Pocket meal warmer | Heats ready-meal pouches from a battery, with no fire or hot water | [Source](https://camp-fire.jp/projects/977693/view) |
+| Box opener with a pen | One small tool cuts tape, opens bags and writes | [Source](https://camp-fire.jp/projects/1003061/view) |
+| Two actions on one key | A keyboard where each key can do two jobs | [Source](https://camp-fire.jp/projects/949682/view) |
+| Pocket electric nail clipper | Fix a nail in seconds anywhere | [Source](https://camp-fire.jp/projects/999744/view) |
+| Submarine pet stroller | A pet cart shaped like a little submarine | [Source](https://camp-fire.jp/projects/999845/view) |
+| Watch on the back of your hand | A strap that moves your smartwatch to where you can see it | [Source](https://camp-fire.jp/projects/994901/view) |
+| Three-second cork opener | Pulls a wine cork with little effort | [Source](https://camp-fire.jp/projects/951866/view) |
+| Sling that becomes a tote | Opens into a bigger bag when you buy more | [Source](https://camp-fire.jp/projects/994486/view) |
+| Group talk for skiers | Lets friends chat while on the slopes | [Source](https://camp-fire.jp/projects/979079/view) |
+
+## Chile (start-up programme)
+
+| Idea | What it does | Link |
+| --- | --- | --- |
+| Beehive that reports back | Shows how well bees are pollinating a farm | [Source](https://startupchile.org/en/blog/big-12-get-to-know-the-new-batch/) |
+| Toilet paper from pineapple waste | Uses leftover plant fibre instead of trees | [Source](https://startupchile.org/en/blog/big-12-get-to-know-the-new-batch/) |
+| Things made from coffee grounds | Turns café waste into items that break down naturally | [Source](https://startupchile.org/en/blog/big-12-get-to-know-the-new-batch/) |
+| Exercise checks between physio visits | Helps patients do their movements correctly | [Source](https://startupchile.org/en/blog/big-12-get-to-know-the-new-batch/) |
+| Builder quotes in minutes | Prices a building job quickly | [Source](https://startupchile.org/en/blog/big-12-get-to-know-the-new-batch/) |
+| Soil helpers for new forests | Native microbes help planted trees survive | [Source](https://startupchile.org/en/blog/big-12-get-to-know-the-new-batch/) |
+| Lesson plans for trade teachers | Saves time for people teaching practical skills | [Source](https://startupchile.org/en/blog/big-12-get-to-know-the-new-batch/) |
+| Temperature sticker for medicine | Shows if a delivery got too warm | [Source](https://startupchile.org/en/blog/big-12-get-to-know-the-new-batch/) |
+| Reading check for schools | Helps teachers see how well children read and understand | [Source](https://startupchile.org/en/blog/big-12-get-to-know-the-new-batch/) |
+| Proof a crop did not harm a forest | Checks farmland using satellites | [Source](https://startupchile.org/en/blog/big-12-get-to-know-the-new-batch/) |
+| Breast check worn like a bra | Uses radar instead of radiation | [Source](https://startupchile.org/en/blog/big-12-get-to-know-the-new-batch/) |
+| Truck load scanner | Measures a load in 3D | [Source](https://startupchile.org/en/blog/big-12-get-to-know-the-new-batch/) |
+| Safety training in virtual reality | Practise dangerous jobs without the danger | [Source](https://startupchile.org/en/blog/big-12-get-to-know-the-new-batch/) |
+| Work training by chat | Staff learn through WhatsApp messages | [Source](https://startupchile.org/en/blog/big-12-get-to-know-the-new-batch/) |
