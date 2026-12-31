@@ -1,6 +1,6 @@
 # Idea collection
 
-**9,126 ideas** collected on 2026-12-31. Nothing here is rated yet.
+**10,645 ideas** collected on 2026-12-31. Nothing here is rated yet.
 
 | Source | Ideas | File |
 |---|---|---|
@@ -8,9 +8,15 @@
 | Hacker News | 576 | [hacker-news.md](hacker-news.md) |
 | Product Hunt and social media | 524 | [product-hunt-and-social.md](product-hunt-and-social.md) |
 | Research, prizes and big challenges | 410 | [research-and-challenges.md](research-and-challenges.md) |
+| Company blogs | 306 | [company-blogs.md](company-blogs.md) |
+| Other languages | 302 | [other-languages.md](other-languages.md) |
 | GitHub projects | 297 | [github.md](github.md) |
+| Feature requests | 256 | [feature-requests.md](feature-requests.md) |
 | Maker sites (no Reddit: it blocks automated reading) | 254 | [reddit-and-makers.md](reddit-and-makers.md) |
+| Governments and universities | 240 | [government-and-universities.md](government-and-universities.md) |
 | Investors and accelerators | 237 | [investors-and-accelerators.md](investors-and-accelerators.md) |
+| Blogs and newsletters | 228 | [blogs-and-newsletters.md](blogs-and-newsletters.md) |
+| Around the world | 187 | [around-the-world.md](around-the-world.md) |
 | X and LinkedIn | 131 | [x-and-linkedin.md](x-and-linkedin.md) |
 | Y Combinator's own wish list | 107 | [y-combinator-wish-list.md](y-combinator-wish-list.md) |
 | Requests nobody answered | 74 | [unanswered-requests.md](unanswered-requests.md) |
@@ -18,7 +24,7 @@
 | Safer products from recalls (our ideas) | 21 | [safer-products.md](safer-products.md) |
 
 - Most entries are real companies, products or projects that already exist. Use them for inspiration, not to copy.
-- Some repeat: 40 names appear in more than one list.
+- Some repeat: 41 names appear in more than one list.
 - `y-combinator-new-startups.md` describes 895 of the Y Combinator companies in plain words. They are already counted above.
 - Ideas from our earlier brainstorming rounds are in [IDEAS.md](../IDEAS.md).
 - This is a large sample, not every idea on the internet. Some sites block automated reading.
