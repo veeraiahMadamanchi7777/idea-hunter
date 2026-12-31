@@ -1,6 +1,6 @@
 # Idea collection
 
-**13,323 ideas** collected on 2026-12-31. Nothing here is rated yet.
+**13,358 ideas** collected on 2026-12-31. Nothing here is rated yet.
 
 | Source | Ideas | File |
 |---|---|---|
@@ -26,6 +26,7 @@
 | Y Combinator's own wish list | 107 | [y-combinator-wish-list.md](y-combinator-wish-list.md) |
 | Requests nobody answered | 74 | [unanswered-requests.md](unanswered-requests.md) |
 | Our own new ideas | 65 | [our-own-ideas.md](our-own-ideas.md) |
+| Dreams from ChatGPT | 35 | [dreams.md](dreams.md) |
 | Safer products from recalls (our ideas) | 21 | [safer-products.md](safer-products.md) |
 
 - Most entries are real companies, products or projects that already exist. Use them for inspiration, not to copy.
