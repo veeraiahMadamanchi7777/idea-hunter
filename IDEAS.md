@@ -348,3 +348,4 @@
 | NeverExpires | A broken date never counts as expired | not rated yet | From Cursor, not tested | 33 |
 | PageSkip | A paged list skips items when something is deleted | not rated yet | Not tested | 33 |
 | EmptyCheck | A security check says "0 problems" when it checked nothing | not rated yet | Lead idea of round 43 (Y Combinator theme): reproduced with npm and pnpm; no rival found so far; waiting for the judge | 43 |
+| HiddenPages | An AI tool passes on only the first page of data and does not say that more exists | not rated yet | Lead idea of round 44 (Y Combinator theme): Claude Code answered 30 instead of 412 in 3 of 3 runs; no direct rival found so far; waiting for the judge | 44 |
