@@ -227,6 +227,7 @@
 | CableMend | Repair order for broken undersea cables | 6.8 | Parked: a simple method was nearly perfect in ChatGPT's test | 19 |
 | DebtKnot | Cancels circular debts without showing invoices | 6.8 | Parked: recent papers and a working design exist | 20 |
 | LoadChain | Rival hauliers swap trips without revealing customers | 6.8 (Cursor 3) | Parked: crowded | 26 |
+| WrongId | An AI agent sends a slightly wrong ID number to a tool, with no error | 6.8 (judge) | Judge: check more. Confirmed, strongest demonstration so far. Next: read the tool lists of 30 popular MCP servers | 31 |
 | BatchProof | Proves planned network maintenance cannot cut off a region | 6.7 (was 8.3) | Parked: a simple method came within 0.1% of perfect in ChatGPT's test | 10, 15, 18 |
 | WardStock | Medicine sharing between hospitals | 6.7 | Parked | 10 |
 | ProcessTwin | Simulates operations from event logs | 6.6 | Parked: strong vendors | 9 |
@@ -248,6 +249,7 @@
 | FieldTwin | Storm repair crews | 6.3 | Parked: already exists | 10 |
 | BoxBarter | Competitors swap empty containers | 6.3 | Parked | 12 |
 | FreshRelay | Moves ageing food between shops | 6.2 | Parked: crowded | 18 |
+| LastWords | A page says it saves, but the last words typed are lost on closing | 6.2 (judge) | Judge: check more. Next: test five open-source editors with long text | 51 |
 | CapacityExchange | Cloud capacity allocation | 6.1 | Parked: strong vendors | 9 |
 | FeeOrbit | Plans a month of payment routes | 6.1 | Parked | 20 |
 | LossList | Old home photos become a dated inventory for an insurance claim | 6.0 | Parked: too much for a day | 4 |
@@ -257,6 +259,8 @@
 | PatchWave | Best order for urgent security fixes | 6.0 (Cursor), Claude 5.5 | Parked: crowded | 16 |
 | ImpurityRoute | How a process change could let an impurity through | 6.0 (Cursor), Claude 5.5 | Parked: needs a chemist | 17 |
 | SettleChain | Unblocks chains of late deliveries | 6.0 (Cursor) | Merged into DvpKnot | 20 |
+| FileClash | Two packages own the same file, and removing one breaks the other | 6.0 (judge) | Judge: check more. Rated in round 41 before the real-package test of round 32; waiting for that rating | 41, 32 |
+| LooksInstalled | Packages listed as installed but with missing or changed files | 6.0 (judge) | Judge: check more, as one tool with FileClash; no real case found in 17 setups | 41, 32 |
 | ReturnLoop | Where each returned item should go | 5.6 | Parked: crowded | 18 |
 | SheetScar | Finds silent damage in one spreadsheet | 5.5 | Dropped: free tools cover most of it | 3 |
 | TravelGap | Villages too far from emergency care | 5.5 | Dropped: exists | 6 |
@@ -270,9 +274,16 @@
 | EditRace | A file saved while it is being compiled is never rebuilt | 5.0 (judge) | Dropped: known since 2015, ninja avoids it | 40 |
 | CascadeTrap | A database upgrade of one table deletes rows in others | 5.0 (judge) | Dropped: `sqlite-doctor` already finds it | 50 |
 | BackupRace | A backup made during writing misses saved rows | 5.0 (judge) | Dropped: official backup methods work | 50 |
+| CutManual | The end of a long tool description never reaches the agent | 5.0 (judge) | Dropped: a length check is one line | 31 |
+| LateServer | A slow MCP server is skipped and its tools are missing | 5.0 (judge) | Dropped: the app maker should fix it | 31 |
+| BinClash | Two npm packages bring the same command, and the installer decides which one runs | 5.0 (judge) | Dropped: real but narrow | 41, 32 |
+| UpgradeHang | A site's new version waits forever because an old tab is open | 5.0 (judge) | Dropped: documented, handled by one event | 51 |
 | CancelGhost | You press stop, but the AI agent's command keeps running | 4.5 (judge, was 8.7) | Dropped: one narrow case left in one app, cleanup tools exist | 29, 30 |
 | AlertLookup | Checks medicine batches against alerts | 4.5 | Dropped: exists | 6 |
 | VolumeLock | Tests whether a disk or share really honours database locks | 4.5 (judge) | Dropped: hard to prove on one Mac | 50 |
+| TwoFaces | A tool answers in two forms that disagree, and the agent sees one | 4.5 (judge) | Dropped: only partly seen | 31 |
+| CommaTen | A number box turns 1,5 into 15 | 4.5 (judge) | Dropped: known weakness of number boxes | 51 |
+| PasteCut | A password box quietly cuts a long pasted password | 4.5 (judge) | Dropped: a simple rule finds it | 51 |
 | DrawbackMatch | Matches exports to imports to recover duty | 4.3 | Dropped: sold already | 18 |
 | Failure Ledger | Tracks failed tests until they pass again | 4.0 | Dropped: cut from 7.5 after challenge | 2 |
 | AppealPack | Organises a health insurance appeal | 4.0 | Dropped: exists, wrong deadlines are harmful | 4 |
@@ -284,6 +295,9 @@
 | BlindSpot | Break-in paths that leave no evidence | 4.0 | Dropped: could help an attacker | 16 |
 | PriceLoop | Pricing robots that spiral | 4.0 (Cursor) | Dropped: too close to coordinating prices | 18 |
 | AlertEdge | Sends phone warnings only to the right places | 4.0 (Cursor) | Dropped: phone networks control this | 21 |
+| FullErrorPipe | An MCP server freezes because nobody reads its error output | 4.0 (judge) | Dropped: known pipe problem | 31 |
+| CrossedReplies | Two tool calls at once get each other's answers | 4.0 (judge) | Dropped: no evidence | 31 |
+| ForgottenSession | A lost MCP session quietly starts empty | 4.0 (judge) | Dropped: not tested | 31 |
 | MedChange | Compares medicines before and after hospital | 3.0 | Dropped: exists, errors are dangerous | 4 |
 | Read Budget | Estimates review time for a pull request | 3.0 | Dropped: exists | 3 |
 | Prose-to-guard | Turns "never do X" into real blocks | 3.0 | Dropped: exists | 2 |
@@ -300,25 +314,15 @@
 | Fact-drift highlighter | Lists facts an AI rewrite changed | n/a | Dropped before judging: KeepFacts exists | 3 |
 | Quote and number checker | Checks a report against its sources | n/a | Dropped before judging: sourcetrace exists | 3 |
 | AI tool inventory | Lists what AI tools installed on a computer | n/a | Dropped before judging: exists | 3 |
-| WrongId | An AI agent sends a slightly wrong ID number to a tool, with no error | not rated yet | Lead idea of round 31: reproduced in two apps; waiting for the judge | 31 |
-| CutManual | The end of a long tool description never reaches the agent | not rated yet | Reported by others, not tested | 31 |
-| TwoFaces | A tool answers in two forms that disagree, and the agent sees one | not rated yet | Partly seen | 31 |
-| LateServer | A slow MCP server is skipped and its tools are missing | not rated yet | Reported by others, not tested | 31 |
-| FullErrorPipe | An MCP server freezes because nobody reads its error output | not rated yet | From Cursor, not tested; close to PipeFill | 31 |
-| CrossedReplies | Two tool calls at once get each other's answers | not rated yet | From Cursor, not tested | 31 |
-| ForgottenSession | A lost MCP session quietly starts empty | not rated yet | From Cursor, not tested | 31 |
-| FileClash | Two packages own the same file, and removing one breaks the other | not rated yet | Lead idea of round 32: found in 2 of 17 real setups; uv is a strong rival; waiting for the judge | 41, 32 |
-| LooksInstalled | Packages listed as installed but with missing or changed files | not rated yet | Reproduced with made-up packages; no real case found in 17 setups; waiting for the judge | 41, 32 |
-| BinClash | Two npm packages bring the same command, and the installer decides which one runs | not rated yet | Reproduced with made-up packages; waiting for the judge | 41, 32 |
-| LastWords | A page says it saves, but the last words typed are lost on closing | not rated yet | Lead idea of round 51: reproduced; waiting for the judge | 51 |
-| CommaTen | A number box turns 1,5 into 15 | not rated yet | Reproduced; waiting for the judge | 51 |
-| PasteCut | A password box quietly cuts a long pasted password | not rated yet | Reproduced; waiting for the judge | 51 |
-| UpgradeHang | A site's new version waits forever because an old tab is open | not rated yet | Reproduced; waiting for the judge | 51 |
 | DeadPin | A misspelled version pin does nothing, and nobody is told | not rated yet | Reproduced in npm and pip with made-up packages; rivals not checked; waiting for the judge | 32 |
-| HalfEmoji | Shortening a text cuts an emoji in half, and another program breaks later | not rated yet | Lead idea of round 33: reproduced, many real reports, no tool found that locates the cut; waiting for the judge | 33 |
+| HalfEmoji | Shortening a text cuts an emoji in half, and another program breaks later | not rated yet | Lead idea of rounds 33 and 54: reproduced, many real reports, no tool found that locates the cut; waiting for the judge | 33, 54 |
 | GhostColumn | An invisible mark hides the first column of a CSV file | not rated yet | Reproduced; waiting for the judge | 33 |
 | DayEarly | A date is shown one day early in America | not rated yet | Reproduced, old and well known; waiting for the judge | 33 |
 | MonthSlip | 31 January plus one month becomes 3 March | not rated yet | Reproduced, old and well known; waiting for the judge | 33 |
 | TwoSorts | A database and a page sort the same names differently | not rated yet | Reproduced; waiting for the judge | 33 |
 | NeverExpires | A broken date never counts as expired | not rated yet | From Cursor, not tested | 33 |
 | PageSkip | A paged list skips items when something is deleted | not rated yet | Not tested | 33 |
+| SameStamp | Browsers keep an old file because every file has the date 1980 | not rated yet | Lead idea of round 52: reproduced; waiting for the judge | 52 |
+| MovedBookings | Saved appointments show the wrong hour after a government changes its clock rules | not rated yet | Lead idea of round 53: reproduced; waiting for the judge | 53 |
+| ZoneSkew | Programs on one computer disagree about the time in Vancouver | not rated yet | Reproduced; waiting for the judge | 53 |
+| TwinAccounts | One name that looks the same opens two accounts | not rated yet | Reproduced; waiting for the judge | 54 |
