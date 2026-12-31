@@ -3,7 +3,7 @@
 | Idea | One line | Score | Status | Round |
 |---|---|---|---|---|
 | RecallZero | Every possible history of missing shipment records | 9.5 | Parked: only 3.5% better than a simple rule in ChatGPT's test | 11 |
-| AccessWorks | Which elevator repairs restore the most step-free journeys | 9.2 (Claude 8.0) | **Building** | 8 |
+| AccessWorks | Which elevator repairs restore the most step-free journeys | 9.2 (Claude 8.0) | **Built, not public yet**: strong New York result, but resting on a few elevators; not checked at real stations | 8 |
 | RecoveryGraph | Consistent recovery across systems | 9.2 (Cursor 6) | Carried into CompanyUndo | 9, 10 |
 | CompanyUndo | Removes one bad cause and its effects across a company, keeps the good work | 9.2 (Claude 8.2) | **Built, not public yet**: nothing wrongly called repaired, but 2 of 5 targets missed, simulated data only | 11 |
 | WrongedBefore | Finds and corrects past wrong decisions, even with missing records | 9.1 (Claude 7.9) | **Queued first**: waiting for a free build slot | 13 |
@@ -39,8 +39,8 @@
 | ForgetProof | Deletes one person's data across a whole company | 8.2 | Parked: vendors exist, model deletion cannot be proven yet | 14 |
 | TransitionalProof | People a new law leaves with no rule, or two | 8.1 | Parked: Catala and OpenFisca overlap | 13 |
 | SortGuard | Detects that one spreadsheet column was sorted on its own | 8.0 | **First version public**: https://github.com/veeraiahMadamanchi7777/sortguard | 3 |
-| RationLog | Food ration promised versus food actually received | 8.0 | **Building** | 5 |
-| CrashCorridor | Ranks road stretches by deaths and serious injuries | 8.0 | **Building** | 6 |
+| RationLog | Food ration promised versus food actually received | 8.0 | **Built, not public yet** | 5 |
+| CrashCorridor | Ranks road stretches by deaths and serious injuries | 8.0 | **Built, not public yet** | 6 |
 | SpellingPile | Groups variant spellings in minority-language texts | 8.0 (Claude 6.0) | Parked: demand unproven, OpenRefine and others overlap | 7 |
 | ShortageRadar | Fragile medicine supply | 8.0 | Parked: several exist | 8 |
 | TinyTremor | Tiny delays reveal the real bottleneck | 8.0 | Next candidate, with Precursor | 11 |
