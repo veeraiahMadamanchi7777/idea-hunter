@@ -4,9 +4,9 @@
 |---|---|---|---|---|
 | RecallZero | Every possible history of missing shipment records | 9.5 | Parked: only 3.5% better than a simple rule in ChatGPT's test | 11 |
 | DecayingProof + FallenStudy | Reopens a decision only when a doubtful study could really change it | 9.3 (Claude 7.1) | Parked: a simple formula did as well, close tool exists | 27 |
-| AccessWorks | Which elevator repairs restore the most step-free journeys | 9.2 (Claude 8.0) | **Built, not public yet**: strong New York result, but resting on a few elevators; not checked at real stations | 8 |
+| AccessWorks | Which elevator repairs restore the most step-free journeys | 9.2 (Claude 8.0) | **First version public**: https://github.com/veeraiahMadamanchi7777/accessworks: strong New York result, but resting on a few elevators; not checked at real stations | 8 |
 | RecoveryGraph | Consistent recovery across systems | 9.2 (Cursor 6) | Carried into CompanyUndo | 9, 10 |
-| CompanyUndo | Removes one bad cause and its effects across a company, keeps the good work | 9.2 (Claude 8.2) | **Built, not public yet**: nothing wrongly called repaired, but 2 of 5 targets missed, simulated data only | 11 |
+| CompanyUndo | Removes one bad cause and its effects across a company, keeps the good work | 9.2 (Claude 8.2) | **First version public**: https://github.com/veeraiahMadamanchi7777/company-undo: nothing wrongly called repaired, but 2 of 5 targets missed, simulated data only | 11 |
 | ClockLie | When clocks were wrong, which trades and decisions still stand | 9.2 (Claude 7.2) | Next candidate: small gain in ChatGPT's test, no clear cost found | 22 |
 | WrongedBefore | Finds and corrects past wrong decisions, even with missing records | 9.1 (Claude 7.9) | **Queued second**: waiting for a free build slot | 13 |
 | PromoProof | Proves no short run of orders and returns can break a shop's own price rules | 9.1 (Claude 7.6) | **Queued ninth** | 18 |
@@ -35,7 +35,7 @@
 | ChangeWitness | Proves a factory control program edit is safe, or plays the exact sequence that jams or collides | 8.7 (Claude 7.7) | **Queued sixth**: waiting for a free build slot | 12 |
 | OriginProof | Where a product legally comes from when supplier facts are missing | 8.7 (Claude 7.5) | Next candidate: after WrongedBefore tests the same method | 18 |
 | DefectSignal | Vehicle defects before recalls | 8.6 | Dropped: many exist, weak signal | 8 |
-| PulseLedger | Proves where money went and catches fraud, odd timing and silent stops | 8.6 and 8.1 (Claude 8.0) | **Built, not public yet**: caught 173 of 200 planted incidents against 83, but most alerts are false alarms and the matching goal was narrowly missed; made-up data only | 9 |
+| PulseLedger | Proves where money went and catches fraud, odd timing and silent stops | 8.6 and 8.1 (Claude 8.0) | **First version public**: https://github.com/veeraiahMadamanchi7777/pulseledger: caught 173 of 200 planted incidents against 83, but most alerts are false alarms and the matching goal was narrowly missed; made-up data only | 9 |
 | DisasterDivide | Splits disaster costs between insurance, grants and loans | 8.6 | Parked: not checked yet | 13 |
 | RecoveryWave (ColdStart) | Safe, load-aware restart of thousands of systems after an outage | 8.6 (Cursor 6, Claude 7.2) | Next candidate: must beat simple slow restarts | 10, 14, 15 |
 | SealLast | Cheapest way to open and re-check an aircraft after undocumented work | 8.6 | Next candidate: not checked yet | 19 |
@@ -84,8 +84,8 @@
 | WrongClose | Proves turning a valve or breaker is safe even when the network map is wrong | 8.1 (Claude 7.9) | **Queued fourth** | 21 |
 | DoubtBudget + CheckPlacement | Repeats only the calculations that matter most | 8.1 (Cursor 6 to 7) | Parked: needs a trusted failure model | 22 |
 | SortGuard | Detects that one spreadsheet column was sorted on its own | 8.0 | **First version public**: https://github.com/veeraiahMadamanchi7777/sortguard | 3 |
-| RationLog | Food ration promised versus food actually received | 8.0 | **Built, not public yet** | 5 |
-| CrashCorridor | Ranks road stretches by deaths and serious injuries | 8.0 | **Built, not public yet** | 6 |
+| RationLog | Food ration promised versus food actually received | 8.0 | **First version public**: https://github.com/veeraiahMadamanchi7777/rationlog | 5 |
+| CrashCorridor | Ranks road stretches by deaths and serious injuries | 8.0 | **First version public**: https://github.com/veeraiahMadamanchi7777/crashcorridor | 6 |
 | SpellingPile | Groups variant spellings in minority-language texts | 8.0 (Claude 6.0) | Parked: demand unproven, OpenRefine and others overlap | 7 |
 | ShortageRadar | Fragile medicine supply | 8.0 | Parked: several exist | 8 |
 | TinyTremor | Tiny delays reveal the real bottleneck | 8.0 | Next candidate, with Precursor | 11 |
