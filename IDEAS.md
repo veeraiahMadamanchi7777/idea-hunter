@@ -185,6 +185,7 @@
 | MeldAccess | Joins two companies' access rights safely | 7.3 (Cursor 4) | Parked: close to AccessGraph | 24 |
 | AnswerRace | Pays the first supplier that gives a good answer | 7.3 | Parked | 25 |
 | ThinTrial | Removes needless measurements from a trial | 7.3 | Parked: not checked yet | 27 |
+| MissedRow | A program asking "what is new?" permanently misses some records | 7.3 (judge) | Judge: check more, one step from the queue. Next: test three open-source sync programs with normal settings; queue if one loses a record | 55 |
 | GhostMap | Recovers a system map from timing alone | 7.2 | Parked: several research systems exist | 11 |
 | PartSwap | Substitutes for a part that disappears | 7.2 | Parked: crowded | 12 |
 | PortSwap | Swaps port appointments between truck fleets | 7.2 | Parked: not checked yet | 18 |
@@ -234,6 +235,8 @@
 | ProcessTwin | Simulates operations from event logs | 6.6 | Parked: strong vendors | 9 |
 | PartitionDispatch | Call centres share areas when their network splits | 6.6 (Cursor 7) | Parked: a full guarantee is impossible | 21 |
 | ReturnExchange | Matches returned goods to waiting orders | 6.6 | Parked: close to ReturnLoop | 25 |
+| SilentHooks | Commit checks silently do not run when an AI agent works in its own copy of a project | 6.6 (judge) | Judge: check more. Next: find cases where the check exists in the right folder and still does not run | 34 |
+| DoubleOrder | You press "order" once and the browser quietly sends it twice | 6.6 (judge) | Judge: check more. Next: test real nginx and one cloud load balancer | 56 |
 | SheetScar + SortGuard | Damage scan and wrong-row check in one tool | 6.5 | Parked: start with SortGuard alone | 3 |
 | Instruction Failure Miner | Finds instruction-file commands that keep failing | 6.5 | Parked: may be too rare | 2 |
 | CropClock | Crop insurance notice countdown and photo set for farmers | 6.5 | Parked: official app overlaps | 5 |
@@ -264,12 +267,16 @@
 | FileClash | Two packages own the same file, and removing one breaks the other | 6.0 (judge) | Judge: check more. Only one real package pair found; needs five that do damage. uv is working on it | 41, 32 |
 | LooksInstalled | Packages listed as installed but with missing or changed files | 6.0 (judge) | Judge: check more, as one tool with FileClash; no real case found in 17 setups | 41, 32 |
 | HalfEmoji | Shortening a text cuts an emoji in half, and another program breaks later | 6.0 (judge) | Judge: check more. Real and frequent, but random tests with many emoji find it quickly | 33, 54 |
+| NeighbourID | A rounded ID number now points at somebody else's record | 6.0 (judge) | Judge: join with WrongId | 59 |
 | TwinAccounts | One name that looks the same opens two accounts | 5.8 (judge) | Judge: check more. Serious, but the fixes are known | 54 |
 | ReturnLoop | Where each returned item should go | 5.6 | Parked: crowded | 18 |
 | SheetScar | Finds silent damage in one spreadsheet | 5.5 | Dropped: free tools cover most of it | 3 |
 | TravelGap | Villages too far from emergency care | 5.5 | Dropped: exists | 6 |
 | CellSlot | Schedules one-patient cell therapies | 5.5 | Parked | 17 |
 | ZoneSkew | Programs on one computer disagree about the time in Vancouver | 5.5 (judge) | Judge: drop. clockwitness covers much of it, and updating fixes it | 53 |
+| GhostPayment | The program asking for a payment is gone, but the database still makes it | 5.5 (judge) | Judge: drop alone. One Postgres setting fixes it | 57 |
+| DidItHappen | One tester for: I stopped, or the line dropped, but did it still happen? | 5.5 (judge) | Judge: check more. Joins three small ideas; not tested as one | 59 |
+| WrongTenant | A shared database connection still acts as the last customer | 5.5 (judge) | Judge: check more. Not tested yet | 57 |
 | FreshCheck | Proves a test run used your latest edit, not an old saved copy | 5.0 (judge) | Judge: drop unless other tools fail too; one setting fixes Python | 30 |
 | BillMatch | Compares a hospital bill with the insurer's statement | 5.0 | Dropped: exists | 4 |
 | DueCheck | One engine for promised versus received | 5.0 | Dropped: too broad | 5 |
@@ -284,6 +291,8 @@
 | BinClash | Two npm packages bring the same command, and the installer decides which one runs | 5.0 (judge) | Dropped: real but narrow | 41, 32 |
 | UpgradeHang | A site's new version waits forever because an old tab is open | 5.0 (judge) | Dropped: documented, handled by one event | 51 |
 | DeadPin | A misspelled version pin does nothing, and nobody is told | 5.0 (judge) | Judge: drop for npm. cve-lite already has a rule for it | 32 |
+| StashCross | One agent takes another agent's put-away work, because worktrees share it | 5.0 (judge) | Judge: drop alone; make it a test case of RaceTree | 34 |
+| TableTwist | A table saved by one program loses rows when another opens it, with no error | 5.0 (judge) | Judge: drop. One PHP setting fixes the serious part | 58 |
 | CancelGhost | You press stop, but the AI agent's command keeps running | 4.5 (judge, was 8.7) | Dropped: one narrow case left in one app, cleanup tools exist | 29, 30 |
 | AlertLookup | Checks medicine batches against alerts | 4.5 | Dropped: exists | 6 |
 | VolumeLock | Tests whether a disk or share really honours database locks | 4.5 (judge) | Dropped: hard to prove on one Mac | 50 |
@@ -326,12 +335,5 @@
 | TwoSorts | A database and a page sort the same names differently | not rated yet | Reproduced; waiting for the judge | 33 |
 | NeverExpires | A broken date never counts as expired | not rated yet | From Cursor, not tested | 33 |
 | PageSkip | A paged list skips items when something is deleted | not rated yet | Not tested | 33 |
-| SilentHooks | Commit checks silently do not run when an AI agent works in its own copy of a project | not rated yet | Lead idea of round 34: reproduced with git and Cursor, Claude Code was fine; waiting for the judge | 34 |
-| StashCross | One agent takes another agent's put-away work, because worktrees share it | not rated yet | Reproduced once; overlaps RaceTree; waiting for the judge | 34 |
-| MissedRow | A program asking "what is new?" permanently misses some records | not rated yet | Lead idea of round 55: reproduced; waiting for the judge | 55 |
-| DoubleOrder | You press "order" once and the browser quietly sends it twice | not rated yet | Lead idea of round 56: reproduced; waiting for the judge | 56 |
-| GhostPayment | The program asking for a payment is gone, but the database still makes it | not rated yet | Lead idea of round 57: reproduced; waiting for the judge | 57 |
-| TableTwist | A table saved by one program loses rows when another opens it, with no error | not rated yet | Lead idea of round 58: reproduced, all serious losses involve PHP; waiting for the judge | 58 |
-| NeighbourID | A rounded ID number now points at somebody else's record | not rated yet | Lead idea of round 59: reproduced with made-up IDs; close to WrongId; waiting for the judge | 59 |
 | MovingScript | Editing a script while it runs makes it repeat steps or run stray words, and still report success | not rated yet | Lead idea of round 35: reproduced with a real Cursor edit; waiting for the judge | 35 |
 | OneSecondLimit | A time limit is ignored because the command left a helper running | not rated yet | Reproduced in Python, Ruby and the shell; rivals not checked; waiting for the judge | 35 |
