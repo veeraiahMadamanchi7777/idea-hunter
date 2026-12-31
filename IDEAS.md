@@ -201,6 +201,7 @@
 | SameWork | Shares repeated data jobs | 7.1 | Parked: Microsoft and others already do it | 14 |
 | SkyWitness | Which reported positions are false when navigation is disturbed | 7.1 | Parked: public maps and detectors exist | 19 |
 | FairDoor | Shares very scarce supply fairly | 7.1 (Cursor 4) | Parked: hard without knowing who is who | 25 |
+| HalfOrder | An AI's instruction arrives half finished, gets repaired, and is carried out anyway | 7.1 (judge) | Judge: check more, up from 5.5. Real and widespread, but the free prefix-safe-json is close. Needs a trial gate in front of LangChain, LlamaIndex and Agno (needs an install) | 39, 42 |
 | LastWeek | Finds last week's dates and links left in this week's newsletter | 7.0 | Parked: repeated links cause false alarms | 3 |
 | RenewalGuard | Keeps benefits paperwork, deadlines and proof of sending together | 7.0 | Parked: cut from 8.5, closer competitor found | 5 |
 | FridgeTale | Explains vaccine fridge temperature problems | 7.0 | Parked: ColdGuard overlaps | 6 |
@@ -285,7 +286,7 @@
 | DidItHappen | One tester for: I stopped, or the line dropped, but did it still happen? | 5.5 (judge) | Judge: check more. Joins three small ideas; not tested as one | 59 |
 | WrongTenant | A shared database connection still acts as the last customer | 5.5 (judge) | Judge: check more. Not tested yet | 57 |
 | OneSecondLimit | A time limit is ignored because the command left a helper running | 5.5 (judge) | Judge: drop. Stopping the whole group fixes it | 35 |
-| HalfOrder | An AI's instruction arrives half finished, gets repaired, and is carried out anyway | 5.5 (judge) | Judge: drop alone (round 39). Round 42 adds much stronger evidence: open reports for LangChain, LlamaIndex, Spring AI, Agno and Kiro; waiting for a new rating | 39, 42 |
+| OnlyHere | The agent says "committed", but a needed file was ignored and exists only on this computer | 5.5 (judge) | Judge: check more. Common and easy to show, but git can already list ignored files | 42 |
 | FreshCheck | Proves a test run used your latest edit, not an old saved copy | 5.0 (judge) | Judge: drop unless other tools fail too; one setting fixes Python | 30 |
 | BillMatch | Compares a hospital bill with the insurer's statement | 5.0 | Dropped: exists | 4 |
 | DueCheck | One engine for promised versus received | 5.0 | Dropped: too broad | 5 |
@@ -309,6 +310,7 @@
 | TwoFaces | A tool answers in two forms that disagree, and the agent sees one | 4.5 (judge) | Dropped: only partly seen | 31 |
 | CommaTen | A number box turns 1,5 into 15 | 4.5 (judge) | Dropped: known weakness of number boxes | 51 |
 | PasteCut | A password box quietly cuts a long pasted password | 4.5 (judge) | Dropped: a simple rule finds it | 51 |
+| ByteDrift | An AI agent changes one word and damages accents or line endings elsewhere in the file | 4.5 (judge) | Dropped: mostly fixed in the agents we tested | 42 |
 | DrawbackMatch | Matches exports to imports to recover duty | 4.3 | Dropped: sold already | 18 |
 | Failure Ledger | Tracks failed tests until they pass again | 4.0 | Dropped: cut from 7.5 after challenge | 2 |
 | AppealPack | Organises a health insurance appeal | 4.0 | Dropped: exists, wrong deadlines are harmful | 4 |
@@ -345,5 +347,4 @@
 | TwoSorts | A database and a page sort the same names differently | not rated yet | Reproduced; waiting for the judge | 33 |
 | NeverExpires | A broken date never counts as expired | not rated yet | From Cursor, not tested | 33 |
 | PageSkip | A paged list skips items when something is deleted | not rated yet | Not tested | 33 |
-| ByteDrift | An AI agent changes one word and damages accents or line endings elsewhere in the file | not rated yet | Second idea of round 42: Cursor and opencode were safe, Claude Code now refuses; mostly solved; waiting for the judge | 42 |
 | EmptyCheck | A security check says "0 problems" when it checked nothing | not rated yet | Lead idea of round 43 (Y Combinator theme): reproduced with npm and pnpm; no rival found so far; waiting for the judge | 43 |
