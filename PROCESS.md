@@ -8,7 +8,7 @@
 | Cursor | Brings its own ideas, and writes the code for a chosen prototype |
 | Claude (build session) | Writes the spec and tests first, reviews Cursor's code, runs the tests |
 
-## Each round (a new one starts about every 30 minutes, until round 40)
+## Each round (back to back, until round 40)
 1. **Read** IDEAS.md so no rejected idea comes back.
 2. **Research** the web, open papers, X and LinkedIn. X and LinkedIn are read-only.
 3. **Aim at serious real-world problems** where people lose money, health, safety or rights. Think big: it should matter to very many people, have a hard technical core and use public data. Prefer enterprise-level platforms with a named buyer and a large documented cost. No single-page checkers, forms or logs.
