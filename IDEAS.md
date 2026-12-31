@@ -333,3 +333,5 @@
 | GhostPayment | The program asking for a payment is gone, but the database still makes it | not rated yet | Lead idea of round 57: reproduced; waiting for the judge | 57 |
 | TableTwist | A table saved by one program loses rows when another opens it, with no error | not rated yet | Lead idea of round 58: reproduced, all serious losses involve PHP; waiting for the judge | 58 |
 | NeighbourID | A rounded ID number now points at somebody else's record | not rated yet | Lead idea of round 59: reproduced with made-up IDs; close to WrongId; waiting for the judge | 59 |
+| MovingScript | Editing a script while it runs makes it repeat steps or run stray words, and still report success | not rated yet | Lead idea of round 35: reproduced with a real Cursor edit; waiting for the judge | 35 |
+| OneSecondLimit | A time limit is ignored because the command left a helper running | not rated yet | Reproduced in Python, Ruby and the shell; rivals not checked; waiting for the judge | 35 |
