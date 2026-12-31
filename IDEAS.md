@@ -5,7 +5,7 @@
 | RecallZero | Every possible history of missing shipment records | 9.5 | Parked: only 3.5% better than a simple rule in ChatGPT's test | 11 |
 | AccessWorks | Which elevator repairs restore the most step-free journeys | 9.2 (Claude 8.0) | **Building** | 8 |
 | RecoveryGraph | Consistent recovery across systems | 9.2 (Cursor 6) | Carried into CompanyUndo | 9, 10 |
-| CompanyUndo | Removes one bad cause and its effects across a company, keeps the good work | 9.2 (Claude 8.2) | **Building** | 11 |
+| CompanyUndo | Removes one bad cause and its effects across a company, keeps the good work | 9.2 (Claude 8.2) | **Built, not public yet**: nothing wrongly called repaired, but 2 of 5 targets missed, simulated data only | 11 |
 | WrongedBefore | Finds and corrects past wrong decisions, even with missing records | 9.1 (Claude 7.9) | **Queued first**: waiting for a free build slot | 13 |
 | CareTruth | Nursing home staffing, inspections, fines and ownership joined | 9.0 | Next candidate | 8 |
 | IslandMode | Disconnected branches keep selling without overselling | 9.0 | Next candidate | 11 |
